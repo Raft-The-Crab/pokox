@@ -810,9 +810,9 @@
     "semantic_hash": ""
   },
   "tools/version/tests/integration/test_version.py": {
-    "mtime": 1795864315.2140746,
-    "seen": 1795868137.6169977,
-    "ast_hash": "1d298b41b0326098d071c6b32cace1e2",
+    "mtime": 1795903675.9481473,
+    "seen": 1795904503.481642,
+    "ast_hash": "8674a25773a76aec11d87363031bb29a",
     "semantic_hash": ""
   },
   "vcpkg.json": {

@@ -1,7 +1,7 @@
-# Graph Report - Project Poko  (2026-11-28)
+# Graph Report - Project Poko  (2026-11-29)
 
 ## Corpus Check
-- 3168 files · ~3,389,260 words
+- 3168 files · ~3,389,263 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 992 file(s) not represented in the graph (top: (none) 626, .mute 61, .blend 60)
 
@@ -11,7 +11,7 @@
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `4f9b00fc`
+- Built from commit: `616aa5dc`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -2995,8 +2995,6 @@
 10. `Fixed` - 105 edges
 
 ## Surprising Connections (you probably didn't know these)
-- `Defects found by the new tests during implementation` --references--> `half_to_double()`  [INFERRED]
-  docs/eng-progress.md → engine/foundation/src/cbor.cpp
 - `Coordinate transformation matrix` --references--> `Viewport`  [INFERRED]
   .agents/skills/skills-main/camera/camerax/references/mlkit-spatial.md → engine/rhi/tests/fakes/imgui/EngineFactoryVk.h
 - `Hardware awareness` --references--> `Viewport`  [INFERRED]
@@ -3005,6 +3003,8 @@
   docs/eng-progress.md → engine/foundation/include/poko/foundation/loop.hpp
 - `Two-target gates (G1, ENG-02)` --references--> `FixedStepLoop`  [INFERRED]
   .workbuddy-ai/memory/2026-11-25.md → engine/foundation/include/poko/foundation/loop.hpp
+- `Critical mandates` --references--> `EngineConfig`  [INFERRED]
+  .agents/skills/skills-main/device-ai/litert/litert-lm/SKILL.md → engine/foundation/include/poko/foundation/config.hpp
 
 ## Import Cycles
 - 2-file cycle: `.agents/skills/Map Pack/map-builder/examples/skyrise/sky_models.py -> .agents/skills/Map Pack/map-builder/examples/skyrise/sky_props.py -> .agents/skills/Map Pack/map-builder/examples/skyrise/sky_models.py`
@@ -14170,7 +14170,7 @@ Cohesion: 0.67
 Nodes (3): Files Changed, New Features, v3.2.1 (2025-10-20)
 
 ## Knowledge Gaps
-- **2717 isolated node(s):** `uint`, `nint`, `bytes`, `text`, `array` (+2712 more)
+- **2717 isolated node(s):** `max_steps`, `max_tasks`, `ready_`, `steps_`, `state` (+2712 more)
   These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 21032 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
 - **260 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
@@ -14178,14 +14178,14 @@ Nodes (3): Files Changed, New Features, v3.2.1 (2025-10-20)
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `Scaffold progress` connect `Scaffold progress` to `SessionTicket`, `MigrationRegistry`, `IrOp`, `SapBroadphase`, `BitBuffer`, `capability_test.cpp`, `02 — Ordered work queue`, `UdpSocket`, `run_register_vm`, `HostcallDef`, `CubePeer`, `TrustLevel`, `pokomesh.cpp`, `gltf_import.cpp`, `IrInstr`, `Lowerer`, `SoftBody`, `Entity`, `PkbAuthority`, `AccountRecord`, `ConvexShape`, `DeviceBindingService`, `IrModule`, `SequentialImpulseSolver`, `TextWithImageLayout.kt`, `Position`, `cbor.cpp`, `Opcode`, `xor_fec.hpp`, `run_program`, `values.cpp`, `HostServer`, `RuleLimits`, `FrameHeader`, `resolve_packages`, `Instruction`, `fold_constants`, `EmitError`, `replay_ring.hpp`, `CharacterController`, `VisualSolver`, `FixedStepLoop`, `VisualBody`, `VisualWorld`, `InputState`?**
-  _High betweenness centrality (0.028) - this node is a cross-community bridge._
+  _High betweenness centrality (0.018) - this node is a cross-community bridge._
 - **Are the 610 inferred relationships involving `Prop` (e.g. with `bakery_oven()` and `biscuit_bridge()`) actually correct?**
   _`Prop` has 610 INFERRED edges - model-reasoned connections that need verification._
-- **What connects `uint`, `nint`, `bytes` to the rest of the system?**
+- **What connects `max_steps`, `max_tasks`, `ready_` to the rest of the system?**
   _2717 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `shutil` be split into smaller, more focused modules?**
   _Cohesion score 0.040091930541368746 - nodes in this community are weakly interconnected._
-- **Why does `Knowledge Gaps` connect `Knowledge Gaps` to `GoldenHarnessTests`, `fresh`, `cad-skill-main/preview.py`, `skill_module`, `find_cross_mesh_overlaps`, `run_all.py`, `street`, `subprocess`, `FrameStats`, `AssetStore::State`, `random`, `Graph Report - .  (2026-11-27)`, `fixtures.py`, `EvidenceTests`, `xxhash64`, `sys`, `RuleParser`?**
+- **Why does `keyframes()` connect `run` to `Instructions: Mapping Concepts`, `math`?**
   _High betweenness centrality (0.016) - this node is a cross-community bridge._
 - **Are the 590 inferred relationships involving `S()` (e.g. with `bakery_oven()` and `biscuit_bridge()`) actually correct?**
   _`S()` has 590 INFERRED edges - model-reasoned connections that need verification._
