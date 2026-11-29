@@ -23,390 +23,6 @@
     "ast_hash": "b7922a696c3bdd42d12b761ce2ee5112",
     "semantic_hash": ""
   },
-  "assets/characters/animation-v2/baseline_comparison.json": {
-    "mtime": 1795325315.2316692,
-    "seen": 1795326781.87435,
-    "ast_hash": "35d925d77e5afd14de6c4a95aa52c83d",
-    "semantic_hash": ""
-  },
-  "assets/characters/animation-v2/build_refined.py": {
-    "mtime": 1795325315.7617037,
-    "seen": 1795326781.8743534,
-    "ast_hash": "e6ed686753d02260e367b3025fe2b0da",
-    "semantic_hash": ""
-  },
-  "assets/characters/animation-v2/check_gait.py": {
-    "mtime": 1795325315.782303,
-    "seen": 1795326781.8743565,
-    "ast_hash": "21e57b80c3ad74b94fb0ae6f6aa82376",
-    "semantic_hash": ""
-  },
-  "assets/characters/animation-v2/check_model_structure.py": {
-    "mtime": 1795325315.8028402,
-    "seen": 1795326781.8743594,
-    "ast_hash": "643e1772f2d11503c44ded0f7ca64ff3",
-    "semantic_hash": ""
-  },
-  "assets/characters/animation-v2/gait_checks.json": {
-    "mtime": 1795325315.8286664,
-    "seen": 1795326781.8743627,
-    "ast_hash": "dd2378e50cd59da93ea4c129d686bc8b",
-    "semantic_hash": ""
-  },
-  "assets/characters/animation-v2/model_structure_check.json": {
-    "mtime": 1795325315.8546407,
-    "seen": 1795326781.8743658,
-    "ast_hash": "acd5d4c46bf05bcc52f4412897122405",
-    "semantic_hash": ""
-  },
-  "assets/characters/animation-v2/refined_validation.json": {
-    "mtime": 1795325315.8960707,
-    "seen": 1795326781.8743687,
-    "ast_hash": "ad2f1c0dadb68a9d1fee231b61c1a9e4",
-    "semantic_hash": ""
-  },
-  "assets/characters/animation-v2/validate_refined.py": {
-    "mtime": 1795325315.913096,
-    "seen": 1795326781.8743715,
-    "ast_hash": "5f062d03eebacf7bdc708f8fd21a5819",
-    "semantic_hash": ""
-  },
-  "assets/characters/animation/animation_subframe_check.json": {
-    "mtime": 1795325314.5741494,
-    "seen": 1795326781.8743749,
-    "ast_hash": "390ae1869765d1f56037dc4a9e1480b7",
-    "semantic_hash": ""
-  },
-  "assets/characters/animation/animation_validation.json": {
-    "mtime": 1795325314.6013763,
-    "seen": 1795326781.8743782,
-    "ast_hash": "46b9885b9daaf8854bc4ce08f1de7e34",
-    "semantic_hash": ""
-  },
-  "assets/characters/animation/build_animations.py": {
-    "mtime": 1795325315.1373522,
-    "seen": 1795326781.8743813,
-    "ast_hash": "5e228e8ab1a3a3e8bb82a418b4176cc1",
-    "semantic_hash": ""
-  },
-  "assets/characters/animation/check_subframes.py": {
-    "mtime": 1795325315.172975,
-    "seen": 1795326781.8743842,
-    "ast_hash": "72b194d4a10b64726ab9fbfa86033608",
-    "semantic_hash": ""
-  },
-  "assets/characters/animation/validate_animations.py": {
-    "mtime": 1795325315.1919312,
-    "seen": 1795326781.8743873,
-    "ast_hash": "38aa3579aeada5981058216ea57c4969",
-    "semantic_hash": ""
-  },
-  "assets/characters/clothing/append_action_check.json": {
-    "mtime": 1795325316.0924988,
-    "seen": 1795326781.8743906,
-    "ast_hash": "b2184b8c0b67d369dab5d33336ad1787",
-    "semantic_hash": ""
-  },
-  "assets/characters/clothing/look_validation.json": {
-    "mtime": 1795325316.1127844,
-    "seen": 1795326781.8743937,
-    "ast_hash": "e4d7e9a6bef7c3e2fdd4fa21fa241406",
-    "semantic_hash": ""
-  },
-  "assets/characters/clothing/test_append_actions.py": {
-    "mtime": 1795325316.1324244,
-    "seen": 1795326781.874397,
-    "ast_hash": "e8f795a95846fe081476d65135f2544c",
-    "semantic_hash": ""
-  },
-  "assets/characters/clothing/validate_looks.py": {
-    "mtime": 1795325316.1514676,
-    "seen": 1795326781.8744,
-    "ast_hash": "0399e123e18fc17b768753e367cb88b0",
-    "semantic_hash": ""
-  },
-  "assets/characters/preservation_baseline_check.json": {
-    "mtime": 1795325314.5080163,
-    "seen": 1795326781.8744028,
-    "ast_hash": "05d9450f1fdb704de8912564b57dad2d",
-    "semantic_hash": ""
-  },
-  "assets/characters/preserved/BlockyR6_preservation_check.json": {
-    "mtime": 1795325317.6665263,
-    "seen": 1795326781.8744059,
-    "ast_hash": "b8290b061d5539f7848d51538b28f015",
-    "semantic_hash": ""
-  },
-  "assets/characters/preserved/BlockyR6_preserved.face.json": {
-    "mtime": 1795325317.7849684,
-    "seen": 1795326781.874409,
-    "ast_hash": "22d08fb73d0874f7626ea11999cf1c49",
-    "semantic_hash": ""
-  },
-  "assets/characters/preserved/BlockyR6_preserved_attachment_motion.json": {
-    "mtime": 1795325317.8624487,
-    "seen": 1795326781.8744123,
-    "ast_hash": "dcb53c622f363579d6f968bd033e556b",
-    "semantic_hash": ""
-  },
-  "assets/characters/preserved/BlockyR6_roundtrip_check.json": {
-    "mtime": 1795325317.8928566,
-    "seen": 1795326781.8744154,
-    "ast_hash": "667ffd6e5a4b44c63a0d9edea7638a5e",
-    "semantic_hash": ""
-  },
-  "assets/characters/preserved/BoyR6_preservation_check.json": {
-    "mtime": 1795325317.9253252,
-    "seen": 1795326781.8744185,
-    "ast_hash": "f0a14d75b8ac77367c7258320249f724",
-    "semantic_hash": ""
-  },
-  "assets/characters/preserved/BoyR6_preserved.face.json": {
-    "mtime": 1795325318.0260367,
-    "seen": 1795326781.8744214,
-    "ast_hash": "3ad218563f1bb6047949e393fbe92b21",
-    "semantic_hash": ""
-  },
-  "assets/characters/preserved/BoyR6_preserved_attachment_motion.json": {
-    "mtime": 1795325318.105031,
-    "seen": 1795326781.8744242,
-    "ast_hash": "b99b536374dd3e97301fc361533c682a",
-    "semantic_hash": ""
-  },
-  "assets/characters/preserved/BoyR6_roundtrip_check.json": {
-    "mtime": 1795325318.1334329,
-    "seen": 1795326781.8744273,
-    "ast_hash": "0a49174d24eca40398a271b8f4fc9c81",
-    "semantic_hash": ""
-  },
-  "assets/characters/preserved/preserve_r6.py": {
-    "mtime": 1795325318.178336,
-    "seen": 1795326781.8744304,
-    "ast_hash": "874f18dd8e1d09bb220fce150651c8a6",
-    "semantic_hash": ""
-  },
-  "assets/characters/preserved/preview_face_glb.py": {
-    "mtime": 1795325318.2062533,
-    "seen": 1795326781.8744338,
-    "ast_hash": "ed6b0c8c433bfa212950087d999a10a1",
-    "semantic_hash": ""
-  },
-  "assets/characters/preserved/verify_preservation.py": {
-    "mtime": 1795325318.262879,
-    "seen": 1795326781.8744366,
-    "ast_hash": "486c5b303add251f477af333b6d5c602",
-    "semantic_hash": ""
-  },
-  "assets/characters/preserved/verify_roundtrip.py": {
-    "mtime": 1795325318.287528,
-    "seen": 1795326781.8744397,
-    "ast_hash": "5a25dd462b8b29a8d988c6d8d33bc09b",
-    "semantic_hash": ""
-  },
-  "assets/characters/transitions-v2/build_transitions.py": {
-    "mtime": 1795325320.355588,
-    "seen": 1795326781.8744426,
-    "ast_hash": "4f4d865b65cb6eef23e64621ee7a15e4",
-    "semantic_hash": ""
-  },
-  "assets/characters/transitions-v2/check_subframes.py": {
-    "mtime": 1795325320.3806458,
-    "seen": 1795326781.8744457,
-    "ast_hash": "3580d666725803d4166f552e740c950f",
-    "semantic_hash": ""
-  },
-  "assets/characters/transitions-v2/quarter_frame_checks.json": {
-    "mtime": 1795325320.4086616,
-    "seen": 1795326781.8744485,
-    "ast_hash": "b536c60e428cbeb3b4fb69adc296ad08",
-    "semantic_hash": ""
-  },
-  "assets/characters/transitions-v2/transition_validation.json": {
-    "mtime": 1795325320.4367373,
-    "seen": 1795326781.8744516,
-    "ast_hash": "59179b2e2bb074729d506369d02576af",
-    "semantic_hash": ""
-  },
-  "assets/characters/transitions/build_transitions.py": {
-    "mtime": 1795325319.2183135,
-    "seen": 1795326781.8744545,
-    "ast_hash": "784e4d96c0f52bbf90abcf4afb2cdc2f",
-    "semantic_hash": ""
-  },
-  "assets/characters/transitions/transition_validation.json": {
-    "mtime": 1795325319.24644,
-    "seen": 1795326781.8744574,
-    "ast_hash": "c0ee9fe2d08a0739a168e66b43b59c36",
-    "semantic_hash": ""
-  },
-  "assets/characters/transitions/verify_transition_endpoints.py": {
-    "mtime": 1795325319.270246,
-    "seen": 1795326781.8744605,
-    "ast_hash": "1c6b5e4dc4a4eec267d865809b4929fc",
-    "semantic_hash": ""
-  },
-  "assets/characters/work/BlockyR6_poko_attachment_motion.json": {
-    "mtime": 1795325320.7217977,
-    "seen": 1795326781.8744633,
-    "ast_hash": "720ac021afa67f8100b10449db843ca2",
-    "semantic_hash": ""
-  },
-  "assets/characters/work/BlockyR6_poko_production_validation.json": {
-    "mtime": 1795325320.7518425,
-    "seen": 1795326781.8744664,
-    "ast_hash": "02d52c0c7f113a5d5765fa86924c6313",
-    "semantic_hash": ""
-  },
-  "assets/characters/work/BlockyR6_source_production_validation.json": {
-    "mtime": 1795325320.8515668,
-    "seen": 1795326781.874469,
-    "ast_hash": "f4f04696a1364ecbb0f4e96d5d3deac3",
-    "semantic_hash": ""
-  },
-  "assets/characters/work/BoyR6_poko_attachment_motion.json": {
-    "mtime": 1795325321.006148,
-    "seen": 1795326781.8744724,
-    "ast_hash": "fde67e43cf02dd9b89d568b94aff94b6",
-    "semantic_hash": ""
-  },
-  "assets/characters/work/BoyR6_poko_production_validation.json": {
-    "mtime": 1795325321.0484788,
-    "seen": 1795326781.8744755,
-    "ast_hash": "e7e26a6e8e5938ab90c35ee9321de19a",
-    "semantic_hash": ""
-  },
-  "assets/characters/work/BoyR6_source_production_validation.json": {
-    "mtime": 1795325321.1547048,
-    "seen": 1795326781.8744783,
-    "ast_hash": "cae871e8d149f2153c6039aa94f7992c",
-    "semantic_hash": ""
-  },
-  "assets/characters/work/adapt_blockyr6.py": {
-    "mtime": 1795325320.4792886,
-    "seen": 1795326781.8744814,
-    "ast_hash": "cd737e926c83e614e8f9bbbcabed56d6",
-    "semantic_hash": ""
-  },
-  "assets/characters/work/adapt_boyr6.py": {
-    "mtime": 1795325320.5034504,
-    "seen": 1795326781.8744845,
-    "ast_hash": "4f415137acf4c343ac41b289b5be7fc4",
-    "semantic_hash": ""
-  },
-  "assets/characters/work/constraint_check.py": {
-    "mtime": 1795325321.183032,
-    "seen": 1795326781.8744874,
-    "ast_hash": "ba688f85fb102c3d1e6d216e433426e7",
-    "semantic_hash": ""
-  },
-  "assets/characters/work/final_check.py": {
-    "mtime": 1795325321.2107244,
-    "seen": 1795326781.8744907,
-    "ast_hash": "1894773a9ac404a3e6bf9e87cf3a5740",
-    "semantic_hash": ""
-  },
-  "assets/characters/work/list_images.py": {
-    "mtime": 1795325321.2364545,
-    "seen": 1795326781.8744934,
-    "ast_hash": "89a6cc2c9406a2280119924d1d3487cf",
-    "semantic_hash": ""
-  },
-  "assets/characters/work/load_live.py": {
-    "mtime": 1795325321.265791,
-    "seen": 1795326781.8744962,
-    "ast_hash": "48348efc6a367dc2f5e4c5a0b9c9eea9",
-    "semantic_hash": ""
-  },
-  "assets/characters/work/load_live_blocky.py": {
-    "mtime": 1795325321.2896764,
-    "seen": 1795326781.8744993,
-    "ast_hash": "3fe30024c90709d29ad04b23032c0391",
-    "semantic_hash": ""
-  },
-  "assets/characters/work/mcp_client.py": {
-    "mtime": 1795325321.3132842,
-    "seen": 1795326781.8745022,
-    "ast_hash": "c05481e40061abd1dce3f9327253012a",
-    "semantic_hash": ""
-  },
-  "assets/characters/work/test_uv_overlap.py": {
-    "mtime": 1795325321.3374412,
-    "seen": 1795326781.8745053,
-    "ast_hash": "c3a8a98a877cb7bc052e824ffc1c34d6",
-    "semantic_hash": ""
-  },
-  "assets/characters/work/trace_face.py": {
-    "mtime": 1795325321.364168,
-    "seen": 1795326781.8745081,
-    "ast_hash": "1cf68cfd1652796a02d3adcbee710806",
-    "semantic_hash": ""
-  },
-  "assets/characters/work/uv_overlap.py": {
-    "mtime": 1795325321.3919203,
-    "seen": 1795326781.874511,
-    "ast_hash": "475452342a9a42fab8369ab76f074316",
-    "semantic_hash": ""
-  },
-  "assets/characters/work/validate_production.py": {
-    "mtime": 1795325321.4176276,
-    "seen": 1795326781.8745139,
-    "ast_hash": "fdf9ab7e229b2243d093fb71148afaa2",
-    "semantic_hash": ""
-  },
-  "assets/characters/work/verify_attachment_motion.py": {
-    "mtime": 1795325321.5401163,
-    "seen": 1795326781.874517,
-    "ast_hash": "91654ff2c6db57512b89cb90bd454285",
-    "semantic_hash": ""
-  },
-  "assets/characters/work/verify_attachments.py": {
-    "mtime": 1795325321.4428978,
-    "seen": 1795326781.8745198,
-    "ast_hash": "618b4721592fba8f21a166922df49d30",
-    "semantic_hash": ""
-  },
-  "assets/characters/work/verify_attachments2.py": {
-    "mtime": 1795325321.468349,
-    "seen": 1795326781.874523,
-    "ast_hash": "f26167e5d89c02da14f499c2b5b31e25",
-    "semantic_hash": ""
-  },
-  "assets/characters/work/verify_attachments3.py": {
-    "mtime": 1795325321.4928265,
-    "seen": 1795326781.8745258,
-    "ast_hash": "fe4485c96708ab18d7d06588ae6b48b7",
-    "semantic_hash": ""
-  },
-  "assets/characters/work/verify_attachments4.py": {
-    "mtime": 1795325321.5152035,
-    "seen": 1795326781.8745284,
-    "ast_hash": "3d48b6279f1a224a1f351679efb899a5",
-    "semantic_hash": ""
-  },
-  "assets/characters/work/verify_boyr6.py": {
-    "mtime": 1795325321.5748563,
-    "seen": 1795326781.8745315,
-    "ast_hash": "c1256f78d8557fd2217372f51121ea7d",
-    "semantic_hash": ""
-  },
-  "assets/characters/work/verify_boyr6_file.py": {
-    "mtime": 1795325321.5989833,
-    "seen": 1795326781.8745348,
-    "ast_hash": "6d6a86cdd0d4c692888cc9f545626afe",
-    "semantic_hash": ""
-  },
-  "assets/characters/work/verify_final.py": {
-    "mtime": 1795325321.6291294,
-    "seen": 1795326781.8745377,
-    "ast_hash": "048529d3d5798a5ec3cb754612b0ca74",
-    "semantic_hash": ""
-  },
-  "assets/characters/work/verify_final_attachments.py": {
-    "mtime": 1795325321.6798148,
-    "seen": 1795326781.8745408,
-    "ast_hash": "140f2c3aa306ef5373510b68eef9c0da",
-    "semantic_hash": ""
-  },
   "backend/storage/d1/tests/integration/test_word_reservations.py": {
     "mtime": 1795325322.0058439,
     "seen": 1795326781.8745472,
@@ -870,9 +486,9 @@
     "semantic_hash": ""
   },
   "CMakeLists.txt": {
-    "mtime": 1795914516.290751,
-    "seen": 1795915204.6827636,
-    "ast_hash": "f2b66b35953d0baee56fc7f343ac9642",
+    "mtime": 1795923365.683394,
+    "seen": 1795923726.677372,
+    "ast_hash": "e62e4d58dddb633437f87db83d585fc8",
     "semantic_hash": ""
   },
   "CODE_OF_CONDUCT.md": {
@@ -899,24 +515,6 @@
     "ast_hash": "0a0fb5a0cfb151183844bcacf8bb4be4",
     "semantic_hash": ""
   },
-  "assets/characters/README.md": {
-    "mtime": 1795325314.5300596,
-    "seen": 1795326781.8752356,
-    "ast_hash": "c1455445cf0d2d3c6632df96db9ea9fc",
-    "semantic_hash": ""
-  },
-  "assets/characters/animation-v2/README.md": {
-    "mtime": 1795325315.8710754,
-    "seen": 1795326781.875239,
-    "ast_hash": "5ce33ff507076ef0202ead51f265f965",
-    "semantic_hash": ""
-  },
-  "assets/characters/preserved/README.md": {
-    "mtime": 1795325318.2331085,
-    "seen": 1795326781.875242,
-    "ast_hash": "6ccf916fd6c22507eb40fb0bd05976fe",
-    "semantic_hash": ""
-  },
   "backend/README.md": {
     "mtime": 1795777211.8392296,
     "seen": 1795838133.85652,
@@ -939,12 +537,6 @@
     "mtime": 1795777211.881115,
     "seen": 1795838133.857392,
     "ast_hash": "fb21c1e34b7e47648216cdb2b8649d08",
-    "semantic_hash": ""
-  },
-  "docs/character-visual-review.md": {
-    "mtime": 1795325322.2360706,
-    "seen": 1795326781.8752604,
-    "ast_hash": "eed386bcac1909cd12f2eb811d661f1c",
     "semantic_hash": ""
   },
   "docs/eng01-eng02-hardening-evidence.txt": {
@@ -1361,204 +953,6 @@
     "ast_hash": "38d3546c7d54e1e6ee36c46b72cd3a45",
     "semantic_hash": ""
   },
-  "assets/characters/clothing/BlockyR6/pants_LL_RRS.png": {
-    "mtime": 1795325316.5356882,
-    "seen": 1795326781.875663,
-    "ast_hash": "1558921b3878ebe9d1525b99ac455abf",
-    "semantic_hash": ""
-  },
-  "assets/characters/clothing/BlockyR6/pants_RL_RRS.png": {
-    "mtime": 1795325316.562673,
-    "seen": 1795326781.8756664,
-    "ast_hash": "955969747416af1a228c7cbb81e92f33",
-    "semantic_hash": ""
-  },
-  "assets/characters/clothing/BlockyR6/shirt_LA_RRS.png": {
-    "mtime": 1795325316.5829554,
-    "seen": 1795326781.8756692,
-    "ast_hash": "1c97b371f7671248b1d4ffc463ee986e",
-    "semantic_hash": ""
-  },
-  "assets/characters/clothing/BlockyR6/shirt_RA_RRS.png": {
-    "mtime": 1795325316.6056674,
-    "seen": 1795326781.875672,
-    "ast_hash": "480b91de18f8a4d69076826e8faa33c7",
-    "semantic_hash": ""
-  },
-  "assets/characters/clothing/BlockyR6/shirt_T_RRS.png": {
-    "mtime": 1795325316.6281195,
-    "seen": 1795326781.8756752,
-    "ast_hash": "e2feb4086df08ce660177cb4cda43518",
-    "semantic_hash": ""
-  },
-  "assets/characters/clothing/BlockyR6/tshirt_LA_RRS.png": {
-    "mtime": 1795325316.6524107,
-    "seen": 1795326781.8756785,
-    "ast_hash": "4e16f12dd70a195fd5cb1161797aa213",
-    "semantic_hash": ""
-  },
-  "assets/characters/clothing/BlockyR6/tshirt_RA_RRS.png": {
-    "mtime": 1795325316.676068,
-    "seen": 1795326781.8756816,
-    "ast_hash": "2c6b0e0ab634d71c4c546b92a39ddf6f",
-    "semantic_hash": ""
-  },
-  "assets/characters/clothing/BlockyR6/tshirt_T_RRS.png": {
-    "mtime": 1795325316.700526,
-    "seen": 1795326781.8756845,
-    "ast_hash": "4921e68a1d445308bfdc1fa51e461275",
-    "semantic_hash": ""
-  },
-  "assets/characters/clothing/BoyR6/pants_LL_RRS.png": {
-    "mtime": 1795325317.0725846,
-    "seen": 1795326781.8756874,
-    "ast_hash": "24c8faa6134a96e2796a4c43c3d50e5d",
-    "semantic_hash": ""
-  },
-  "assets/characters/clothing/BoyR6/pants_RL_RRS.png": {
-    "mtime": 1795325317.093069,
-    "seen": 1795326781.8756905,
-    "ast_hash": "3f64284cbee59161b05f4f2345218f7d",
-    "semantic_hash": ""
-  },
-  "assets/characters/clothing/BoyR6/shirt_LA_RRS.png": {
-    "mtime": 1795325317.1204717,
-    "seen": 1795326781.8756933,
-    "ast_hash": "f694805a09be6cfa8cdea9480d2a7ff6",
-    "semantic_hash": ""
-  },
-  "assets/characters/clothing/BoyR6/shirt_RA_RRS.png": {
-    "mtime": 1795325317.1417203,
-    "seen": 1795326781.8756964,
-    "ast_hash": "83030a7ec3e990a7e82076acaa89640f",
-    "semantic_hash": ""
-  },
-  "assets/characters/clothing/BoyR6/shirt_T_RRS.png": {
-    "mtime": 1795325317.1617603,
-    "seen": 1795326781.8756993,
-    "ast_hash": "d8e1d98bc8e889316aacc23f69c90bc9",
-    "semantic_hash": ""
-  },
-  "assets/characters/clothing/BoyR6/tshirt_LA_RRS.png": {
-    "mtime": 1795325317.1813304,
-    "seen": 1795326781.8757024,
-    "ast_hash": "91c583652239eeebb0ae426e6a927f78",
-    "semantic_hash": ""
-  },
-  "assets/characters/clothing/BoyR6/tshirt_RA_RRS.png": {
-    "mtime": 1795325317.2041225,
-    "seen": 1795326781.875705,
-    "ast_hash": "3d516ef90ad233a939617e8387b3013b",
-    "semantic_hash": ""
-  },
-  "assets/characters/clothing/BoyR6/tshirt_T_RRS.png": {
-    "mtime": 1795325317.224254,
-    "seen": 1795326781.8757079,
-    "ast_hash": "d376f16b3f8a39478e5974a7c7f16f7c",
-    "semantic_hash": ""
-  },
-  "assets/characters/face-packs/face_cheeky.png": {
-    "mtime": 1795325317.3888316,
-    "seen": 1795326781.8757107,
-    "ast_hash": "2b60757602758aa36ade32ace3e92f3f",
-    "semantic_hash": ""
-  },
-  "assets/characters/face-packs/face_excited.png": {
-    "mtime": 1795325317.410076,
-    "seen": 1795326781.8757138,
-    "ast_hash": "e44572c974dd0a4b652e7985f8aac4be",
-    "semantic_hash": ""
-  },
-  "assets/characters/face-packs/face_focused.png": {
-    "mtime": 1795325317.4320855,
-    "seen": 1795326781.875717,
-    "ast_hash": "4ef34823f10927aa8ad1bbebaaa1f738",
-    "semantic_hash": ""
-  },
-  "assets/characters/face-packs/face_grin.png": {
-    "mtime": 1795325317.4561088,
-    "seen": 1795326781.8757198,
-    "ast_hash": "5cc00f48379412149e1e98b647f07b39",
-    "semantic_hash": ""
-  },
-  "assets/characters/face-packs/face_happy.png": {
-    "mtime": 1795325317.475457,
-    "seen": 1795326781.8757224,
-    "ast_hash": "0816c394ba4980cebb3ee1bfe14aefbe",
-    "semantic_hash": ""
-  },
-  "assets/characters/face-packs/face_skeptical.png": {
-    "mtime": 1795325317.4984531,
-    "seen": 1795326781.8757255,
-    "ast_hash": "a5ab7129cede02574476f11c6c7fbb6d",
-    "semantic_hash": ""
-  },
-  "assets/characters/face-packs/face_sleepy.png": {
-    "mtime": 1795325317.5171437,
-    "seen": 1795326781.8757284,
-    "ast_hash": "905d6a9e86840750b7db5c496c0ffd21",
-    "semantic_hash": ""
-  },
-  "assets/characters/face-packs/face_surprised.png": {
-    "mtime": 1795325317.5409064,
-    "seen": 1795326781.8757312,
-    "ast_hash": "b308238bf04ba7097881c709d5138034",
-    "semantic_hash": ""
-  },
-  "assets/characters/face-packs/face_wink.png": {
-    "mtime": 1795325317.5705872,
-    "seen": 1795326781.875734,
-    "ast_hash": "8cb554e5413da16343c28090e9bed2c2",
-    "semantic_hash": ""
-  },
-  "assets/characters/face-packs/face_worried.png": {
-    "mtime": 1795325317.5960517,
-    "seen": 1795326781.8757372,
-    "ast_hash": "7a9ba2a298256a66eafbd38aed91cfa5",
-    "semantic_hash": ""
-  },
-  "assets/characters/preserved/demo-face.png": {
-    "mtime": 1795325318.1550264,
-    "seen": 1795326781.87574,
-    "ast_hash": "9ae7a6528b38587fdd8e195d3406807c",
-    "semantic_hash": ""
-  },
-  "docs/BlockyR6-visual-comparison.png": {
-    "mtime": 1795325322.1391742,
-    "seen": 1795326781.8757432,
-    "ast_hash": "c5e84daf1ac554e03ad2fb35372da9d6",
-    "semantic_hash": ""
-  },
-  "docs/BoyR6-visual-comparison.png": {
-    "mtime": 1795325322.1740172,
-    "seen": 1795326781.8757463,
-    "ast_hash": "3527b6f3e656ecc6c0bab29fd22c91b7",
-    "semantic_hash": ""
-  },
-  "docs/Preserved-face-roundtrip.png": {
-    "mtime": 1795325323.1117637,
-    "seen": 1795326781.8757493,
-    "ast_hash": "6c76b3c6abad6866624389422886f134",
-    "semantic_hash": ""
-  },
-  "docs/R6-clothing-preview.png": {
-    "mtime": 1795325323.176123,
-    "seen": 1795326781.8757524,
-    "ast_hash": "de47a5f187d954e2fd2ee854ba9db663",
-    "semantic_hash": ""
-  },
-  "docs/R6-faces-preview.png": {
-    "mtime": 1795325323.206291,
-    "seen": 1795326781.8757555,
-    "ast_hash": "34e498291ac28a1492e7d301fa76735b",
-    "semantic_hash": ""
-  },
-  "docs/R6-run-jump-poses.png": {
-    "mtime": 1795325323.235549,
-    "seen": 1795326781.8757584,
-    "ast_hash": "2b1ac29f01a0af28ad5075cda882d8d6",
-    "semantic_hash": ""
-  },
   "docs/eng08-software-vulkan.png": {
     "mtime": 1795325322.6208608,
     "seen": 1795326781.8757615,
@@ -1599,18 +993,6 @@
     "mtime": 1795325385.0170815,
     "seen": 1795326781.8757825,
     "ast_hash": "17bbc7620cec367e0cea3a2e1978a8ef",
-    "semantic_hash": ""
-  },
-  "docs/R6-animation-review.mp4": {
-    "mtime": 1795325323.1461885,
-    "seen": 1795326781.8757856,
-    "ast_hash": "ab3777b6b6d78d4441b901db64fe2ebf",
-    "semantic_hash": ""
-  },
-  "docs/R6-v2-side-by-side.mp4": {
-    "mtime": 1795325323.2688751,
-    "seen": 1795326781.8757882,
-    "ast_hash": "8973188893162ca06fa3eba979d4a4bb",
     "semantic_hash": ""
   },
   "engine/foundation/include/poko/foundation/logging.hpp": {
@@ -3090,9 +2472,9 @@
     "semantic_hash": ""
   },
   "docs/eng-progress.md": {
-    "mtime": 1795669039.4002297,
-    "seen": 1795838133.8579175,
-    "ast_hash": "b1c66eff5e9fb0eba9ecee2143f1fb99",
+    "mtime": 1795930373.4169579,
+    "seen": 1795935069.7372737,
+    "ast_hash": "8310147b5d08f099551767dc121f2f14",
     "semantic_hash": ""
   },
   "docs/mute-progress.md": {
@@ -45156,9 +44538,9 @@
     "semantic_hash": ""
   },
   "client/android/app/src/main/kotlin/com/poko/client/PokoShellChrome.kt": {
-    "mtime": 1795813507.575947,
-    "seen": 1795838133.3789582,
-    "ast_hash": "540cbcd57f704e10a6d69953221e6e9e",
+    "mtime": 1795924260.1695728,
+    "seen": 1795924641.4708617,
+    "ast_hash": "e1cec4eba84f7a1740530860079110f1",
     "semantic_hash": ""
   },
   "client/android/build.gradle.kts": {
@@ -45330,21 +44712,21 @@
     "semantic_hash": ""
   },
   "client/windows/net/control/examples/connect_demo.cpp": {
-    "mtime": 1795833861.2193177,
-    "seen": 1795838133.3790567,
+    "mtime": 1795929783.8075526,
+    "seen": 1795935069.0496082,
     "ast_hash": "3baf72553fd10f950e26960778c3d4dc",
     "semantic_hash": ""
   },
   "client/windows/net/control/include/poko/client/control/session_client.hpp": {
-    "mtime": 1795833848.0653503,
-    "seen": 1795838133.3790598,
-    "ast_hash": "2465b4dfe0079da8a0299bbba5037010",
+    "mtime": 1795923341.7711153,
+    "seen": 1795923725.7210844,
+    "ast_hash": "fc95c7d4f65b0341b9f113440f238cc6",
     "semantic_hash": ""
   },
   "client/windows/net/control/src/session_client.cpp": {
-    "mtime": 1795833837.0338118,
-    "seen": 1795838133.3790624,
-    "ast_hash": "128d1d3ea5ab5cd8616426062890e4a1",
+    "mtime": 1795930218.5751567,
+    "seen": 1795935069.050726,
+    "ast_hash": "36afd79fff6d333f879cd1eb55e49a88",
     "semantic_hash": ""
   },
   "client/windows/net/control/tests/unit/session_client_test.cpp": {
@@ -45486,9 +44868,9 @@
     "semantic_hash": ""
   },
   "server/host/include/poko/host/host.hpp": {
-    "mtime": 1795816037.8406923,
-    "seen": 1795838133.5251253,
-    "ast_hash": "21cf6e438e3d2682b1b43dc4d01b79ec",
+    "mtime": 1795929788.957713,
+    "seen": 1795935069.221087,
+    "ast_hash": "1dff1896657a641aa9287ce22c067c60",
     "semantic_hash": ""
   },
   "server/host/include/poko/host/ws_host.hpp": {
@@ -45498,8 +44880,8 @@
     "semantic_hash": ""
   },
   "server/host/main.cpp": {
-    "mtime": 1795834968.1212797,
-    "seen": 1795838133.5251336,
+    "mtime": 1795929777.9573143,
+    "seen": 1795935069.2214725,
     "ast_hash": "00c0702a9386e054b5c3f20b4cbe59fa",
     "semantic_hash": ""
   },
@@ -45588,9 +44970,9 @@
     "semantic_hash": ""
   },
   "server/matchmaker/include/poko/matchmaker/allocator.hpp": {
-    "mtime": 1795777211.975587,
-    "seen": 1795838133.525183,
-    "ast_hash": "3351e032c4b723f7e1f62594197b1aed",
+    "mtime": 1795925040.179271,
+    "seen": 1795925163.7832115,
+    "ast_hash": "e192e47ccd4d4be571e9ac3985aae2ba",
     "semantic_hash": ""
   },
   "server/matchmaker/include/poko/matchmaker/byo_registration.hpp": {
@@ -45612,9 +44994,9 @@
     "semantic_hash": ""
   },
   "server/matchmaker/include/poko/matchmaker/reconnect.hpp": {
-    "mtime": 1795777211.9820814,
-    "seen": 1795838133.5251958,
-    "ast_hash": "277d1d977a9a244af0da2e9ce7476df8",
+    "mtime": 1795925046.7607744,
+    "seen": 1795925163.7843044,
+    "ast_hash": "1870ed182a173d4abffca2239ffcec5a",
     "semantic_hash": ""
   },
   "server/matchmaker/include/poko/matchmaker/slot_registry.hpp": {
@@ -47190,9 +46572,9 @@
     "semantic_hash": ""
   },
   ".agent-sync/README.md": {
-    "mtime": 1795911735.6990259,
-    "seen": 1795915203.725663,
-    "ast_hash": "b583a51e27f3b8867315d777f781464e",
+    "mtime": 1795915285.4464705,
+    "seen": 1795919835.0680544,
+    "ast_hash": "3e39da0344f3b248954c19ed1d51a709",
     "semantic_hash": ""
   },
   ".agent-sync/messages/20261129-0002-poko-agent-to-antigravity-agent-re-decisions.md": {
@@ -47363,12 +46745,6 @@
     "ast_hash": "20510ab005a2c8fe63c5611ba822be60",
     "semantic_hash": ""
   },
-  ".agent-sync/claims/G2-RERUN/owner.txt": {
-    "mtime": 1795913829.7650857,
-    "seen": 1795915203.7257001,
-    "ast_hash": "1f55695b9702f21e4c97dc6bd9936561",
-    "semantic_hash": ""
-  },
   ".agent-sync/claims/MUT-45/owner.txt": {
     "mtime": 1795914754.6044502,
     "seen": 1795915203.7257054,
@@ -47379,6 +46755,222 @@
     "mtime": 1795911753.700547,
     "seen": 1795915203.7269237,
     "ast_hash": "6b07e8301b1e85ad64295822fe791b2f",
+    "semantic_hash": ""
+  },
+  "client/windows/bridge/include/poko/shell/demo_loop.hpp": {
+    "mtime": 1795917503.319147,
+    "seen": 1795919834.8483546,
+    "ast_hash": "453e70032983fac31af22109d2db4325",
+    "semantic_hash": ""
+  },
+  "client/windows/bridge/src/demo_loop.cpp": {
+    "mtime": 1795919460.7405295,
+    "seen": 1795919834.852819,
+    "ast_hash": "e315c875fe76617b69bac28d11c5cc02",
+    "semantic_hash": ""
+  },
+  "client/windows/bridge/tests/unit/demo_loop_test.cpp": {
+    "mtime": 1795917602.2019963,
+    "seen": 1795919834.8541043,
+    "ast_hash": "aa7eb652e558985e6e53790fcd223dbd",
+    "semantic_hash": ""
+  },
+  "client/windows/bridge/tests/unit/test_demo_determinism.py": {
+    "mtime": 1795919578.367293,
+    "seen": 1795919834.8623083,
+    "ast_hash": "15095d05f290d988248f5f28f35a4ea2",
+    "semantic_hash": ""
+  },
+  "client/windows/bridge/tools/demo_determinism_probe.cpp": {
+    "mtime": 1795918093.2247555,
+    "seen": 1795919834.8629556,
+    "ast_hash": "b814ce110d3901f4cfbc4884b7c90110",
+    "semantic_hash": ""
+  },
+  ".agent-sync/claims/POKOX-R2/owner.txt": {
+    "mtime": 1795918839.0094469,
+    "seen": 1795919835.0704336,
+    "ast_hash": "e23583933f12f978b5179dddc344b7f2",
+    "semantic_hash": ""
+  },
+  "assets/characters/reference.webp": {
+    "mtime": 1795917537.303527,
+    "seen": 1795919838.0267062,
+    "ast_hash": "3145a82c30afb555d9f097f145901c56",
+    "semantic_hash": ""
+  },
+  "client/windows/net/control/tests/unit/session_reconnect_test.cpp": {
+    "mtime": 1795925092.3075495,
+    "seen": 1795925163.639476,
+    "ast_hash": "a5e3281bf29b4d14e505bd15977ffa7a",
+    "semantic_hash": ""
+  },
+  "tools/android/smoke.py": {
+    "mtime": 1795924873.3081672,
+    "seen": 1795925163.8010294,
+    "ast_hash": "3e2ab04b147429c1b42de7d39e8803b1",
+    "semantic_hash": ""
+  },
+  "assets/characters/uv.png": {
+    "mtime": 1795933844.061829,
+    "seen": 1795935071.7599316,
+    "ast_hash": "b8785236eabd32de26fc641d0121b566",
+    "semantic_hash": ""
+  },
+  "assets/characters/export/Poko_Manifest.json": {
+    "mtime": 1795934768.2314832,
+    "seen": 1795935069.0190253,
+    "ast_hash": "4f8edc41fcad169dd30a8e2c4e37de1c",
+    "semantic_hash": ""
+  },
+  "assets/characters/scripts/animate_poko.py": {
+    "mtime": 1795929525.0433414,
+    "seen": 1795935069.0190344,
+    "ast_hash": "566334a331daf01fae258e74e670faeb",
+    "semantic_hash": ""
+  },
+  "assets/characters/scripts/build_poko.py": {
+    "mtime": 1795932443.5409138,
+    "seen": 1795935069.0190396,
+    "ast_hash": "bf75ad2ad1c52b3ec6c89e18b007ee93",
+    "semantic_hash": ""
+  },
+  "assets/characters/scripts/build_textures.py": {
+    "mtime": 1795934527.7738452,
+    "seen": 1795935069.0190442,
+    "ast_hash": "b741cbbdca81f5ef3d701f94af9ab5e0",
+    "semantic_hash": ""
+  },
+  "assets/characters/scripts/export_poko.py": {
+    "mtime": 1795931235.3440676,
+    "seen": 1795935069.019049,
+    "ast_hash": "4194a975a36a8dc9e6c95329dac1ad18",
+    "semantic_hash": ""
+  },
+  "assets/characters/scripts/measure_reference.py": {
+    "mtime": 1795928908.8349192,
+    "seen": 1795935069.0190535,
+    "ast_hash": "3365857db3a2a3322bea792bfe2641c2",
+    "semantic_hash": ""
+  },
+  "assets/characters/scripts/render_views.py": {
+    "mtime": 1795930626.2871008,
+    "seen": 1795935069.0190585,
+    "ast_hash": "2bc8e5efa5e55dc684bac28987d3a9ae",
+    "semantic_hash": ""
+  },
+  "assets/characters/scripts/verify_glb.py": {
+    "mtime": 1795929755.9898565,
+    "seen": 1795935069.0190623,
+    "ast_hash": "a38b11a8808a39c75af74c4844bd87d1",
+    "semantic_hash": ""
+  },
+  "assets/characters/scripts/verify_poko.py": {
+    "mtime": 1795929385.796417,
+    "seen": 1795935069.019069,
+    "ast_hash": "5f4ffee5df23505ab0927d7fd4b8d5c7",
+    "semantic_hash": ""
+  },
+  "assets/characters/Poko_README.txt": {
+    "mtime": 1795934768.2329917,
+    "seen": 1795935069.7353716,
+    "ast_hash": "b06562a806cdda2a67cd1230d0565649",
+    "semantic_hash": ""
+  },
+  "assets/characters/renders/01_front.png": {
+    "mtime": 1795934579.1862032,
+    "seen": 1795935071.7598414,
+    "ast_hash": "509e37bf627186f23ccf4ef519992cbc",
+    "semantic_hash": ""
+  },
+  "assets/characters/renders/02_back.png": {
+    "mtime": 1795934583.7722926,
+    "seen": 1795935071.7598505,
+    "ast_hash": "7cfba1289b2ee425736372a8e2134378",
+    "semantic_hash": ""
+  },
+  "assets/characters/renders/03_left.png": {
+    "mtime": 1795934585.8623908,
+    "seen": 1795935071.7598555,
+    "ast_hash": "020c49830ee8fe6b5d09c6a106b7655f",
+    "semantic_hash": ""
+  },
+  "assets/characters/renders/04_right.png": {
+    "mtime": 1795934588.196496,
+    "seen": 1795935071.759864,
+    "ast_hash": "f408045ff41ee51072805073eaeb4e72",
+    "semantic_hash": ""
+  },
+  "assets/characters/renders/05_top.png": {
+    "mtime": 1795934590.2880528,
+    "seen": 1795935071.75987,
+    "ast_hash": "2c10340a09ac99e8296e120d9a44df14",
+    "semantic_hash": ""
+  },
+  "assets/characters/renders/06_bottom.png": {
+    "mtime": 1795934592.2661934,
+    "seen": 1795935071.7598746,
+    "ast_hash": "282a568669582126941d3f7b80697597",
+    "semantic_hash": ""
+  },
+  "assets/characters/renders/07_three_quarter.png": {
+    "mtime": 1795934595.3644712,
+    "seen": 1795935071.7598794,
+    "ast_hash": "95a531ac2ce4ef5f2a4feedb86b72ac8",
+    "semantic_hash": ""
+  },
+  "assets/characters/renders/08_head_closeup.png": {
+    "mtime": 1795934599.0314264,
+    "seen": 1795935071.7598834,
+    "ast_hash": "cbe7647680d3c4174a0c97cc38603299",
+    "semantic_hash": ""
+  },
+  "assets/characters/renders/09_rig_rest.png": {
+    "mtime": 1795934609.7589474,
+    "seen": 1795935071.7598877,
+    "ast_hash": "a341559e71ac2ea8d41ec3028ff5563f",
+    "semantic_hash": ""
+  },
+  "assets/characters/renders/10_rig_arms_raised.png": {
+    "mtime": 1795934616.4140613,
+    "seen": 1795935071.7598915,
+    "ast_hash": "49feb5b015983dfcc893ca962cbdaea5",
+    "semantic_hash": ""
+  },
+  "assets/characters/renders/11_walk_pose.png": {
+    "mtime": 1795934622.9939194,
+    "seen": 1795935071.759897,
+    "ast_hash": "61851bb3a5ce2740fc53fdd1a774c335",
+    "semantic_hash": ""
+  },
+  "assets/characters/renders/12_material_preview.png": {
+    "mtime": 1795934627.8945162,
+    "seen": 1795935071.7599025,
+    "ast_hash": "52bafa6e1be2b1813f3ec26c9e2bab8a",
+    "semantic_hash": ""
+  },
+  "assets/characters/renders/13_uv_layout.png": {
+    "mtime": 1795934629.895429,
+    "seen": 1795935071.7599082,
+    "ast_hash": "30465cdcd4d22e2cb38385d75b20d769",
+    "semantic_hash": ""
+  },
+  "assets/characters/renders/14_reimport.png": {
+    "mtime": 1795934800.0485694,
+    "seen": 1795935071.7599125,
+    "ast_hash": "f8bc685ecb4d33b8dee3200206498b56",
+    "semantic_hash": ""
+  },
+  "assets/characters/textures/Poko_Body_BaseColor.png": {
+    "mtime": 1795934551.8405364,
+    "seen": 1795935071.7599177,
+    "ast_hash": "f64c931c4ee52e0eac7e82210e4c3940",
+    "semantic_hash": ""
+  },
+  "assets/characters/textures/face_default.png": {
+    "mtime": 1795934552.3431046,
+    "seen": 1795935071.759922,
+    "ast_hash": "0f6e67af6d886f838618817c0f6c48e5",
     "semantic_hash": ""
   },
   ".agents/skills/superpowers-main/tests/brainstorm-server/package-lock.json": {
