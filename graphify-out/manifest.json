@@ -474,9 +474,9 @@
     "semantic_hash": ""
   },
   "CHANGELOG.md": {
-    "mtime": 1795777211.829969,
-    "seen": 1795838133.853168,
-    "ast_hash": "869ee6e90f1112e42611b34100b41ae5",
+    "mtime": 1795935646.090422,
+    "seen": 1795981806.584052,
+    "ast_hash": "3dae73afeddbdfeb9b168303722fbc3a",
     "semantic_hash": ""
   },
   "CLAUDE.md": {
@@ -486,9 +486,9 @@
     "semantic_hash": ""
   },
   "CMakeLists.txt": {
-    "mtime": 1795923365.683394,
-    "seen": 1795923726.677372,
-    "ast_hash": "e62e4d58dddb633437f87db83d585fc8",
+    "mtime": 1795955702.896839,
+    "seen": 1795981806.5845475,
+    "ast_hash": "0c7416973b0ba3cb5b7e5ac58bb2a3cb",
     "semantic_hash": ""
   },
   "CODE_OF_CONDUCT.md": {
@@ -504,9 +504,9 @@
     "semantic_hash": ""
   },
   "README.md": {
-    "mtime": 1795777211.8362293,
-    "seen": 1795838133.854232,
-    "ast_hash": "b40c4e76e831aa059a9489715cb8e773",
+    "mtime": 1795981845.6147912,
+    "seen": 1795982106.0939133,
+    "ast_hash": "bc7185bbbc462f9512417ad9646f2099",
     "semantic_hash": ""
   },
   "SECURITY.md": {
@@ -534,9 +534,9 @@
     "semantic_hash": ""
   },
   "docs/build.md": {
-    "mtime": 1795777211.881115,
-    "seen": 1795838133.857392,
-    "ast_hash": "fb21c1e34b7e47648216cdb2b8649d08",
+    "mtime": 1795979990.9503803,
+    "seen": 1795981806.5901594,
+    "ast_hash": "36a855f1324760c072fe6ed509d6bd66",
     "semantic_hash": ""
   },
   "docs/eng01-eng02-hardening-evidence.txt": {
@@ -702,9 +702,9 @@
     "semantic_hash": ""
   },
   "docs/plan/02-work-queue.md": {
-    "mtime": 1795865798.438303,
-    "seen": 1795868138.1500332,
-    "ast_hash": "be9a4294072ca6561b37129c6e78103a",
+    "mtime": 1795981851.124696,
+    "seen": 1795982106.1268754,
+    "ast_hash": "2aa2e8ee74b1d2a51af3a29a64e11ce7",
     "semantic_hash": ""
   },
   "docs/plan/03-architecture.md": {
@@ -863,16 +863,10 @@
     "ast_hash": "292421dc6040e7e52075636aade8a1b9",
     "semantic_hash": ""
   },
-  "docs/plan/29-boyr6-character-adaptation.md": {
-    "mtime": 1795325324.731102,
-    "seen": 1795326781.8755684,
-    "ast_hash": "083391f76370cd5bffd1468e02a62820",
-    "semantic_hash": ""
-  },
   "docs/plan/README.md": {
-    "mtime": 1795520105.6200416,
-    "seen": 1795520128.7898972,
-    "ast_hash": "1d91806434d39e6d6055daf6c34a3458",
+    "mtime": 1795981845.6147912,
+    "seen": 1795982106.144962,
+    "ast_hash": "22e3c2d2d46c156e55e4610831b3e2de",
     "semantic_hash": ""
   },
   "docs/repos.md": {
@@ -882,15 +876,15 @@
     "semantic_hash": ""
   },
   "docs/structure-plan.md": {
-    "mtime": 1795325323.3396635,
-    "seen": 1795326781.8755863,
-    "ast_hash": "dae0a88ffdbc4832d0c5570da3c05dc5",
+    "mtime": 1795979990.9503803,
+    "seen": 1795981806.6426914,
+    "ast_hash": "23bc8ad2cec694138c3505871383b4ff",
     "semantic_hash": ""
   },
   "docs/structure.md": {
-    "mtime": 1795777211.8993285,
-    "seen": 1795838133.886452,
-    "ast_hash": "8093328a332ef4181379a9b95f43f4ba",
+    "mtime": 1795935610.907766,
+    "seen": 1795981806.6426992,
+    "ast_hash": "4d1fddaea09be4d06efb17219c775e4e",
     "semantic_hash": ""
   },
   "engine/README.md": {
@@ -1152,9 +1146,9 @@
     "semantic_hash": ""
   },
   "engine/resource/tests/unit/pokomesh_test.cpp": {
-    "mtime": 1795847324.8770986,
-    "seen": 1795850464.5045204,
-    "ast_hash": "a16af1b464a255aaa4a3c0f4a6f3a841",
+    "mtime": 1795956103.744038,
+    "seen": 1795981805.6119711,
+    "ast_hash": "9ec1076290dda516549242e98f01c260",
     "semantic_hash": ""
   },
   "engine/rhi/include/poko/rhi/device/vulkan_mesh_pass.hpp": {
@@ -2472,9 +2466,9 @@
     "semantic_hash": ""
   },
   "docs/eng-progress.md": {
-    "mtime": 1795930373.4169579,
-    "seen": 1795935069.7372737,
-    "ast_hash": "8310147b5d08f099551767dc121f2f14",
+    "mtime": 1795956109.5406065,
+    "seen": 1795981806.5902004,
+    "ast_hash": "b636f1b6cdde88187f5619cfecd2fe69",
     "semantic_hash": ""
   },
   "docs/mute-progress.md": {
@@ -44742,15 +44736,15 @@
     "semantic_hash": ""
   },
   "engine/resource/include/poko/resource/gltf_import.hpp": {
-    "mtime": 1795837388.9412203,
-    "seen": 1795838133.4097707,
-    "ast_hash": "4513f4e7c8834414495b53c5220923e2",
+    "mtime": 1795955426.7681868,
+    "seen": 1795981805.6045332,
+    "ast_hash": "2cb94e097e95aba6a3af5a9aa096e26c",
     "semantic_hash": ""
   },
   "engine/resource/src/gltf_import.cpp": {
-    "mtime": 1795837621.4264686,
-    "seen": 1795838133.4109173,
-    "ast_hash": "28043c12357cdc89257a84484ad14ff9",
+    "mtime": 1795955945.024607,
+    "seen": 1795981805.608313,
+    "ast_hash": "27c98279ca6059aa3b88643053e17c1f",
     "semantic_hash": ""
   },
   "engine/rhi/include/poko/rhi/device/vulkan_shell_ui_pass.hpp": {
@@ -46571,42 +46565,6 @@
     "ast_hash": "e45dc114e52340edb548531c6ecf5651",
     "semantic_hash": ""
   },
-  ".agent-sync/README.md": {
-    "mtime": 1795915285.4464705,
-    "seen": 1795919835.0680544,
-    "ast_hash": "3e39da0344f3b248954c19ed1d51a709",
-    "semantic_hash": ""
-  },
-  ".agent-sync/messages/20261129-0002-poko-agent-to-antigravity-agent-re-decisions.md": {
-    "mtime": 1795910573.0676062,
-    "seen": 1795911428.7338426,
-    "ast_hash": "3b88a2aefef65a2f3f4e499b65087051",
-    "semantic_hash": ""
-  },
-  ".agent-sync/messages/20261129-0018-poko-agent-to-antigravity-agent-cmakelists-free.md": {
-    "mtime": 1795911090.0764413,
-    "seen": 1795911428.733848,
-    "ast_hash": "ce0d9fac73578380031a7ac42484fe24",
-    "semantic_hash": ""
-  },
-  ".agent-sync/messages/20261129-0740-poko-agent-to-antigravity-agent-read-me-first.md": {
-    "mtime": 1795910387.9440286,
-    "seen": 1795911428.7338524,
-    "ast_hash": "9977e1abbc48aae7003ebf774aa7bff8",
-    "semantic_hash": ""
-  },
-  ".agent-sync/messages/20261129-0802-antigravity-agent-to-poko-agent-re-read-me-first.md": {
-    "mtime": 1795910450.8324814,
-    "seen": 1795911428.7338567,
-    "ast_hash": "53021ea8fe19c745533a94f5b7873a58",
-    "semantic_hash": ""
-  },
-  ".agent-sync/messages/20261129-0806-antigravity-agent-to-poko-agent-eng34-stumin-ready.md": {
-    "mtime": 1795910766.3576758,
-    "seen": 1795911428.7338612,
-    "ast_hash": "ef42224c32ca261f2b5a527801be039f",
-    "semantic_hash": ""
-  },
   "AGENTS.md": {
     "mtime": 1795911747.0072274,
     "seen": 1795915204.6808388,
@@ -46715,48 +46673,6 @@
     "ast_hash": "7418c06b3dc6b875c45cc0925890448c",
     "semantic_hash": ""
   },
-  "tools/agentsync/bus.py": {
-    "mtime": 1795912564.041943,
-    "seen": 1795915203.7206428,
-    "ast_hash": "55187223ae5f110991d3350d18de2a92",
-    "semantic_hash": ""
-  },
-  ".agent-sync/claims/ENG-34-fix/owner.txt": {
-    "mtime": 1795914754.5890274,
-    "seen": 1795915203.7256732,
-    "ast_hash": "8fa8cbbf9e4854ba766e242de70d5a55",
-    "semantic_hash": ""
-  },
-  ".agent-sync/claims/ENG-35B/owner.txt": {
-    "mtime": 1795913410.285037,
-    "seen": 1795915203.7256813,
-    "ast_hash": "897545120f1c5a1ea70d2f737702393e",
-    "semantic_hash": ""
-  },
-  ".agent-sync/claims/ENG-35/owner.txt": {
-    "mtime": 1795914754.595444,
-    "seen": 1795915203.725688,
-    "ast_hash": "ca3775788a22c3c8be218c7e7b0c1835",
-    "semantic_hash": ""
-  },
-  ".agent-sync/claims/ENG-36/owner.txt": {
-    "mtime": 1795914754.5770295,
-    "seen": 1795915203.7256942,
-    "ast_hash": "20510ab005a2c8fe63c5611ba822be60",
-    "semantic_hash": ""
-  },
-  ".agent-sync/claims/MUT-45/owner.txt": {
-    "mtime": 1795914754.6044502,
-    "seen": 1795915203.7257054,
-    "ast_hash": "945a0f37cec5529130f8660ee2a3157a",
-    "semantic_hash": ""
-  },
-  ".agent-sync/messages/20261129-0027-poko-agent-to-antigravity-agent-live-bus-and-roles.md": {
-    "mtime": 1795911753.700547,
-    "seen": 1795915203.7269237,
-    "ast_hash": "6b07e8301b1e85ad64295822fe791b2f",
-    "semantic_hash": ""
-  },
   "client/windows/bridge/include/poko/shell/demo_loop.hpp": {
     "mtime": 1795917503.319147,
     "seen": 1795919834.8483546,
@@ -46785,12 +46701,6 @@
     "mtime": 1795918093.2247555,
     "seen": 1795919834.8629556,
     "ast_hash": "b814ce110d3901f4cfbc4884b7c90110",
-    "semantic_hash": ""
-  },
-  ".agent-sync/claims/POKOX-R2/owner.txt": {
-    "mtime": 1795918839.0094469,
-    "seen": 1795919835.0704336,
-    "ast_hash": "e23583933f12f978b5179dddc344b7f2",
     "semantic_hash": ""
   },
   "assets/characters/reference.webp": {
@@ -46872,9 +46782,9 @@
     "semantic_hash": ""
   },
   "assets/characters/Poko_README.txt": {
-    "mtime": 1795934768.2329917,
-    "seen": 1795935069.7353716,
-    "ast_hash": "b06562a806cdda2a67cd1230d0565649",
+    "mtime": 1795935730.6900964,
+    "seen": 1795981806.5862987,
+    "ast_hash": "2eae7cf2eed6be453c6b7ee0532237eb",
     "semantic_hash": ""
   },
   "assets/characters/renders/01_front.png": {
@@ -46956,9 +46866,9 @@
     "semantic_hash": ""
   },
   "assets/characters/renders/14_reimport.png": {
-    "mtime": 1795934800.0485694,
-    "seen": 1795935071.7599125,
-    "ast_hash": "f8bc685ecb4d33b8dee3200206498b56",
+    "mtime": 1795953590.6251857,
+    "seen": 1795981809.998393,
+    "ast_hash": "5f408714d1040e5781aa59dd1ff4aca2",
     "semantic_hash": ""
   },
   "assets/characters/textures/Poko_Body_BaseColor.png": {
@@ -46971,6 +46881,18 @@
     "mtime": 1795934552.3431046,
     "seen": 1795935071.759922,
     "ast_hash": "0f6e67af6d886f838618817c0f6c48e5",
+    "semantic_hash": ""
+  },
+  "tools/assetpack/glb_to_pmes.cpp": {
+    "mtime": 1795955637.8637576,
+    "seen": 1795981805.8338785,
+    "ast_hash": "3560aa39438499ff1de1842f0ef11dde",
+    "semantic_hash": ""
+  },
+  "assets/characters/Poko.md": {
+    "mtime": 1795955807.7205946,
+    "seen": 1795981806.5862868,
+    "ast_hash": "398d48d00bfa38eae72d4e84b234d2fb",
     "semantic_hash": ""
   },
   ".agents/skills/superpowers-main/tests/brainstorm-server/package-lock.json": {
