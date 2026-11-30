@@ -46566,9 +46566,9 @@
     "semantic_hash": ""
   },
   "AGENTS.md": {
-    "mtime": 1795911747.0072274,
-    "seen": 1795915204.6808388,
-    "ast_hash": "d48ea53fa6be1a668b6b44b5a472e513",
+    "mtime": 1795994087.7568784,
+    "seen": 1795994838.4721954,
+    "ast_hash": "cedf2e42102be8af14664abc08acc178",
     "semantic_hash": ""
   },
   "client/windows/bridge/include/poko/shell/scene_startup.hpp": {
@@ -46893,6 +46893,180 @@
     "mtime": 1795955807.7205946,
     "seen": 1795981806.5862868,
     "ast_hash": "398d48d00bfa38eae72d4e84b234d2fb",
+    "semantic_hash": ""
+  },
+  "docs/plan/29-boyr6-character-adaptation.md": {
+    "mtime": 1795982220.712539,
+    "seen": 1795984331.6578584,
+    "ast_hash": "bc3f7cac72fc69e2510d03c17a135595",
+    "semantic_hash": ""
+  },
+  ".agent-sync/registry/poko-assets.json": {
+    "mtime": 1795992740.437634,
+    "seen": 1795994836.2412915,
+    "ast_hash": "83b4377762117d873f55488217f6b618",
+    "semantic_hash": ""
+  },
+  ".agent-sync/registry/poko-client.json": {
+    "mtime": 1795992741.2776134,
+    "seen": 1795994836.2413137,
+    "ast_hash": "7e39b1a39d9ad4c105fd84fc2038af89",
+    "semantic_hash": ""
+  },
+  ".agent-sync/registry/poko-economy.json": {
+    "mtime": 1795992742.068004,
+    "seen": 1795994836.241323,
+    "ast_hash": "1e911858569fed7a219f0fd3f390b7c6",
+    "semantic_hash": ""
+  },
+  ".agent-sync/registry/poko-engine.json": {
+    "mtime": 1795992737.4580257,
+    "seen": 1795994836.2413297,
+    "ast_hash": "f9cbf896b4d9432de0968e67ec25ae57",
+    "semantic_hash": ""
+  },
+  ".agent-sync/registry/poko-identity.json": {
+    "mtime": 1795992739.6736267,
+    "seen": 1795994836.2413363,
+    "ast_hash": "79a9f4dc2ce4398538ec41ef2ebba5b7",
+    "semantic_hash": ""
+  },
+  ".agent-sync/registry/poko-mute.json": {
+    "mtime": 1795992738.2205007,
+    "seen": 1795994836.241341,
+    "ast_hash": "b7ba18e408b1119939ab004643579660",
+    "semantic_hash": ""
+  },
+  ".agent-sync/registry/poko-net.json": {
+    "mtime": 1795992738.9183266,
+    "seen": 1795994836.2413476,
+    "ast_hash": "de6963143b0da7903fdbdbcfdce799ee",
+    "semantic_hash": ""
+  },
+  ".agent-sync/registry/poko-ops.json": {
+    "mtime": 1795992742.8104565,
+    "seen": 1795994836.241352,
+    "ast_hash": "bbbff5f9771c9476896115ec36e6dbd5",
+    "semantic_hash": ""
+  },
+  ".agent-sync/registry/poko-reviewer.json": {
+    "mtime": 1795992745.1791942,
+    "seen": 1795994836.2413568,
+    "ast_hash": "474be1fbaa38d2ca3c3201795e1d19c1",
+    "semantic_hash": ""
+  },
+  ".agent-sync/registry/poko-tester.json": {
+    "mtime": 1795992743.5911057,
+    "seen": 1795994836.2413616,
+    "ast_hash": "ca4ea15f111bdb36fb33afe293f9bc2b",
+    "semantic_hash": ""
+  },
+  ".agent-sync/registry/poko-verifier.json": {
+    "mtime": 1795992744.4285514,
+    "seen": 1795994836.2413666,
+    "ast_hash": "76f6357cde536dacd0f2ccd601f283ca",
+    "semantic_hash": ""
+  },
+  "office/package.json": {
+    "mtime": 1795987099.379095,
+    "seen": 1795994837.6876557,
+    "ast_hash": "0306b241eda6f027eaf45edf321255bc",
+    "semantic_hash": ""
+  },
+  "office/server.js": {
+    "mtime": 1795987099.4600575,
+    "seen": 1795994837.6876655,
+    "ast_hash": "af38fabff8d44bf2a0ea3dfe1df5e50e",
+    "semantic_hash": ""
+  },
+  "office/src/agents.js": {
+    "mtime": 1795987099.4698844,
+    "seen": 1795994837.6876707,
+    "ast_hash": "59f0381a5c41ee990de3fc016d97dee8",
+    "semantic_hash": ""
+  },
+  "office/src/dialogue.js": {
+    "mtime": 1795987099.4802182,
+    "seen": 1795994837.6876755,
+    "ast_hash": "5093155e4e10aa404fa53491a6a4a98f",
+    "semantic_hash": ""
+  },
+  "office/src/llm.js": {
+    "mtime": 1795987099.4891007,
+    "seen": 1795994837.68768,
+    "ast_hash": "085900899109eed1734a71d1034e6a21",
+    "semantic_hash": ""
+  },
+  "office/src/memory.js": {
+    "mtime": 1795987099.4965694,
+    "seen": 1795994837.6876848,
+    "ast_hash": "2dfbac51cbcb09e86df3ae310d18c14d",
+    "semantic_hash": ""
+  },
+  "office/src/rng.js": {
+    "mtime": 1795987099.505009,
+    "seen": 1795994837.6876893,
+    "ast_hash": "6f3819be17923fd721a5e99c56d42063",
+    "semantic_hash": ""
+  },
+  "office/src/sim.js": {
+    "mtime": 1795987099.5142815,
+    "seen": 1795994837.687694,
+    "ast_hash": "893b2125efe072b1eb4a0d607037d92d",
+    "semantic_hash": ""
+  },
+  "office/src/world.js": {
+    "mtime": 1795987099.5233433,
+    "seen": 1795994837.6877003,
+    "ast_hash": "dd254e092b2b1706e9c6867498b0f634",
+    "semantic_hash": ""
+  },
+  "office/web/main.js": {
+    "mtime": 1795987099.5424354,
+    "seen": 1795994837.687705,
+    "ast_hash": "d26947915c37410cbee3ba85ee5b9851",
+    "semantic_hash": ""
+  },
+  "tools/agentsync/bus.py": {
+    "mtime": 1795994804.0623207,
+    "seen": 1795994837.7367218,
+    "ast_hash": "4cac24da7b576c5c8720398b313b0dfd",
+    "semantic_hash": ""
+  },
+  "tools/agentsync/eval_team.py": {
+    "mtime": 1795994365.0454102,
+    "seen": 1795994837.7367296,
+    "ast_hash": "5ed90659fe4a1675499258ef496be312",
+    "semantic_hash": ""
+  },
+  "tools/agentsync/gen_queue.py": {
+    "mtime": 1795994336.0572586,
+    "seen": 1795994837.736737,
+    "ast_hash": "a6984cd6dae25506ae883e2f04940ace",
+    "semantic_hash": ""
+  },
+  "tools/agentsync/roster.py": {
+    "mtime": 1795994784.581117,
+    "seen": 1795994837.7367432,
+    "ast_hash": "4ed43d0643ec177f30dd069635ba5917",
+    "semantic_hash": ""
+  },
+  ".agent-sync/README.md": {
+    "mtime": 1795994123.5100176,
+    "seen": 1795994837.74277,
+    "ast_hash": "cd7cd5375e7127b7406cda1e1960fb1a",
+    "semantic_hash": ""
+  },
+  "office/prompts/agent-system.md": {
+    "mtime": 1795987099.388976,
+    "seen": 1795994838.5664923,
+    "ast_hash": "7f42868675f217bcee0227599e48ca94",
+    "semantic_hash": ""
+  },
+  "office/web/index.html": {
+    "mtime": 1795987099.5323317,
+    "seen": 1795994838.566505,
+    "ast_hash": "79b6c564c53ea50db4bbd95e3d7b57b6",
     "semantic_hash": ""
   },
   ".agents/skills/superpowers-main/tests/brainstorm-server/package-lock.json": {
