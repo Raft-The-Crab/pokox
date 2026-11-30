@@ -486,9 +486,9 @@
     "semantic_hash": ""
   },
   "CMakeLists.txt": {
-    "mtime": 1796008186.8596117,
-    "seen": 1796009348.6933289,
-    "ast_hash": "945b3d2c44f06a8d86297385564f26c9",
+    "mtime": 1796012719.784939,
+    "seen": 1796013380.3448396,
+    "ast_hash": "34291ff13a5143ea34b70a82e94ab29a",
     "semantic_hash": ""
   },
   "CODE_OF_CONDUCT.md": {
@@ -2472,9 +2472,9 @@
     "semantic_hash": ""
   },
   "docs/mute-progress.md": {
-    "mtime": 1796008496.1047862,
-    "seen": 1796009348.7218401,
-    "ast_hash": "a70e66c03f4c3914b5a762194fc329af",
+    "mtime": 1796013011.228953,
+    "seen": 1796013380.386928,
+    "ast_hash": "35f4ef5d1b5a6f1468581fb0be1aaa85",
     "semantic_hash": ""
   },
   "mute/include/poko/mute/hostcall.hpp": {
@@ -46674,21 +46674,21 @@
     "semantic_hash": ""
   },
   "client/windows/bridge/include/poko/shell/demo_loop.hpp": {
-    "mtime": 1796008103.0501823,
-    "seen": 1796009347.4493232,
-    "ast_hash": "127ce7bba18eb383c3486b23b6defe08",
+    "mtime": 1796012298.3557136,
+    "seen": 1796013379.0970352,
+    "ast_hash": "1e1ab032808bb68a3072bbab1fff4fed",
     "semantic_hash": ""
   },
   "client/windows/bridge/src/demo_loop.cpp": {
-    "mtime": 1796008074.0921738,
-    "seen": 1796009347.4589386,
-    "ast_hash": "a6c4f2d38be1b307411625f05a0345b7",
+    "mtime": 1796013345.1130662,
+    "seen": 1796013379.1047354,
+    "ast_hash": "5cff0593567aef97f5af20a0e414f0d3",
     "semantic_hash": ""
   },
   "client/windows/bridge/tests/unit/demo_loop_test.cpp": {
-    "mtime": 1796008375.355645,
-    "seen": 1796009347.4627035,
-    "ast_hash": "0f7c3e1a08badb6ba0d73df1469ff01a",
+    "mtime": 1796012916.0802987,
+    "seen": 1796013379.106183,
+    "ast_hash": "8cfcd6c7e1ea13e7413445d06a192e90",
     "semantic_hash": ""
   },
   "client/windows/bridge/tests/unit/test_demo_determinism.py": {
@@ -47367,6 +47367,12 @@
     "mtime": 1796006891.0739558,
     "seen": 1796009347.862513,
     "ast_hash": "39d7323720bbe48dafd26fa6adf4685b",
+    "semantic_hash": ""
+  },
+  "client/windows/bridge/tools/demo_window.cpp": {
+    "mtime": 1796012812.1784146,
+    "seen": 1796013379.1174135,
+    "ast_hash": "55f5a9916dbd749a21754ecb9c24f0de",
     "semantic_hash": ""
   },
   ".agents/skills/superpowers-main/tests/brainstorm-server/package-lock.json": {
