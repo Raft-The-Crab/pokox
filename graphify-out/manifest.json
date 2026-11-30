@@ -486,9 +486,9 @@
     "semantic_hash": ""
   },
   "CMakeLists.txt": {
-    "mtime": 1796033056.4913988,
-    "seen": 1796033656.7188146,
-    "ast_hash": "9b1e35365cf27a18fe7f91104a7e78d4",
+    "mtime": 1796034105.5610802,
+    "seen": 1796034500.651623,
+    "ast_hash": "b37ef01f46018d1f267229d258a41f82",
     "semantic_hash": ""
   },
   "CODE_OF_CONDUCT.md": {
@@ -702,9 +702,9 @@
     "semantic_hash": ""
   },
   "docs/plan/02-work-queue.md": {
-    "mtime": 1796033406.947142,
-    "seen": 1796033656.7606761,
-    "ast_hash": "4781861b589838a9d5af2ea30cfa54a4",
+    "mtime": 1796034244.3087533,
+    "seen": 1796034500.6955056,
+    "ast_hash": "74681f065e2001cdcbe7b65428dbd692",
     "semantic_hash": ""
   },
   "docs/plan/03-architecture.md": {
@@ -2466,9 +2466,9 @@
     "semantic_hash": ""
   },
   "docs/eng-progress.md": {
-    "mtime": 1796033406.945135,
-    "seen": 1796033656.7355933,
-    "ast_hash": "734c914a3d8e4766777d027f12127a23",
+    "mtime": 1796034263.0259843,
+    "seen": 1796034500.6702454,
+    "ast_hash": "1c7fdb43f2c4c74acf8b91da1a45859a",
     "semantic_hash": ""
   },
   "docs/mute-progress.md": {
@@ -46083,6 +46083,24 @@
     "mtime": 1796033126.8391445,
     "seen": 1796033656.1166792,
     "ast_hash": "5fbe4dac2479428e65d0a67c9b60f92b",
+    "semantic_hash": ""
+  },
+  "studio/shared/ui_document/include/poko/studio/ui_layout.hpp": {
+    "mtime": 1796034128.8229394,
+    "seen": 1796034500.0510116,
+    "ast_hash": "da682bd2fcd780b5f7fca0269df69e4d",
+    "semantic_hash": ""
+  },
+  "studio/shared/ui_document/src/ui_layout.cpp": {
+    "mtime": 1796034054.788691,
+    "seen": 1796034500.0519755,
+    "ast_hash": "f9e8e27fd718e988ed7f83d374e93bd9",
+    "semantic_hash": ""
+  },
+  "studio/shared/ui_document/tests/unit/ui_layout_test.cpp": {
+    "mtime": 1796034195.9445817,
+    "seen": 1796034500.052967,
+    "ast_hash": "d569dc6dce53d85bb88be84b62d065f1",
     "semantic_hash": ""
   },
   ".agents/skills/superpowers-main/tests/brainstorm-server/package-lock.json": {
