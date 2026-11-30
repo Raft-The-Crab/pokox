@@ -1,17 +1,17 @@
 # Graph Report - Project Poko  (2026-11-30)
 
 ## Corpus Check
-- 3032 files · ~3,332,686 words
+- 3038 files · ~3,336,392 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 931 file(s) not represented in the graph (top: (none) 623, .mute 64, .ast 56)
 
 ## Summary
-- 35423 nodes · 60988 edges · 3017 communities (2740 shown, 277 thin omitted)
-- Extraction: 90% EXTRACTED · 10% INFERRED · 0% AMBIGUOUS · INFERRED: 6113 edges (avg confidence: 0.87)
+- 35612 nodes · 61334 edges · 3057 communities (2768 shown, 289 thin omitted)
+- Extraction: 90% EXTRACTED · 10% INFERRED · 0% AMBIGUOUS · INFERRED: 6120 edges (avg confidence: 0.87)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `17bb88bd`
+- Built from commit: `da382262`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -23,19 +23,19 @@
 - CheckListLayout.kt
 - S
 - with
-- forest_props.py
+- math
 - box
-- sugar_map.py
+- Recipes
 - test_workflow.py
 - Scheduler
-- crash.cpp
+- Report
 - sys
 - Prop
 - Build status
 - build_tool.cpp
 - video.py
 - .raw
-- TypeTag
+- Position
 - Token
 - 02 — Ordered work queue
 - random
@@ -49,7 +49,7 @@
 - HostcallDef
 - BufferDesc
 - GoldenHarnessTests
-- tube
+- run_dual_target_tests.py
 - 07 — Matchmaker, slots and donated servers
 - 17 — Identity and security
 - 22 — Engine RHI
@@ -107,7 +107,7 @@
 - Contributor Covenant Code of Conduct
 - IDeviceObject
 - HostServer
-- evaluator_test.cpp
+- SceneStartupSession
 - Community Guidelines (draft)
 - Developer Agreement (draft)
 - Moderator Code of Conduct (draft)
@@ -123,7 +123,7 @@
 - Privacy Policy (draft)
 - 01 — Roadmap and gates
 - numpy
-- load_versioned_cbor
+- cbor_schema_test.cpp
 - rules
 - replay_ring.hpp
 - ISwapChain
@@ -155,7 +155,7 @@
 - GridfinityBin
 - DeviceRouter
 - FixedVec3
-- EmitResult
+- Parser
 - Engine reorganization and ENG-01–03 review
 - Data map (LEG-03)
 - hull
@@ -186,7 +186,7 @@
 - TextureData
 - Opcode
 - Safe C++ Idioms
-- runtime_test.cpp
+- World
 - IDeviceContext
 - run_register_vm
 - resource_retirement_test.cpp
@@ -196,7 +196,7 @@
 - Lowerer
 - server.cjs
 - dune_map.py
-- ActionListLayout.kt
+- SearchToolBarLayout.kt
 - pet_map.py
 - TextureDesc
 - scene.rs
@@ -210,7 +210,7 @@
 - DescriptorTable
 - C++20 Features (Default Practice)
 - RefCntAutoPtr
-- SemanticResult
+- Node
 - Variant Analysis Report
 - RenderError
 - Chain
@@ -225,7 +225,7 @@
 - TextureDesc
 - r2b
 - BlockProp
-- parse_declarations
+- pytest
 - Contracts
 - linux-lit-cube-golden
 - DeclarationErrorCode
@@ -249,14 +249,14 @@
 - wear-compose-m3/SKILL.md
 - Instruction
 - SamplerDesc
-- ByteArray
+- NodeType
 - linux-build
 - town_map.py
 - void_map.py
 - poko_shell.h
 - windows-build
 - Integration review — 2026-11-22
-- CharacterController
+- glance-canonical-layouts/SKILL.md
 - bone_hydra_brick.py
 - GraphicsPipelineStateCreateInfo
 - TextureDesc
@@ -277,7 +277,7 @@
 - Variant Analysis
 - ws_handshake.hpp
 - roblox_export.py
-- foundation/tests/unit/allocator_test.cpp
+- demo_window.cpp
 - Linux graphics setup and review — 2026-11-22
 - CharacterController
 - AggregateStore
@@ -299,7 +299,7 @@
 - lich_king_brick.py
 - plus_map.py
 - DrawIndexedAttribs
-- Knowledge Gaps
+- crash.cpp
 - MaterialBinding
 - PokoActivity
 - DeclarationAst
@@ -345,7 +345,7 @@
 - Project layout check — 2026-11-22
 - FakeContext
 - swamp_croc_brick.py
-- Position
+- Parser
 - tyrant_rex_brick.py
 - cbor.cpp
 - ElementFX
@@ -360,16 +360,16 @@
 - Matchmaker
 - Android skills
 - gen_trees.py
-- square
+- VisualSolver
 - Audit findings and open work
 - TouchCache
 - release-notes.md
 - descriptor_table.cpp
 - war_mech_brick.py
-- paint
+- Value
 - FrameStats
 - FrameHeader
-- ResolvedPackage
+- resolve_packages
 - 04 — Mute language and VM
 - ElementProfile
 - LocalConsoleServer
@@ -377,18 +377,18 @@
 - ProjectionGate
 - Configure fast-follow and on-demand delivery
 - moon_map.py
-- Two-target gate evidence — 2026-11-26 (G2)
-- EvalErrorCode
+- OpenGLESClearBackend
+- opengles_native_activity.cpp
 - MSVC Toolchain (this machine)
 - gridfinity.py
 - cases
 - Kind
 - Component
 - OpenGLClearESRenderer::Impl
-- analyze_determinism
+- parse_declarations
 - Map quality checklist (run on every render pass)
 - VmCore::VmCore
-- Asset & Blender Rules (Universal / PokoX)
+- Asset & Blender Rules.md
 - kraken_brick.py
 - lib.rs
 - MUT-13 — Mute v1 scope and API matrix (APPROVED)
@@ -401,20 +401,20 @@
 - Worktree Rototill: Detect-and-Defer
 - test_agent_loop.py
 - Tree
-- vfs.cpp
+- VfsErrc
 - CVarFlag
-- PokoNativeBridge
+- PokoActivity
 - SemanticErrorCode
-- mesh_io.py
+- wd
 - JitterBuffer
 - UdpSocket
 - credential-issuer/SKILL.md
 - resources-and-assets.md
 - behavior-changes-17.md
-- stress_test.cpp
+- parse_arithmetic
 - frost_mammoth_brick.py
 - test-sync-to-codex-plugin.sh
-- cad-skill-main/tests/conftest.py
+- VisualWorld
 - docs/README.md
 - mlkit-agent-api/SKILL.md
 - Problems Identified
@@ -440,24 +440,24 @@
 - ENG-17 — Async load queue
 - SearchToolBarLayout.kt
 - DeclarationKind
-- generate_report.py
+- play_store_scraper.py
 - implement-phone-number-verification.md
 - Pool
 - 12 — App interface (egui and Kotlin)
 - Tree
-- charge_chain
-- ENG-04 — desktop fallback clear prototype (in progress)
+- mesh
+- ConsoleLog
 - host_test.cpp
-- ModuleInfo
+- ui_document.cpp
 - DeclarationParser
 - MatchQueue
 - LayoutComponents.kt
 - display-glasses-with-jetpack-compose-glimmer/SKILL.md
 - Diagnosing Superpowers Sessions — Design
 - test-skill-registration.mjs
-- VisualSolver
+- VisualBody
 - scene_test.cpp
-- 独立 VFX レビュー
+- Style
 - DescriptorSlot
 - cbor_encode_test.cpp
 - mute-progress.md
@@ -477,7 +477,7 @@
 - steps
 - X
 - InputError
-- create_native_handle
+- Layout
 - ios-to-android/SKILL.md
 - look
 - navigation-3/SKILL.md
@@ -529,7 +529,7 @@
 - Instructions: Mapping Concepts
 - props
 - project-setup-and-gradle.md
-- resolve_packages
+- config_allocation_test.cpp
 - SwapChainDesc
 - SessionTicket
 - push-notifications-fcm.md
@@ -546,12 +546,12 @@
 - props
 - warehouse/roblox_sample/manifest.json
 - props
-- ProgramState
+- SnapshotErrorCode
 - CryptoHostcall
 - opencode/setup.sh
-- BuildResult
+- write_from_handler
 - StatementAst
-- character_blockout.py
+- volcano_tortoise_brick.py
 - egg_map.py
 - RuleParser
 - InputKind
@@ -1984,7 +1984,7 @@
 - Tuft1001
 - Tuft1001_v001
 - Map archetypes: every map must be a different game
-- brush-structure.md
+- jni_compat.hpp
 - crypto_aead.hpp
 - Android skills
 - PkbAuthority
@@ -2043,7 +2043,7 @@
 - INSTALL.md
 - OpenCode Support Design
 - List
-- lint
+- test_scale_beam.py
 - Blender headless — script everything
 - Instructions: Mapping Concepts
 - Instructions: Mapping Concepts
@@ -2053,7 +2053,7 @@
 - Visual Companion Guide
 - test-session-bootstrap.mjs
 - Creation Log: Systematic Debugging Skill
-- FrameGraphError
+- vfs.cpp
 - litert-lm/SKILL.md
 - steps
 - adaptive/SKILL.md
@@ -2092,7 +2092,7 @@
 - test-helpers.sh
 - frost_map.py
 - test-bootstrap-caching.mjs
-- Anti-Patterns: Legacy to Modern C++
+- Vfs::Impl
 - properties
 - SkillBase
 - Knowledge Base H — Rendering & Presentation
@@ -2112,9 +2112,9 @@
 - Systematic Debugging
 - Persuasion Principles for Skill Design
 - Level
-- readme_hero.py
+- ActionMap::decode
 - plus_props_fix.py
-- r8-analyzer/SKILL.md
+- FULL_BUILD_CONFIG_ANALYZER.md
 - CastDriver
 - Animation — rigs that carry motion
 - Performance — budget first, optimise second
@@ -2148,7 +2148,7 @@
 - FirebaseTokenVerifier
 - test_version.py
 - VmCore
-- persistence-and-advanced.md
+- floor
 - Gameplay systems — rules that hold up
 - Godot pipeline — assets that survive the trip
 - Locomotion — the feel layer
@@ -2172,8 +2172,8 @@
 - ENG-03 — Vulkan clear seed, acceptance still open
 - string_view
 - PokoMesh
-- Type
-- 复查循环、证据与交付
+- arcane_train_brick.py
+- AssetHandle
 - steps
 - Camera — the player's only window
 - Concept judge — evidence before a build
@@ -2185,7 +2185,7 @@
 - adb-interaction-testing.md
 - android-profiler/SKILL.md
 - common-patterns.md
-- projected-hardware/SKILL.md
+- access-hardware-projected-context.md
 - Lift drill into superpowers as `evals/` — design
 - Positive-Instruction Redesign of Skill Guidance — Design Spec
 - Strict-Cost SDD — Design Spec
@@ -2195,7 +2195,7 @@
 - test-package-codex-plugin.sh
 - scheduler_test.cpp
 - engage/food.md
-- JsonParser
+- test_privacy.py
 - The skills
 - Audio wire — pick, then hook
 - Boss encounter — rules before spectacle
@@ -2211,7 +2211,7 @@
 - DrawIndexedAttribs
 - compose/index.md
 - Usability principles
-- Reflection (Game-Changer)
+- string_view
 - Superpowers for Kimi Code
 - Platform-neutral config-file references — Phase B design
 - Platform-neutral prose — Phase A design
@@ -2233,7 +2233,7 @@
 - Knowledge Base I — Direction, bosses, and sound
 - Test results
 - Art Direction and Cohesion
-- engage/travel.md
+- Vfs
 - xor_fec.hpp
 - Use explicit cache management
 - structured-output.md
@@ -2243,7 +2243,7 @@
 - Google Play Billing Library 2.0 Release (2019-05-07)
 - play-billing-library-version-upgrade/SKILL.md
 - Data Safety and Privacy Audit
-- PackageErrorCode
+- Theme.kt
 - Testing features
 - navigation.md
 - Prime Radiant Community Code of Conduct
@@ -2252,7 +2252,7 @@
 - Brainstorming
 - test-lint-shell.sh
 - authoring.py
-- studio/README.md
+- EmitError
 - ENG-16 — Asset handle with refcount
 - type
 - additionalProperties
@@ -2283,10 +2283,10 @@
 - version-checklist.md
 - Phase 2: Goal-oriented audit
 - perfetto_trace_recording.md
-- Integration detail
+- PokoNativeBridge
 - Components and Layout
 - Implementing Jetpack Compose Glimmer components
-- SpringConstraint
+- ClothGrid
 - superpowers-main/.github/ISSUE_TEMPLATE/bug_report.md
 - superpowers-main/package.json
 - hooks
@@ -2299,15 +2299,15 @@
 - explorer_build.py
 - ENG-20 — Camera with view/projection
 - pokomesh_test.cpp
-- _compound
-- StartStatus
+- VfsRoot
+- projected-hardware/SKILL.md
 - BytecodeErrorCode
 - AccountStore
 - Part 5 — The porting procedure
 - Poko Engine Development
-- palm_meshes
+- request-hardware-permissions.md
 - Ktx2Image
-- World scale: giants, kaiju, warships
+- ContactState
 - Knowledge Base B — Assets, Kits & Textures (part 1)
 - Artifact symptom tables
 - Integration
@@ -2317,11 +2317,11 @@
 - Write backup and restore tests
 - email-verification.md
 - container-properties.md
-- WorldProjection
-- card_quads
+- Renderer — frame-graph skeleton
+- UiDocErrorCode
 - re
 - storm_griffin_brick.py
-- ArithmeticOp
+- Godot Visual Polish (settings, not assets)
 - Part 4 — Choose your integration shape
 - ui-layout-swiftui-to-compose.md
 - load_ktx2
@@ -2347,12 +2347,12 @@
 - MUT-08–10 progress and integration audit — 2026-11-22
 - ScheduleErrorCode
 - Accessor
-- RefCntAutoPtr
-- FrameGraph::Compiled
-- RefCntAutoPtr
-- BuildToolError
+- render_compare_views.py
+- Quat
+- Anchor
+- roblox_materials.py
 - CAD Skill for Claude Code
-- StateDecl
+- brush-behaviors.md
 - setup.ps1
 - Knowledge Base D — Effects & Feedback
 - Knowledge Base G — Performance, Perception & Pipeline
@@ -2385,16 +2385,16 @@
 - test_bootstrap.py
 - Universal Map Builder (Blender, scripted, GLB/Engine-ready)
 - reference
-- TestLayoutResolution
+- appwidgets/index.md
 - ワールドスケール：巨人、怪獣、軍艦
-- ENG-05 — desktop resize prototype (in progress)
+- TokenKind
 - ENG-22 — lit-cube screenshot golden
 - Final audit — MUT-01 through MUT-12
 - Design briefs
-- read_file
+- drawing-and-brushes.md
 - Knowledge Base B — Assets, Kits & Textures (part 2)
 - Store scan before inventing
-- reconnect_test.cpp
+- axolotl.py
 - kdoc-refinement-optimization.md
 - Critical constraints
 - v5.0.1 (2026-03-10)
@@ -2410,7 +2410,7 @@
 - Java
 - Java
 - ShellPiece
-- FramePass
+- Poko — the PokoX player character
 - Java
 - 29 — R6 character asset adaptation (BoyR6 and BlockyR6)
 - Java
@@ -2431,14 +2431,14 @@
 - Code Reviewer Prompt Template
 - Subagent-Driven Development
 - REFACTOR Phase: Close Loopholes (Stay Green)
-- REPORT_FORMAT.md
+- Delivered
 - test-render-graphs.sh
 - AssetMeta
 - main
 - validate_scene.py
 - TrustLevel
 - IEngineFactoryVk
-- Graph Report - .  (2026-11-27)
+- MB
 - PokoX Obsidian Vault
 - interface
 - reference
@@ -2455,7 +2455,7 @@
 - Build status
 - Device targeting
 - Detailed steps
-- VulkanClearRenderer::Impl
+- VfsReadResult
 - Java
 - Execution Mandates
 - Play Policy Compliance Report: {{app_name_id}}
@@ -2463,7 +2463,7 @@
 - perfetto_trace_analysis.md
 - perfetto-trace-analysis/references/triage.md
 - trace_config_reference.md
-- VersionedLoadResult
+- Step 1: Provide entity data
 - leanback-to-compose-tv-migration/SKILL.md
 - Phased migration strategy
 - Java
@@ -2480,7 +2480,7 @@
 - test-executing-plans-scripts.sh
 - TicketIssuanceDecision
 - Preparation
-- Java
+- Step 1: Provide entity data
 - How it works
 - Overrides
 - Code
@@ -2502,8 +2502,8 @@
 - Java
 - cast/index.md
 - navigation-3/index.md
-- v6.3.0 (2026-08-12)
-- Type
+- PokoNativeBridge.kt
+- 03 — Architecture and services
 - byo_registration_test.cpp
 - Setup and configuration
 - Build configuration DSL comparison
@@ -2511,7 +2511,7 @@
 - D-pad focus handling and navigation
 - Troubleshooting
 - Usage
-- cbor_schema_test.cpp
+- ui_document_test.cpp
 - Java
 - The Task Loop
 - Anti-Patterns
@@ -2525,7 +2525,7 @@
 - ISwapChain
 - UniqueShell
 - migrate-xml-theme-to-compose.md
-- FrameGraphExecution
+- レシピコードとプリミティブ
 - Java
 - Third-party notices
 - Camera calibration and decomposition example
@@ -2541,7 +2541,7 @@
 - WorldHostcall
 - FloatEnvironment
 - Review loop, evidence and delivery
-- SchemaErrc
+- 设计简报
 - Java
 - Manifest snippets
 - 4. Cryptographic caller identity verification
@@ -2571,15 +2571,15 @@
 - Set the MediaRouteButton
 - Add build dependencies
 - Step 3: Implement the player and service
-- Cursor
+- 在 Godot 中使用效果
 - card_quads
-- VFX craft rules
+- Integration detail
 - Java
 - ENG-19 — Hand-written binary mesh load
 - Deep Link URI Arguments Recipe
 - deploy.sh
 - Java
-- Kind
+- Stmt
 - low-light.md
 - Google Play Billing Library 3.0 Release (2020-06-08)
 - Google Play Billing Library 2.2.0 release and Unity support (2020-03-23)
@@ -2606,11 +2606,11 @@
 - VmErrorCode
 - jetpack-compose-performance/SKILL.md
 - Java
-- MUT-21 — packages, imports and lockfile
+- Integration detail
 - Java
 - prompt-design.md
 - 2. Audit Findings for Next Agent
-- FrameGraphPlan
+- ClearConfig
 - 2. Preventing backwards writes across frame phases
 - HostcallError
 - v3.2.0 (2025-10-18)
@@ -2621,30 +2621,30 @@
 - Code
 - HostSession
 - HostConfig
-- Asset Pipeline (GLB to PMES)
-- Engine Core, RHI & Renderer
-- party_book_test.cpp
+- logging_file_test.cpp
+- LoadState
+- validate
 - Studio, Client, Server & Backend
 - CMake, MSVC & NMake Builds
-- v5.0.5 (2026-03-17)
-- Codex Fixes
+- Capture a stream with the glasses' camera
+- Callback
 - Expected
 - Deep Link Static URI Recipe
 - vcpkg & Dependencies
-- PokoX Skills Index
+- Entry
 - PokoX Knowledge Graph Summary
 - Economy, Exchange & Identity
-- Networking, Matchmaker & Wire Protocol
+- StateField
 - Expected
 - Graphify & Navigation Rules
-- onsen_props.py
+- cyl
 - results-state.md
 - type-safe-destinations.md
 - v5.0.6 (2026-03-24)
 - PokoX Working Agreements
 - Publishing, Targets & Android
-- wake_lock_test.cpp
-- Asset Creation (Blender to PMES)
+- PhysicsHostcall
+- PokoX — Project Root
 - Feature & Engine Development
 - Session Handoff
 - migrate-xml-views-to-jetpack-compose/SKILL.md
@@ -2694,10 +2694,11 @@
 - test-no-dev-files-in-skills.sh
 - test-skill-size.sh
 - test-academic.md
-- Java
+- SocketRead
+- Photographic explosions, fire and smoke
 - Community Labeling
 - conditional.md
-- Java
+- Sequences: combos, finishers and the staged workflow
 - ReentrancyGuard
 - Node Description Batch 1 of 209
 - Node Description Batch 2 of 209
@@ -2912,27 +2913,38 @@
 - lifecycle-owner.md
 - navigation-3/references/android/guide/navigation/navigation-3/recipes/material-listdetail.md
 - material-supportingpane.md
+- Intensity, volume and exit rhythm
 - animations.md
+- twig_atlas
+- v4.0.0 (2025-12-17)
 - basicdsl.md
+- ENG-06 — frame-graph skeleton
 - dialog.md
+- ENG-09 — experimental Vulkan depth test
 - basic.md
 - レビューループ、エビデンス、納品
 - 世界尺度：巨人、怪兽、战舰
 - basicsaveable.md
-- Java
-- Java
-- Using the effects in Godot
+- ENG-13 — Structured logging with file sink
+- EncodeErrc
+- projection_gate_test.cpp
+- SocketError
+- v5.0.2 (2026-03-11)
 - encode_config
 - TimeHostcall
 - encode_config
 - AggregateStore::free_slot
-- Java
+- v5.0.0 (2026-03-09)
 - encode_config
+- v5.0.4 (2026-03-16)
+- uv_layout
 - migrate.sh
 - Java
+- Java
+- v4.3.1 (2026-02-21)
 - poko_shell
-- Java
-- Java
+- v3.2.3 (2025-10-23)
+- PokoMeshVertex
 - Java
 - Java
 - Java
@@ -2942,7 +2954,31 @@
 - Java
 - sap_broadphase_test.cpp
 - Java
+- Java
+- Java
+- Java
 - identify-optimal-xml-candidate.md
+- Java
+- Java
+- Java
+- Java
+- Java
+- Java
+- Java
+- Java
+- Java
+- Java
+- Java
+- Java
+- Java
+- Java
+- Java
+- Java
+- Java
+- Java
+- Java
+- Java
+- decode_modifiers
 - Sink
 - v7.0.1 (2026-10-21)
 
@@ -2983,91 +3019,91 @@
 - 3-file cycle: `.agents/skills/Map Pack/map-builder/examples/skyrise/sky_models.py -> .agents/skills/Map Pack/map-builder/examples/skyrise/sky_props.py -> .agents/skills/Map Pack/map-builder/examples/skyrise/sky_models3.py -> .agents/skills/Map Pack/map-builder/examples/skyrise/sky_models.py`
 - 3-file cycle: `.agents/skills/Map Pack/map-builder/examples/skyrise/sky_models.py -> .agents/skills/Map Pack/map-builder/examples/skyrise/sky_props.py -> .agents/skills/Map Pack/map-builder/examples/skyrise/sky_models4.py -> .agents/skills/Map Pack/map-builder/examples/skyrise/sky_models.py`
 
-## Communities (3017 total, 277 thin omitted)
+## Communities (3057 total, 289 thin omitted)
 
 ### Community 0 - "ssa_test.cpp"
-Cohesion: 0.10
-Nodes (21): Evidence, IrErrorCode, bad_operand_count, bad_terminator, duplicate_label, empty_function, missing_entry, missing_terminator (+13 more)
+Cohesion: 0.11
+Nodes (19): IrErrorCode, bad_operand_count, bad_terminator, duplicate_label, empty_function, missing_entry, missing_terminator, phi_arity (+11 more)
 
 ### Community 1 - "21 — Engine core"
 Cohesion: 0.12
 Nodes (16): 21 — Engine core, Coding standards, Console and CVars, Design principles, ECS, Error handling, Filesystem abstraction, Hot reload (+8 more)
 
 ### Community 2 - "json"
-Cohesion: 0.02
-Nodes (159): layer_schema(), preview_effects(), keyframes(), read(), timeline(), validate(), build(), check_output_dirs() (+151 more)
+Cohesion: 0.04
+Nodes (105): layer_schema(), preview_effects(), keyframes(), read(), timeline(), validate(), main(), recipes_for() (+97 more)
 
 ### Community 3 - "VulkanTrianglePass::Impl"
 Cohesion: 0.07
 Nodes (21): VulkanTrianglePass::Impl, binding, depth_format, format, fragment, mode, owner, pipeline (+13 more)
 
 ### Community 4 - "CheckListLayout.kt"
-Cohesion: 0.06
-Nodes (16): CheckListAppWidget, CheckListAppWidgetReceiver, FakeCheckListDataRepository, CheckListItem(), CheckListLayout(), CheckListLayoutDimensions, CheckListLayoutSize, Large (+8 more)
+Cohesion: 0.07
+Nodes (14): CheckListAppWidget, CheckListAppWidgetReceiver, FakeCheckListDataRepository, CheckListItem(), CheckListLayout(), CheckListLayoutSize, Large, Medium (+6 more)
 
 ### Community 5 - "S"
-Cohesion: 0.02
-Nodes (148): adeg(), arc_wall(), art_frame(), ball(), ball_lineup(), _ball_sh(), sh(), berry_baskets() (+140 more)
+Cohesion: 0.01
+Nodes (232): brazier(), adeg(), arc_wall(), art_frame(), ball(), ball_lineup(), _ball_sh(), berry_baskets() (+224 more)
 
 ### Community 6 - "with"
 Cohesion: 0.12
 Nodes (17): with, cache-environment, environment-file, environment-name, fetch-depth, if-no-files-found, install, micromamba-version (+9 more)
 
-### Community 7 - "forest_props.py"
-Cohesion: 0.06
-Nodes (54): bench(), cabin(), frost_spire(), market_stall(), sled(), snowman(), ice_crystal(), rock() (+46 more)
+### Community 7 - "math"
+Cohesion: 0.03
+Nodes (100): agave(), oasis_pool(), wing_outline(), remap(), square(), bench(), cabin(), fishing_hut() (+92 more)
 
 ### Community 8 - "box"
 Cohesion: 0.02
-Nodes (128): agave(), brass_lantern(), brazier(), carved_stair(), cloth_sheet(), p(), crate(), dais() (+120 more)
+Nodes (122): brass_lantern(), carved_stair(), cloth_sheet(), p(), crate(), dais(), dry_grass(), forge_station() (+114 more)
 
-### Community 9 - "sugar_map.py"
-Cohesion: 0.08
-Nodes (31): square(), build(), scatter(), face(), free(), ground(), H(), kit() (+23 more)
+### Community 9 - "Recipes"
+Cohesion: 0.20
+Nodes (10): Buildings that read as built, not boxes, Floating island (sky maps), Glow, Ground details that make it feel made, Machines (tycoon), Recipes, Simulator stations, Stud / Parts props (`scripts/blocks.py`, `examples/plusspeed/`) (+2 more)
 
 ### Community 10 - "test_workflow.py"
-Cohesion: 0.15
-Nodes (13): captured(), isolated(), lab(), report(), test_build_and_render_reject_changed_sources_assets_outputs_and_templates(), test_completion_requires_brief_review_and_overview_instead_of_no_flags(), test_evidence_is_stored_in_the_workspace_work_folder(), test_independent_report_binds_images_scores_and_observed_frames() (+5 more)
+Cohesion: 0.05
+Nodes (32): textures(), describe(), _forget_helpers(), HelperFinder, library(), load(), partial(), sources() (+24 more)
 
 ### Community 11 - "Scheduler"
 Cohesion: 0.07
 Nodes (29): Gemini CLI, Pi Tool Mapping, Subagents, Task lists, Scheduler, Limits, max_steps, max_tasks (+21 more)
 
-### Community 12 - "crash.cpp"
-Cohesion: 0.04
-Nodes (78): EncodeErrc, cbor_error, none, out_of_memory, too_large, FrameSample, cpu_ms, gpu_ms (+70 more)
+### Community 12 - "Report"
+Cohesion: 0.07
+Nodes (27): InstallConfig, crashes_dir, write_minidump, Report, build_id, detail, frames, frames_dropped (+19 more)
 
 ### Community 13 - "sys"
 Cohesion: 0.02
-Nodes (95): run(), test_bad_script_traceback(), test_bed_empty_string_is_usage_error(), test_bed_fits(), test_bed_too_small_fails(), test_bed_unknown_printer_is_usage_error(), test_bed_without_stl_fails(), test_happy_path() (+87 more)
+Nodes (51): run(), test_bad_script_traceback(), test_bed_empty_string_is_usage_error(), test_bed_fits(), test_bed_too_small_fails(), test_bed_unknown_printer_is_usage_error(), test_bed_without_stl_fails(), test_happy_path() (+43 more)
 
 ### Community 14 - "Prop"
 Cohesion: 0.03
-Nodes (98): spawn_cookie(), fishing_hut(), bottle(), chest(), coin(), coin_pile(), egg_shrine(), leaderboard() (+90 more)
+Nodes (95): spawn_cookie(), boulder(), hoodoo(), crystal_shards(), cloud(), brk(), cloud(), snow_pine() (+87 more)
 
 ### Community 15 - "Build status"
-Cohesion: 0.06
-Nodes (33): Build status, Character-validation regression check, Dependency-enabled builds, Dependency setup, ENG-01 / ENG-02 test hardening — 2026-11-20, ENG-01 platform interface, ENG-02 SDL window backend, ENG-03 continuation — opt-in clear-color source candidate (+25 more)
+Cohesion: 0.07
+Nodes (27): Build status, Character-validation regression check, Dependency-enabled builds, Dependency setup, ENG-01 / ENG-02 test hardening — 2026-11-20, ENG-01 platform interface, ENG-02 SDL window backend, ENG-03 continuation — opt-in clear-color source candidate (+19 more)
 
 ### Community 16 - "build_tool.cpp"
-Cohesion: 0.23
-Nodes (11): after_token(), build_project(), declared_identity(), name(), next_quoted(), parse_manifest(), quoted(), string_array() (+3 more)
+Cohesion: 0.08
+Nodes (31): BuildResult, diagnostic, error, lock_text, packages, BuildToolError, invalid_lock, invalid_manifest (+23 more)
 
 ### Community 17 - "video.py"
-Cohesion: 0.06
-Nodes (36): Pitfalls, guard(), safe(), _blob(), bottom_inset(), export(), _inner_gradient(), install() (+28 more)
+Cohesion: 0.05
+Nodes (44): acquire(), release(), guard(), download(), initialize(), safe(), toolchain_lock(), flame_band() (+36 more)
 
 ### Community 18 - ".raw"
 Cohesion: 0.08
 Nodes (43): MUT-45 — approved camera controls (2026-11-30), CameraCommand, delta_distance, delta_pitch, delta_yaw, handle, Kind, orbit (+35 more)
 
-### Community 19 - "TypeTag"
-Cohesion: 0.13
-Nodes (15): TypeTag, array, enumeration, error, function, int_literal, map, never (+7 more)
+### Community 19 - "Position"
+Cohesion: 0.09
+Nodes (27): NumericBinding, name, value, NumericData, NumericValue, data, type, Position (+19 more)
 
 ### Community 20 - "Token"
-Cohesion: 0.04
-Nodes (53): ENG-31 — dependency-token job system (2026-11-30), ENG-31 — dependency-token job system (2026-11-30), JobSystem, impl_, kNullToken, encode(), JobSystem::completed(), JobSystem::failures() (+45 more)
+Cohesion: 0.05
+Nodes (41): JobSystem, impl_, kNullToken, encode(), JobSystem::completed(), JobSystem::failures(), JobSystem::Impl, completed_ok (+33 more)
 
 ### Community 21 - "02 — Ordered work queue"
 Cohesion: 0.12
@@ -3075,11 +3111,11 @@ Nodes (17): 02 — Ordered work queue, Broader review, 2026-11-22, Canonical ID 
 
 ### Community 22 - "random"
 Cohesion: 0.03
-Nodes (72): look(), loft(), look(), look(), look(), look(), _ribbed(), L() (+64 more)
+Nodes (81): box(), build(), capsule(), get_collection(), report(), sphere(), look(), rug_rack() (+73 more)
 
 ### Community 23 - "primitives.py"
 Cohesion: 0.05
-Nodes (78): 2. 時間構造, 5. 不規則で複数の役割を持つエフェクト, 同梱サンプル, プリミティブ, チャージと解放, ヒット, 2. 时间结构, 5. 不规则与多职责的效果 (+70 more)
+Nodes (77): 2. 時間構造, 5. 不規則で複数の役割を持つエフェクト, 同梱サンプル, プリミティブ, チャージと解放, ヒット, 2. 时间结构, 5. 不规则与多职责的效果 (+69 more)
 
 ### Community 24 - "EvidenceTests"
 Cohesion: 0.13
@@ -3113,12 +3149,12 @@ Nodes (39): HostcallDef, capabilities, handler, id, params, result, serializable
 Cohesion: 0.12
 Nodes (14): BufferData, context, DataSize, pData, BufferDesc, BindFlags, CPUAccessFlags, Name (+6 more)
 
-### Community 33 - "tube"
-Cohesion: 0.03
-Nodes (79): aquarium_dome(), gv(), vp(), awning(), bait_bucket(), bait_shop(), ball(), barrel() (+71 more)
+### Community 33 - "run_dual_target_tests.py"
+Cohesion: 0.11
+Nodes (18): Fixed on 2026-11-30 (Windows x64, MSVC, Ninja), await_log_release(), classify(), main(), parse_runtime(), run_step(), adb_shell(), android_compile() (+10 more)
 
 ### Community 34 - "07 — Matchmaker, slots and donated servers"
-Cohesion: 0.14
+Cohesion: 0.13
 Nodes (14): 07 — Matchmaker, slots and donated servers, Allocation algorithm, Anti-abuse, API, BYO and donated registration, Capacity accounting, Cold start integration, Moderation visibility (+6 more)
 
 ### Community 35 - "17 — Identity and security"
@@ -3170,32 +3206,32 @@ Cohesion: 0.09
 Nodes (13): Console, commands_, cvars_, queue_, queue_mutex_, shipping_mode_, CVarChangeRecord, name (+5 more)
 
 ### Community 47 - "IrInstr"
-Cohesion: 0.05
-Nodes (44): Audit fixes applied during verification, IR model, Limits, mut26-progress, MUT-25 — typed SSA IR (foundation), Slice 5 — `call_host` emission from IR, Verifier checks (done-when), What was added (+36 more)
+Cohesion: 0.03
+Nodes (72): Audit fixes applied during verification, Function calls — implementation plan (MUT-31..37 closure path), Function calls — slices 2, 3, 4, 5 and 6 landed (2026-11-25), IR model, Limits, mut26-progress, mut38-progress, MUT-25 — typed SSA IR (foundation) (+64 more)
 
 ### Community 48 - "FrameGraph"
-Cohesion: 0.13
-Nodes (8): FrameGraph, executing_, imports_, passes_, FrameGraph::build_plan(), FrameGraph::compile(), FrameGraph::execute(), main()
+Cohesion: 0.04
+Nodes (42): FrameGraph, executing_, imports_, passes_, FrameGraphError, busy, callback_failed, dependency_cycle (+34 more)
 
 ### Community 49 - "vulkan_clear_faults.cpp"
 Cohesion: 0.02
-Nodes (104): sdl_event_observer(), SdlEventBridgeContext, dpi_scale, last_error, pushed_count, shell, window_id, start_text_input() (+96 more)
+Nodes (110): sdl_event_observer(), SdlEventBridgeContext, dpi_scale, last_error, pushed_count, shell, window_id, start_text_input() (+102 more)
 
 ### Community 50 - "AddressSanitizer (ASan)"
 Cohesion: 0.06
 Nodes (30): AddressSanitizer (ASan), Advanced Usage, AFL++, Anti-Patterns, cargo-fuzz (Rust), Combining Sanitizers, Common Patterns, honggfuzz (+22 more)
 
 ### Community 51 - "OpenGLClearRenderer::Impl"
-Cohesion: 0.03
-Nodes (63): SDL_FunctionPointer, SDL_GLContext, SDL_PropertiesID, SDL_WindowFlags, Sint64, OpenGLClearRenderer, ColorProbe, encoding (+55 more)
+Cohesion: 0.02
+Nodes (73): SDL_FunctionPointer, SDL_GLAttr, SDL_GLContext, OpenGLClearBackend, cleanup_error_, diagnostics_, height_, renderer_ (+65 more)
 
 ### Community 52 - "AssetStore::State"
 Cohesion: 0.06
-Nodes (23): AssetPayload, AssetHandle::payload(), AssetStore::State, assets, cv, Entry, payload, refs (+15 more)
+Nodes (24): AssetLoader, AssetHandle::AssetHandle(), AssetHandle::key(), AssetStore::acquire(), AssetStore::last_error(), AssetStore::request_async(), AssetStore::State, assets (+16 more)
 
 ### Community 53 - "test_safety.py"
-Cohesion: 0.05
-Nodes (39): system_python(), test_a_fresh_project_lints_a_recipe_that_uses_primitive_default_textures(), test_cli_init_examples_and_lint_in_a_fresh_project(), test_doctor_reports_an_initialised_workspace(), test_doctor_runs_through_the_wrapper_on_a_bare_system_python(), test_doctor_runs_through_vfx_cmd_on_a_bare_system_python(), test_effect_verify_reports_missing_evidence_and_fails(), test_examples_add_does_not_overwrite_without_force() (+31 more)
+Cohesion: 0.03
+Nodes (82): build(), check_output_dirs(), check_resource_conflicts(), check_targets(), eid(), owned(), removable(), resource_inputs() (+74 more)
 
 ### Community 54 - "09 — Economy and Exchange"
 Cohesion: 0.17
@@ -3214,28 +3250,28 @@ Cohesion: 0.08
 Nodes (25): Basic Usage, Basic Usage, C++23 Features (Usable Today), Caveats, Compiler Support, Compiler Support, Compiler Support, Compiler Support (+17 more)
 
 ### Community 58 - "Position"
-Cohesion: 0.07
-Nodes (33): Console, input, log, output, scroll_to_end, state, ConsoleLog, max_bytes (+25 more)
+Cohesion: 0.15
+Nodes (22): PrintHost, context, console_input_full(), ConsoleLog::append(), decode_string(), decode_utf8(), diagnostic(), evaluate_console() (+14 more)
 
 ### Community 59 - "cave_props.py"
 Cohesion: 0.03
-Nodes (85): shapes(), cart_load(), druse(), _lump(), mound(), ore_lump(), ore_pile(), pickaxe() (+77 more)
+Nodes (75): cart_load(), druse(), _lump(), mound(), ore_lump(), ore_pile(), pickaxe(), shovel() (+67 more)
 
 ### Community 60 - "xxhash64"
-Cohesion: 0.10
-Nodes (19): LoadStateResult, SaveStateResult, StateError, invalid_state, uninitialized, hash_state(), merge(), read32() (+11 more)
+Cohesion: 0.12
+Nodes (14): LoadStateResult, SaveStateResult, merge(), read32(), read64(), round(), append_le(), load_state_snapshot() (+6 more)
 
 ### Community 61 - "WakeLock"
 Cohesion: 0.11
 Nodes (15): WakeLock, attempts_, kLockTtlTicks, kMedianWatchTicks, kWakeTimeoutTicks, locks_, Outcome, failed_twice (+7 more)
 
 ### Community 62 - "OrbitCamera"
-Cohesion: 0.06
-Nodes (35): clip_point(), ClipPoint, w, x, y, draw_box(), draw_line(), fx() (+27 more)
+Cohesion: 0.10
+Nodes (18): OrbitCamera, aspect_, kFar, kFovY, kMaxDist, kMaxPitch, kMinDist, kMinPitch (+10 more)
 
 ### Community 63 - "box"
-Cohesion: 0.04
-Nodes (75): B(), drop_bottom(), glowbox(), ibeam(), lathe(), pol(), prism_x(), prism_z() (+67 more)
+Cohesion: 0.02
+Nodes (122): balcony(), bath_pavilion(), bench(), boulder(), bucket(), cedar(), cloud_tree(), crates() (+114 more)
 
 ### Community 64 - "rules"
 Cohesion: 0.09
@@ -3251,7 +3287,7 @@ Nodes (8): ISwapChain, depth, desc, SwapChainDesc, ColorBufferFormat, DepthBuffe
 
 ### Community 67 - "stdlib_math.cpp"
 Cohesion: 0.07
-Nodes (59): Math library, Quat, w, x, y, z, Vec2, x (+51 more)
+Nodes (56): Vec2, x, y, Vec3, x, y, z, Vec4 (+48 more)
 
 ### Community 68 - "00 — Decision log"
 Cohesion: 0.18
@@ -3307,15 +3343,15 @@ Nodes (9): collect_unknown(), fail(), find_key(), load_file(), parse_level(), re
 
 ### Community 81 - "pet_props.py"
 Cohesion: 0.04
-Nodes (76): wing_outline(), arc_pts(), bench(), bridge(), bubble_crown(), candy_cane(), chest(), cloud() (+68 more)
+Nodes (62): arc_pts(), bench(), bridge(), candy_cane(), st(), chest(), cloud(), coin_pile() (+54 more)
 
 ### Community 82 - "DemoLoop::Impl"
-Cohesion: 0.08
-Nodes (20): DemoLoop::Impl, assets, camera, camera_handle, capabilities, document, emitted, entry (+12 more)
+Cohesion: 0.05
+Nodes (27): WorldProjection, pairs_, DemoLoop::Impl, assets, camera, camera_handle, capabilities, document (+19 more)
 
 ### Community 83 - "ClearBackendSelection"
-Cohesion: 0.08
-Nodes (20): Android ES backend behind ClearBackend contract — 2026-11-22 (same session), Android OpenGL ES primitive — 2026-11-22 (physical device, offscreen), ClearBackend, ClearBackendSelection, owned_, SelectedBackend, fallback, none (+12 more)
+Cohesion: 0.05
+Nodes (36): Android ES backend behind ClearBackend contract — 2026-11-22 (same session), Android OpenGL ES primitive — 2026-11-22 (physical device, offscreen), Android Vulkan debugging session — 2026-11-22 (continued), Android Vulkan primary attempt — 2026-11-22 (physical device), Android windowed GLES surface — 2026-11-22 (real display, physical device), Build and run on a provisioned Windows machine, eng05-progress, ENG-04 Android acceptance evidence — 2026-11-22 (BREAKTHROUGH) (+28 more)
 
 ### Community 84 - "fakes/EngineFactoryVk.h"
 Cohesion: 0.16
@@ -3327,7 +3363,7 @@ Nodes (15): EngineConfig, adapter_id, log_echo_to_console, log_file, log_level, 
 
 ### Community 86 - "add"
 Cohesion: 0.04
-Nodes (71): arch_open(), bank(), bus_stop(), car_showroom(), clock_face(), clock_tower(), column(), cslab() (+63 more)
+Nodes (70): arch_open(), bank(), bus_stop(), car_showroom(), clock_face(), clock_tower(), column(), cslab() (+62 more)
 
 ### Community 87 - "IPipelineState"
 Cohesion: 0.19
@@ -3345,9 +3381,9 @@ Nodes (11): IBuffer, IDeviceObject, ISampler, IShader, ITexture, ITextureView, F
 Cohesion: 0.09
 Nodes (26): HostServer, accounts_, allocator_, cfg_, next_session_id_, Peer, client_id, frame_key (+18 more)
 
-### Community 91 - "evaluator_test.cpp"
-Cohesion: 0.13
-Nodes (22): EvalResult, NumericType, f32, f64, i16, i32, i64, i8 (+14 more)
+### Community 91 - "SceneStartupSession"
+Cohesion: 0.08
+Nodes (15): SceneStartupSession, assets_, commands_, doc_, world_, SceneStartupSession::entity_count(), SceneStartupSession::index_of(), SceneStartupSession::live_assets() (+7 more)
 
 ### Community 92 - "Community Guidelines (draft)"
 Cohesion: 0.22
@@ -3370,12 +3406,12 @@ Cohesion: 0.22
 Nodes (8): Desktop laptop build (MSVC path not yet verified), ENG-04 desktop fallback prototype (in progress), Graphics diagnostics and repeatable laptop verification, Included, Ownership and failure behavior, Reproducible dependency-free checks, RHI — experimental Vulkan clear seed, Verified Windows MinGW notes (2026-11-20)
 
 ### Community 97 - "c_abi.cpp"
-Cohesion: 0.06
-Nodes (49): SceneStartupSession, assets_, commands_, doc_, world_, SceneStartupSession::entity_count(), SceneStartupSession::index_of(), SceneStartupSession::live_assets() (+41 more)
+Cohesion: 0.12
+Nodes (35): SceneStartupSession::reset(), SceneStartupSession::start_from_file(), clear_status(), poko_scene_abi_version(), poko_scene_assets_create(), poko_scene_assets_free(), poko_scene_assets_live(), poko_scene_commands_create() (+27 more)
 
 ### Community 98 - "evaluator.cpp"
-Cohesion: 0.09
-Nodes (44): NumericBinding, name, value, Ast, ExprNode, begin, children, end_byte (+36 more)
+Cohesion: 0.03
+Nodes (96): Errors and cost, Floating-point safeguards and limitations, Host numeric bindings, MUT-03 arithmetic evaluator — initial contract, Numeric rules for this baseline, EvalDiagnostic, code, position (+88 more)
 
 ### Community 100 - "[Unreleased]"
 Cohesion: 0.25
@@ -3383,7 +3419,7 @@ Nodes (7): Added, Added (continued), Changed, Changelog, Fixed, Notes, [Unreleas
 
 ### Community 101 - "valley_map.py"
 Cohesion: 0.05
-Nodes (69): anchor(), beach(), isl_pt(), lake_pt(), build(), build_profile(), build_solid(), cliff_clear() (+61 more)
+Nodes (72): anchor(), beach(), isl_pt(), lake_pt(), sh(), build(), build_profile(), build_solid() (+64 more)
 
 ### Community 102 - "Children's Privacy Notice (draft)"
 Cohesion: 0.25
@@ -3407,11 +3443,11 @@ Nodes (7): 01 — Roadmap and gates, Dependency map, Explicitly deferred, Gate r
 
 ### Community 107 - "numpy"
 Cohesion: 0.02
-Nodes (131): flame_band(), helix(), masks(), procedural(), save(), _sample(), spectral(), speed_streaks() (+123 more)
+Nodes (141): Pitfalls, _blob(), bottom_inset(), export(), _inner_gradient(), install(), _mask(), _periodic() (+133 more)
 
-### Community 108 - "load_versioned_cbor"
-Cohesion: 0.17
-Nodes (14): SchemaMigration, from, to, SchemaSpec, known_keys, migrations, required_keys, target_word (+6 more)
+### Community 108 - "cbor_schema_test.cpp"
+Cohesion: 0.06
+Nodes (45): SchemaErrc, decode_failed, encode_failed, invalid_schema_word, migration_failed, migration_loop, missing_required_field, missing_schema_word (+37 more)
 
 ### Community 109 - "rules"
 Cohesion: 0.11
@@ -3426,8 +3462,8 @@ Cohesion: 0.05
 Nodes (41): RenderTargetDesc, format, height, width, TransientRenderTargetPool, entries_, Entry, desc (+33 more)
 
 ### Community 114 - "Superpowers Release Notes"
-Cohesion: 0.02
-Nodes (87): Added, Brainstorm Server Reliability, Breaking Changes, Breaking Changes, Breaking Changes, Bug Fixes, Bug Fixes, Bug Fixes (+79 more)
+Cohesion: 0.03
+Nodes (78): Brainstorming, Breaking Changes, Bug Fixes, Bug Fixes, Bug Fixes, Bug Fixes, Bug Fixes, Bug Fixes (+70 more)
 
 ### Community 115 - "FixedStepLoop"
 Cohesion: 0.09
@@ -3438,8 +3474,8 @@ Cohesion: 0.29
 Nodes (6): Current continuation, Known shallow areas, Non-negotiable rules, PokoX plan index, Reading order, Status
 
 ### Community 117 - "AssetStore"
-Cohesion: 0.05
-Nodes (30): Concurrency design, What was built, AssetHandle, state_, AssetLoader, AssetStore, state_, LoadState (+22 more)
+Cohesion: 0.12
+Nodes (10): What was built, AssetStore, state_, AssetStore::AssetStore(), AssetStore::is_loading(), AssetStore::load_count(), AssetStore::poll_async(), AssetStore::resident_count() (+2 more)
 
 ### Community 118 - "VulkanMeshPass::Impl"
 Cohesion: 0.04
@@ -3447,7 +3483,7 @@ Nodes (30): What was built, MeshVertex, normal, position, VulkanMeshPass, impl_,
 
 ### Community 119 - "slash_arc"
 Cohesion: 0.04
-Nodes (52): モーションと経路, 速度を形とリズムに込める, `bind`：ゲームが動かす値, `effect()` のフィールド, ヘルパー, レイヤーフィールド, レシピコードとプリミティブ, レシピファイル (+44 more)
+Nodes (49): アンカーと配置, ゲーム入力と動的方程式, コンパイラの拡張, レンダリング、HDR、Lab, 力とモーション, 検証済みのエンジン規約（Effekseer Core 1.80.7 + EffekseerForGodot4 1.80.5.1）, 継承とライフタイム, 角度と軸 (+41 more)
 
 ### Community 120 - "ENG-01–ENG-03 integration review"
 Cohesion: 0.33
@@ -3466,12 +3502,12 @@ Cohesion: 0.33
 Nodes (5): Creation, Decision (2026-11-21): monorepo, GitHub repositories, Open decisions before creating anything, Proposed repositories
 
 ### Community 124 - "cave_map.py"
-Cohesion: 0.07
-Nodes (61): air(), anchor(), build(), build_dist(), build_solid(), bvh_of(), ceil_y(), clip_fail() (+53 more)
+Cohesion: 0.12
+Nodes (28): air(), anchor(), build(), build_dist(), build_solid(), bvh_of(), ceil_y(), clip_fail() (+20 more)
 
 ### Community 125 - "fish_map.py"
 Cohesion: 0.06
-Nodes (55): add_owner(), anchor(), arc_with_gaps(), bay_key(), beam(), build(), compass(), deck_rect() (+47 more)
+Nodes (59): tr(), add_owner(), anchor(), arc_with_gaps(), bay_key(), beam(), build(), compass() (+51 more)
 
 ### Community 126 - "ISSUE_TEMPLATE/bug_report.md"
 Cohesion: 0.33
@@ -3494,8 +3530,8 @@ Cohesion: 0.33
 Nodes (5): Changes, Checklist, Remaining gaps, Summary, Verification
 
 ### Community 131 - "Scaffold progress"
-Cohesion: 0.07
-Nodes (31): PokoFrameInfo, events_consumed, label_rendered, pixels_per_point, repaint_delay_ms, shape_count, ENG-42 — bindless descriptors with a fallback path (2026-11-30), Scaffold progress (+23 more)
+Cohesion: 0.12
+Nodes (18): PokoFrameInfo, events_consumed, label_rendered, pixels_per_point, repaint_delay_ms, shape_count, ENG-42 — bindless descriptors with a fallback path (2026-11-30), Scaffold progress (+10 more)
 
 ### Community 132 - "Security Policy"
 Cohesion: 0.33
@@ -3506,8 +3542,8 @@ Cohesion: 0.33
 Nodes (5): builtin-baseline, dependencies, description, name, version-string
 
 ### Community 134 - "fstream"
-Cohesion: 0.06
-Nodes (29): DemoLoop, impl_, DemoLoop::camera(), DemoLoop::cameras(), DemoLoop::DemoLoop(), DemoLoop::is_open(), DemoLoop::open(), DemoLoop::score() (+21 more)
+Cohesion: 0.07
+Nodes (26): DemoLoop, impl_, DemoLoop::camera(), DemoLoop::cameras(), DemoLoop::DemoLoop(), DemoLoop::is_open(), DemoLoop::open(), DemoLoop::set_camera_aim() (+18 more)
 
 ### Community 135 - "ENG-01–ENG-04 code audit — 2026-11-21"
 Cohesion: 0.40
@@ -3517,21 +3553,17 @@ Nodes (4): Audit verification, ENG-01–ENG-04 code audit — 2026-11-21, Fixes,
 Cohesion: 0.40
 Nodes (4): ENG-01–06 follow-up audit, Improvements, Remaining acceptance work, Verification (Linux, GCC 11.5 and CMake 3.31)
 
-### Community 137 - "GridfinityBin"
-Cohesion: 0.09
-Nodes (24): GridfinityBin, GridfinityError, _assert_footprint(), _mesh(), test_bad_notch_side_raises(), test_bin_with_lip_magnets_screws(), test_compartments_only_once(), test_compartments_scoop_label() (+16 more)
-
 ### Community 138 - "DeviceRouter"
 Cohesion: 0.05
 Nodes (38): DeviceRoute, id, native_id, DeviceRouter, Mapping, kind, native_id, slot (+30 more)
 
 ### Community 139 - "FixedVec3"
 Cohesion: 0.08
-Nodes (32): cross(), dot(), FixedVec3, x, y, z, lengthSquared(), max() (+24 more)
+Nodes (38): cross(), dot(), FixedVec3, x, y, z, lengthSquared(), max() (+30 more)
 
-### Community 140 - "EmitResult"
-Cohesion: 0.09
-Nodes (26): EmitResult, capabilities, diagnostics, errors, functions, positions, bench(), best_ns() (+18 more)
+### Community 140 - "Parser"
+Cohesion: 0.12
+Nodes (17): Parser, end_, message_, p_, Parser::append_code_point(), Parser::append_utf8(), Parser::consume(), Parser::parse() (+9 more)
 
 ### Community 141 - "Engine reorganization and ENG-01–03 review"
 Cohesion: 0.40
@@ -3542,12 +3574,12 @@ Cohesion: 0.40
 Nodes (4): Colour by plane, Data map (LEG-03), Deletion behaviour, Privacy controls already in the architecture
 
 ### Community 143 - "hull"
-Cohesion: 0.03
-Nodes (88): boulder(), hoodoo(), crystal_shards(), cloud(), block_wall(), camel(), blanket(), campfire() (+80 more)
+Cohesion: 0.04
+Nodes (57): block_wall(), camel(), blanket(), campfire(), cargo_pile(), colossus_head(), column(), column_set() (+49 more)
 
 ### Community 144 - "forest_props.py"
 Cohesion: 0.04
-Nodes (67): bakery_oven(), ball(), bell_r(), biscuit_bridge(), crimp(), candy_cane(), candy_castle(), wall() (+59 more)
+Nodes (64): bakery_oven(), ball(), bell_r(), biscuit_bridge(), crimp(), candy_cane(), candy_castle(), wall() (+56 more)
 
 ### Community 145 - "BitBuffer"
 Cohesion: 0.07
@@ -3574,16 +3606,16 @@ Cohesion: 0.50
 Nodes (3): Gate, Required evidence per vendor, Vendor DPA checklist (LEG-02)
 
 ### Community 151 - "OrderedStringMap"
-Cohesion: 0.08
-Nodes (23): CollectionError, duplicate_key, ok, out_of_range, size_limit, CollectionResult, OrderedStringMap, max_entries (+15 more)
+Cohesion: 0.05
+Nodes (33): Code and configuration patterns, Pattern 1: Kotlin wrapper validation and C++ bounds-checked region copy, Pattern 2: Descriptor-bound file reading with ParcelFileDescriptor, Pattern 3: AndroidKeyStore encryption and native buffer zeroing, Pattern 4: Thread-safe callbacks with NewGlobalRef and AttachCurrentThread, ByteArray, max_bytes, CollectionError (+25 more)
 
 ### Community 152 - "DrawAttribs"
 Cohesion: 0.50
 Nodes (3): DrawAttribs, Flags, NumVertices
 
 ### Community 153 - "logging.cpp"
-Cohesion: 0.26
-Nodes (9): critical(), debug(), emit(), error(), info(), init(), to_spdlog(), trace() (+1 more)
+Cohesion: 0.36
+Nodes (7): critical(), debug(), emit(), error(), info(), trace(), warn()
 
 ### Community 154 - "mesh/EngineFactoryVk.h"
 Cohesion: 0.17
@@ -3594,16 +3626,16 @@ Cohesion: 0.08
 Nodes (47): add_owner(), anchor(), axis_coords(), build(), at_stop(), bridge_on(), donut_on(), scatter() (+39 more)
 
 ### Community 158 - "canyon_map.py"
-Cohesion: 0.07
-Nodes (48): build(), cx(), dcx(), edge_rhythm(), run(), foot(), free(), ground() (+40 more)
+Cohesion: 0.06
+Nodes (55): build(), cx(), dcx(), edge_rhythm(), run(), foot(), free(), ground() (+47 more)
 
 ### Community 159 - "zh/README.md"
-Cohesion: 0.05
-Nodes (50): effekseer-vfx-skill 中文文档, 参考文档（`references/`）, 技能, 使用案例, 护盾：始终不露出间隙的破碎, 火焰爆炸：一直不退的白色接触, 诊断案例, 飞行体：随头部一起消失的拖尾烟 (+42 more)
+Cohesion: 0.04
+Nodes (52): 出力, 受け取るべき入力, 独立 VFX レビュー, 評価基準, effekseer-vfx-skill 中文文档, 参考文档（`references/`）, 技能, `--ids` 与损坏的源码 (+44 more)
 
 ### Community 160 - "Analyzer"
-Cohesion: 0.08
-Nodes (35): Position, byte, column, line, accepts(), Analyzer, diagnostics_, functions_ (+27 more)
+Cohesion: 0.09
+Nodes (29): accepts(), Analyzer, diagnostics_, functions_, return_type_, scopes_, types_, Binding (+21 more)
 
 ### Community 161 - "rules"
 Cohesion: 0.11
@@ -3611,7 +3643,7 @@ Nodes (18): exclude, pattern, pattern, pattern, pattern, pattern-either, pattern
 
 ### Community 162 - "EffectSession"
 Cohesion: 0.03
-Nodes (53): compile_effect(), build_parser(), _compile(), _curve_list(), _curve_set(), _emit(), _export(), _image_import() (+45 more)
+Nodes (51): compile_effect(), build_parser(), _compile(), _curve_list(), _curve_set(), _emit(), _export(), _image_import() (+43 more)
 
 ### Community 163 - "Box"
 Cohesion: 0.14
@@ -3639,19 +3671,19 @@ Nodes (6): TEXTURE_VIEW_TYPE, TEXTURE_VIEW_SHADER_RESOURCE, TextureViewDesc, Vie
 
 ### Community 169 - "Opcode"
 Cohesion: 0.07
-Nodes (38): mut36-progress, MUT-35 progress — versioned, typed hostcall boundary, Still open, Verified, Opcode, add, branch_false, branch_true (+30 more)
+Nodes (39): Instruction, a, b, c, op, Opcode, add, branch_false (+31 more)
 
 ### Community 170 - "Safe C++ Idioms"
 Cohesion: 0.07
 Nodes (26): Always Initialize, Atomics, Compiler Warnings, Concurrency Safety, constexpr / consteval, Enum Class, Initialization Safety, Integer Safety (+18 more)
 
-### Community 171 - "runtime_test.cpp"
-Cohesion: 0.19
-Nodes (14): poko_scene_world_entity(), to_raw(), World::build(), fx(), main(), make_entity(), near_fixed(), test_archetypes() (+6 more)
+### Community 171 - "World"
+Cohesion: 0.05
+Nodes (48): ArchetypeRange, ids, signature, AssetHandle, value, AssetTable, free_slots_, lookup_ (+40 more)
 
 ### Community 173 - "run_register_vm"
 Cohesion: 0.04
-Nodes (54): AST-to-SSA lowering (`mute/src/semantic/lower.cpp`, `mute/include/poko/mute/lower.hpp`), Bugs found and fixed while landing this milestone, Delivered, Delivered, Delivered, Delivered, Emitter (`mute/src/semantic/emit.cpp`, `mute/include/poko/mute/emit.hpp`), Literal support (+46 more)
+Nodes (57): Bugs found and fixed while landing this milestone, Delivered, Delivered, Evidence, mut28-progress, mut31-progress, mut34-followup, MUT-27 progress — bytecode verification before execution (+49 more)
 
 ### Community 174 - "resource_retirement_test.cpp"
 Cohesion: 0.17
@@ -3662,28 +3694,28 @@ Cohesion: 0.15
 Nodes (15): HostcallArgs, append_u32_be(), compress(), crypto_hostcall_defs(), from_hex(), hmac_sha256(), rotr(), sha256() (+7 more)
 
 ### Community 176 - "Anti-Patterns: Legacy to Modern C++"
-Cohesion: 0.18
-Nodes (12): Containers, Compiler Support, std::flat_map / std::flat_set, Usage, When NOT to Use, When to Prefer Over std::map, Feature Tiers, Tier 1: Use Today (C++20/23, solid compiler support) (+4 more)
+Cohesion: 0.10
+Nodes (20): visit(), Anti-Patterns: Legacy to Modern C++, Concurrency, Containers, Error Handling, I/O and Formatting, Memory Management, Metaprogramming (+12 more)
 
 ### Community 177 - "GraphicsPipelineDesc"
 Cohesion: 0.07
 Nodes (28): CULL_MODE, CULL_MODE_BACK, CULL_MODE_NONE, DepthStencilDesc, DepthEnable, DepthWriteEnable, FILL_MODE, FILL_MODE_SOLID (+20 more)
 
 ### Community 178 - "Lowerer"
-Cohesion: 0.04
-Nodes (60): Function calls — implementation plan (MUT-31..37 closure path), Function calls — slices 2, 3, 4, 5 and 6 landed (2026-11-25), mut38-progress, mut-call-slice1, Remaining, Slice 2 — lowering with a signature table, Slice 3 — emit, Slice 4 — VM frames (landed before emit, fixing the calling convention) (+52 more)
+Cohesion: 0.05
+Nodes (50): LowerHostcall, id, name, params, result, LowerModuleResult, diagnostics, module (+42 more)
 
 ### Community 179 - "server.cjs"
-Cohesion: 0.06
-Nodes (56): `index.js` (server), 2. Root Screen Containment, bootstrapPage(), brandMarkup(), broadcast(), chmodOwnerOnly(), RFC-6455, clients (+48 more)
+Cohesion: 0.05
+Nodes (58): `index.js` (server), WebSocket Protocol, 2. Root Screen Containment, bootstrapPage(), brandMarkup(), broadcast(), chmodOwnerOnly(), RFC-6455 (+50 more)
 
 ### Community 180 - "dune_map.py"
-Cohesion: 0.08
-Nodes (40): add_owner(), anchor(), build(), build_solid(), clip_fail(), dig_spots(), dunes(), face() (+32 more)
+Cohesion: 0.07
+Nodes (46): add_owner(), anchor(), build(), build_solid(), clip_fail(), dig_spots(), dunes(), face() (+38 more)
 
-### Community 181 - "ActionListLayout.kt"
-Cohesion: 0.04
-Nodes (20): ActionListLayout(), Content(), GridView(), ListView(), EmptyListContent(), Grid(), GridItem(), ImageGridLayout() (+12 more)
+### Community 181 - "SearchToolBarLayout.kt"
+Cohesion: 0.05
+Nodes (7): CheckListLayoutDimensions, CheckListLayoutTextStyles, ImageGridLayoutDimensions, ImageGridLayoutTextStyles, NoDataContent(), SearchToolBarLayoutDimens, ToolBarLayoutDimens
 
 ### Community 182 - "pet_map.py"
 Cohesion: 0.12
@@ -3699,11 +3731,11 @@ Nodes (29): poko_scene_abi_version(), poko_scene_assets_create(), poko_scene_ass
 
 ### Community 185 - "SampleGlanceWidget.kt"
 Cohesion: 0.05
-Nodes (15): FeedCollectionGlanceWidget, FeedItem, SampleGlanceWidget, SampleGlanceWidgetReceiver, cacheWidgetImageUri(), calculateWidgetMemoryCapBytes(), decodeDownsampledWidgetBitmap(), Detailed steps (+7 more)
+Nodes (18): FeedCollectionGlanceWidget, FeedItem, SampleGlanceWidget, SampleGlanceWidgetReceiver, cacheWidgetImageUri(), calculateWidgetMemoryCapBytes(), decodeDownsampledWidgetBitmap(), Antipatterns (+10 more)
 
 ### Community 186 - "glance-canonical-layouts/SKILL.md"
-Cohesion: 0.05
-Nodes (21): FakeImageTextListDataRepository, DemoDataItem, computeIfAbsent(), removeIf(), FakeTextWithImageRepository, DemoData, AspectRatio, Action list layout (`action_list`) (+13 more)
+Cohesion: 0.08
+Nodes (7): FakeImageTextListDataRepository, DemoDataItem, computeIfAbsent(), FakeTextWithImageRepository, DemoData, AspectRatio, ImageUtils
 
 ### Community 187 - "SlotRegistry"
 Cohesion: 0.07
@@ -3714,8 +3746,8 @@ Cohesion: 0.07
 Nodes (28): AddressSanitizer (ASan), Auto-Initialization, checksec, CI Integration, Combining Sanitizers, Compiler Explorer, Compiler Hardening, Complete Hardened Compilation Example (+20 more)
 
 ### Community 189 - "OpenGLClearESRenderer"
-Cohesion: 0.06
-Nodes (20): OpenGLESClearBackend, height_, renderer_, shutdown_failed_, width_, OpenGLClearESRenderer, cleanup_uncertain_, impl_ (+12 more)
+Cohesion: 0.10
+Nodes (12): OpenGLClearESRenderer, cleanup_uncertain_, impl_, OpenGLClearESRenderer::clear_and_present(), OpenGLClearESRenderer::clear_and_verify(), OpenGLClearESRenderer::framebuffer_is_srgb(), OpenGLClearESRenderer::initialize(), OpenGLClearESRenderer::initialize_impl() (+4 more)
 
 ### Community 191 - "InputTimeline"
 Cohesion: 0.12
@@ -3729,33 +3761,33 @@ Nodes (9): DescriptorTable, buffers_, textures_, DescriptorTable::check_handle()
 Cohesion: 0.09
 Nodes (21): Before / After, C++20 Features (Default Practice), Concepts, Coroutines, Custom Concepts, Custom Formatters, Designated Initializers, Key Patterns (+13 more)
 
-### Community 195 - "SemanticResult"
-Cohesion: 0.10
-Nodes (17): SemanticDiagnostic, code, position, SemanticResult, diagnostics, Type, args, name (+9 more)
+### Community 195 - "Node"
+Cohesion: 0.07
+Nodes (28): STU-01 — `.ui.json` node schema and typed parser (2026-11-30), EventBinding, event, handler, Node, bind, bind_two_way, children (+20 more)
 
 ### Community 196 - "Variant Analysis Report"
 Cohesion: 0.18
 Nodes (10): False Positive Patterns, Findings, Immediate, Original Vulnerability, Preventive, Recommendations, Search Methodology, Summary (+2 more)
 
 ### Community 197 - "RenderError"
-Cohesion: 0.02
-Nodes (84): RenderError, already_initialized, backbuffer_unavailable, backend_failure, device_creation_failed, factory_unavailable, invalid_window, native_window_unavailable (+76 more)
+Cohesion: 0.03
+Nodes (64): RenderError, already_initialized, backbuffer_unavailable, backend_failure, device_creation_failed, factory_unavailable, invalid_window, native_window_unavailable (+56 more)
 
 ### Community 198 - "Chain"
 Cohesion: 0.07
 Nodes (8): Chain, desc, Context, Device, info, emit(), Factory, GetEngineFactoryVk()
 
 ### Community 199 - "sky_map.py"
-Cohesion: 0.14
-Nodes (32): bridge_ends(), build(), ext(), face(), foot(), free(), H(), Hm() (+24 more)
+Cohesion: 0.15
+Nodes (31): bridge_ends(), build(), ext(), face(), foot(), free(), H(), Hm() (+23 more)
 
 ### Community 200 - "main"
 Cohesion: 0.22
 Nodes (12): pack_device_code(), pack_gamepad_code(), apply_events(), connect(), disconnect(), event(), main(), pad_axis() (+4 more)
 
 ### Community 201 - "Fixed"
-Cohesion: 0.07
-Nodes (26): ENG-60 — Q16.16 math primitive suite (2026-11-26), Implemented and verified, Scope boundary and remaining, Verified, cos(), divide(), Fixed, kFractionBits (+18 more)
+Cohesion: 0.06
+Nodes (29): fx(), Implemented and verified, cos(), divide(), Fixed, kFractionBits, kScale, operator+() (+21 more)
 
 ### Community 202 - "Allocator"
 Cohesion: 0.05
@@ -3766,12 +3798,12 @@ Cohesion: 0.07
 Nodes (19): HorizontalContent(), Image(), ImageData, maybeClickable(), NoDataContent(), TextData, TextStack(), TextWithImageData (+11 more)
 
 ### Community 204 - "StatementParser"
-Cohesion: 0.16
+Cohesion: 0.17
 Nodes (11): StatementParser, ast_, depth_, Depth, depth_limit, loop_depth_, LoopScope, pos_ (+3 more)
 
 ### Community 205 - "cstdint"
 Cohesion: 0.03
-Nodes (26): Payload, tag, VulkanDiagnostics, is_error_code_enum<poko::scene::Errc>, DeclarationParser, MathError, unsupported_environment, Result (+18 more)
+Nodes (23): operator delete(), operator new(), Payload, tag, VulkanDiagnostics, is_error_code_enum<poko::scene::Errc>, DeclarationParser, Result (+15 more)
 
 ### Community 206 - "stdlib_string.cpp"
 Cohesion: 0.19
@@ -3782,20 +3814,20 @@ Cohesion: 0.20
 Nodes (10): TextureDesc, ArraySize, BindFlags, Format, Height, MipLevels, Name, Type (+2 more)
 
 ### Community 208 - "r2b"
-Cohesion: 0.07
-Nodes (34): add_owner(), fit(), fit_bad(), _inb(), _inside_one(), _top(), Build, Export (+26 more)
+Cohesion: 0.12
+Nodes (23): add_owner(), fit(), fit_bad(), _inb(), _inside_one(), _top(), Build, Export (+15 more)
 
 ### Community 209 - "BlockProp"
 Cohesion: 0.09
 Nodes (35): asteroid(), big_arch(), bush(), cactus(), candy_cane(), city_tower(), cloud(), crate() (+27 more)
 
-### Community 210 - "parse_declarations"
-Cohesion: 0.19
-Nodes (15): parse_declarations(), cases(), check(), depth_guard(), error(), main(), randomized_input(), tree() (+7 more)
+### Community 210 - "pytest"
+Cohesion: 0.16
+Nodes (23): GridfinityError, _assert_footprint(), _mesh(), test_bad_notch_side_raises(), test_bin_with_lip_magnets_screws(), test_compartments_only_once(), test_compartments_scoop_label(), test_cylinder_pocket_tilt_limits() (+15 more)
 
 ### Community 211 - "Contracts"
-Cohesion: 0.10
-Nodes (17): Before / After, C++26 Features, Contracts, #embed, Enforcement Modes, Erroneous Behavior for Uninitialized Reads, Hardened Standard Library, Honest Limitations (+9 more)
+Cohesion: 0.08
+Nodes (21): Before / After, Before / After, C++26 Features, Compiler Support, Contracts, Core Syntax, #embed, Enforcement Modes (+13 more)
 
 ### Community 212 - "linux-lit-cube-golden"
 Cohesion: 0.17
@@ -3814,12 +3846,12 @@ Cohesion: 0.04
 Nodes (44): EventBus, last_tick_, max_events, max_subscriptions, next_id_, queue_, sequence_, Subscription (+36 more)
 
 ### Community 216 - "run_program"
-Cohesion: 0.06
-Nodes (42): 1. Medium — Bytecode compilation accepts an invalid state initializer, 2. Medium — Automated console interaction coverage is absent from normal CTest/CI, 3. Low — Exhaustive arithmetic test is opt-in, absent from configured CI, Findings, in priority order, MUT-10: compiled-program and word-code round trips, State behavior, Evidence and open gates, Implemented (+34 more)
+Cohesion: 0.05
+Nodes (56): 1. Medium — Bytecode compilation accepts an invalid state initializer, 2. Medium — Automated console interaction coverage is absent from normal CTest/CI, 3. Low — Exhaustive arithmetic test is opt-in, absent from configured CI, Findings, in priority order, MUT-10: compiled-program and word-code round trips, State behavior, Evidence and open gates, Implemented (+48 more)
 
 ### Community 217 - "Value"
-Cohesion: 0.09
-Nodes (16): Member, first, second, Result, error, offset, value, Value (+8 more)
+Cohesion: 0.07
+Nodes (22): Member, first, second, Type, array, boolean, bytes, map (+14 more)
 
 ### Community 218 - "values.cpp"
 Cohesion: 0.18
@@ -3835,15 +3867,15 @@ Nodes (8): SamplerDesc, AddressU, AddressV, AddressW, MagFilter, MinFilter, MipF
 
 ### Community 221 - "action_map.cpp"
 Cohesion: 0.05
-Nodes (60): Implemented, ActionError, action_not_found, binding_not_found, duplicate_action, duplicate_binding, invalid_binding, invalid_format (+52 more)
+Nodes (50): Implemented, ActionError, action_not_found, binding_not_found, duplicate_action, duplicate_binding, invalid_binding, invalid_format (+42 more)
 
 ### Community 222 - "test-skill-registration.mjs"
-Cohesion: 0.10
+Cohesion: 0.09
 Nodes (14): assert, crypto, RFC-6455, path, runTests(), SERVER_PATH, added, failures (+6 more)
 
 ### Community 223 - "ToolBarLayout.kt"
-Cohesion: 0.09
-Nodes (15): FluidContentIconButton(), FluidHeaderAppIcon(), FluidHeaderIconButton(), Header(), ToolBarButton, ToolBarLayout(), ToolBarLayoutDimens, ToolBarLayoutSize (+7 more)
+Cohesion: 0.12
+Nodes (14): FluidContentIconButton(), FluidHeaderAppIcon(), FluidHeaderIconButton(), Header(), ToolBarButton, ToolBarLayout(), ToolBarLayoutSize, HeaderTwoRowGrid (+6 more)
 
 ### Community 224 - "Vector3"
 Cohesion: 0.16
@@ -3854,8 +3886,8 @@ Cohesion: 0.22
 Nodes (8): Acceptable rates by context, Common FP sources and filters, Decision points, False Positive Management, One Change at a Time, Search Scope, Searching: The Abstraction Ladder, Tool Selection
 
 ### Community 226 - "poko_jni_bridge.cpp"
-Cohesion: 0.11
-Nodes (39): jboolean, jbyte, _jbyteArray, jbyteArray, jclass, jdouble, jfloat, jint (+31 more)
+Cohesion: 0.15
+Nodes (31): jclass, jlong, JNIEnv, create_native_handle(), decode_config(), destroy_native_handle(), from_jlong(), Java_com_poko_client_PokoNativeBridge_nativeCreate() (+23 more)
 
 ### Community 227 - "FakeContext"
 Cohesion: 0.08
@@ -3874,24 +3906,24 @@ Cohesion: 0.10
 Nodes (21): Android skills, Engage SDK integration, Java, Kotlin, Kotlin, Kotlin, Kotlin, Kotlin (+13 more)
 
 ### Community 232 - "Instruction"
-Cohesion: 0.12
-Nodes (25): Delivered, Delivered, BytecodeError, code, offset, DecodeResult, EncodeResult, Instruction (+17 more)
+Cohesion: 0.13
+Nodes (25): Delivered, Delivered, mut36-progress, MUT-35 progress — versioned, typed hostcall boundary, Still open, Verified, BytecodeError, code (+17 more)
 
 ### Community 233 - "SamplerDesc"
 Cohesion: 0.15
 Nodes (9): ISampler, SamplerDesc, AddressU, AddressV, AddressW, MagFilter, MinFilter, MipFilter (+1 more)
 
-### Community 234 - "ByteArray"
-Cohesion: 0.11
-Nodes (10): Code and configuration patterns, Pattern 1: Kotlin wrapper validation and C++ bounds-checked region copy, Pattern 2: Descriptor-bound file reading with ParcelFileDescriptor, Pattern 3: AndroidKeyStore encryption and native buffer zeroing, Pattern 4: Thread-safe callbacks with NewGlobalRef and AttachCurrentThread, ByteArray, max_bytes, Deliberate deferrals (+2 more)
+### Community 234 - "NodeType"
+Cohesion: 0.07
+Nodes (30): NodeType, BevelButton, Carousel, Checkbox, ColorPicker, ComboBox, Dialog, FilePicker (+22 more)
 
 ### Community 235 - "linux-build"
 Cohesion: 0.22
 Nodes (8): jobs, name, on, pull_request, push, workflow_dispatch, permissions, contents
 
 ### Community 236 - "town_map.py"
-Cohesion: 0.14
-Nodes (25): alley(), anchor(), anchor_local(), bkit(), build(), buildings(), check_rects(), dressing() (+17 more)
+Cohesion: 0.10
+Nodes (34): alley(), anchor(), anchor_local(), bkit(), blocks(), build(), buildings(), check_rects() (+26 more)
 
 ### Community 237 - "void_map.py"
 Cohesion: 0.11
@@ -3909,13 +3941,13 @@ Nodes (8): windows-build, toolchain, fail-fast, matrix, name, runs-on, strategy,
 Cohesion: 0.33
 Nodes (5): Integration review — 2026-11-22, Remaining limitations and risks, Scope and findings, Subsequent review, Verification on this host
 
-### Community 241 - "CharacterController"
-Cohesion: 0.12
-Nodes (17): aabb(), main(), tod(), todv(), v3(), wedge(), World, char_index (+9 more)
+### Community 241 - "glance-canonical-layouts/SKILL.md"
+Cohesion: 0.08
+Nodes (17): EmptyListContent(), removeIf(), ActionUtils, Action list layout (`action_list`), Canonical layout reference files, Check list layout (`check_list`), Checklist, Dependencies (+9 more)
 
 ### Community 242 - "bone_hydra_brick.py"
-Cohesion: 0.05
-Nodes (36): solid(), B(), build(), cap(), chain(), chest_z(), dil(), dspike() (+28 more)
+Cohesion: 0.08
+Nodes (29): B(), build(), cap(), chain(), chest_z(), dil(), dspike(), exposed() (+21 more)
 
 ### Community 243 - "GraphicsPipelineStateCreateInfo"
 Cohesion: 0.20
@@ -3930,16 +3962,12 @@ Cohesion: 0.11
 Nodes (15): Bugs fixed, Final audit round (pre-closeout), Gap-closure round 2, Independent review round 4 (2026-11-21), Known remaining gaps (documented, not defects), Post-implementation audit — ENG-01 through ENG-13, Test updates, Verified (+7 more)
 
 ### Community 246 - "WidgetStateAndActions.kt"
-Cohesion: 0.04
-Nodes (37): NEVER, Add the `AppWidgetProviderInfo` metadata, Additional widget attributes, Android skills, Create UI, Declare a widget in the manifest, Declare the `AppWidget` in the Manifest, Declare the AppWidgetProviderInfo XML (+29 more)
-
-### Community 247 - "Grid"
-Cohesion: 0.13
-Nodes (4): _c(), Grid, fn(), hx()
+Cohesion: 0.05
+Nodes (23): NEVER, Add the `AppWidgetProviderInfo` metadata, Additional widget attributes, Android skills, Create UI, Declare a widget in the manifest, Declare the `AppWidget` in the Manifest, Declare the AppWidgetProviderInfo XML (+15 more)
 
 ### Community 248 - "ExprOp"
 Cohesion: 0.05
-Nodes (37): ExprOp, assign, assign_add, assign_and, assign_div, assign_mod, assign_mul, assign_or (+29 more)
+Nodes (38): ExprOp, assign, assign_add, assign_and, assign_div, assign_mod, assign_mul, assign_or (+30 more)
 
 ### Community 249 - "VulkanClearAndroidRenderer::Impl"
 Cohesion: 0.05
@@ -3958,12 +3986,12 @@ Cohesion: 0.09
 Nodes (19): Object, arena, bytes, generation, items, kind, occupied, refs (+11 more)
 
 ### Community 253 - "IrModule"
-Cohesion: 0.12
-Nodes (26): IrModule, functions, hostcalls, IrOperand, imm, value, source_pcs(), source_position() (+18 more)
+Cohesion: 0.20
+Nodes (18): IrModule, functions, hostcalls, source_pcs(), source_position(), arith_module(), calls_module(), cases() (+10 more)
 
 ### Community 254 - "effekseer-vfx/SKILL.md"
 Cohesion: 0.08
-Nodes (31): KanaWorks_AI brand assets, Colour and brightness from photographs, Layer plan of a photographic explosion, Photographic explosions, fire and smoke, Smoke and fire meeting the ground, Textures, Comparing against a reference clip, Capturing and reviewing (+23 more)
+Nodes (33): KanaWorks_AI brand assets, API, Beams, Checks, Scaled effects, Screen feedback, Soft particles, The Lab (+25 more)
 
 ### Community 255 - "forest_map.py"
 Cohesion: 0.13
@@ -3974,8 +4002,8 @@ Cohesion: 0.08
 Nodes (14): FakeLongTextRepository, LongTextLayout(), LongTextLayoutData, LongTextLayoutPreview(), LongTextLayoutSize, Normal, XSmall, maybeClickable() (+6 more)
 
 ### Community 257 - "effekseer-vfx-skill"
-Cohesion: 0.02
-Nodes (97): メッシュとフレネル, シールドと持続する状態, 网格与 fresnel, 护盾与持续状态, Development, effekseer-vfx-skill, Desarrollo, effekseer-vfx-skill (+89 more)
+Cohesion: 0.03
+Nodes (90): Effekseer VFX, 制作或修改一个效果, 在项目里第一次运行, 硬性规则, 路由表, 配方骨架, Development, effekseer-vfx-skill (+82 more)
 
 ### Community 258 - "interface"
 Cohesion: 0.29
@@ -3993,25 +4021,25 @@ Nodes (32): base64_encode(), lower(), Sha1, buf_, buf_len_, h_, total_bits_, tri
 Cohesion: 0.06
 Nodes (21): 11. Roblox materials per object (`--materials`), at(), base_of(), big_part(), cast(), clean_name(), collision_of(), export() (+13 more)
 
-### Community 262 - "foundation/tests/unit/allocator_test.cpp"
-Cohesion: 0.21
-Nodes (11): is_aligned(), main(), Storage, bytes, test_alignment_holds_for_every_block(), test_exhaustion_is_a_rejected_handle(), test_freed_regions_coalesce(), test_leak_report_names_arena_and_tag() (+3 more)
+### Community 262 - "demo_window.cpp"
+Cohesion: 0.09
+Nodes (28): clip_point(), ClipPoint, w, x, y, draw_box(), draw_line(), lerp_to_near() (+20 more)
 
 ### Community 263 - "Linux graphics setup and review — 2026-11-22"
 Cohesion: 0.22
 Nodes (8): Environment, Linux graphics setup and review — 2026-11-22, Next task and outstanding gates, Repeat the X11 smoke test, Scope, Skills and C++20, Subsequent ENG-01–21 audit, Verification
 
 ### Community 264 - "CharacterController"
-Cohesion: 0.06
-Nodes (27): Implemented and verified, MUT-42 — physics queries and body operations (2026-11-26), Not in this slice, Verification, What landed, CharacterController, touch_cache_, CharacterParams (+19 more)
+Cohesion: 0.07
+Nodes (28): Implemented and verified, MUT-42 — physics queries and body operations (2026-11-26), Not in this slice, Verification, What landed, CharacterController, touch_cache_, CharacterParams (+20 more)
 
 ### Community 265 - "AggregateStore"
 Cohesion: 0.12
 Nodes (8): AggregateStore, arena_bytes_, heap_bytes_, live_, objects_, AggregateStore::copy_impl(), AggregateStore::release(), AggregateStore::reset_tick()
 
 ### Community 266 - "ExpressionParser"
-Cohesion: 0.05
-Nodes (50): AST and dump, MUT-02 arithmetic parser contract, ParseDiagnostic, code, position, ParseErrorCode, expected_closing_bracket, expected_closing_parenthesis (+42 more)
+Cohesion: 0.06
+Nodes (36): ParseDiagnostic, code, position, ParseErrorCode, expected_closing_bracket, expected_closing_parenthesis, expected_expression, expected_member_name (+28 more)
 
 ### Community 267 - "Box"
 Cohesion: 0.25
@@ -4026,40 +4054,40 @@ Cohesion: 0.04
 Nodes (42): 1. Custom drawing (`Canvas` versus `drawWithCache`), 2. Scope fast-changing uniforms inside `drawWithCache`, 3. Graphics `Path` performance and object reuse, 4. Value classes, primitive collections, and packing, 5. Image loading and decoding (`AsyncImage` versus `painterResource`), A. Caching `Path` allocations, A. Loading bitmap resources or photos in a fixed-size container, A. Primitive packing with `MutableLongSet` (grid or layout calculations) (+34 more)
 
 ### Community 270 - "InputEvent"
-Cohesion: 0.10
-Nodes (28): Implemented, Implemented, MUT-38 — deterministic input snapshots (2026-11-25), MUT-40 — approved pointer, gamepad and touch inputs (2026-11-25), Remaining, Remaining at this milestone, Verified, Verified (+20 more)
+Cohesion: 0.12
+Nodes (24): Implemented, MUT-38 — deterministic input snapshots (2026-11-25), Remaining at this milestone, Verified, InputEvent, code, dx, dy (+16 more)
 
 ### Community 271 - "SessionClient"
-Cohesion: 0.07
-Nodes (28): main(), SessionClient, in_, latest_snap_, mask_counter_, next_seq_, pending_reply_, seen_ (+20 more)
+Cohesion: 0.06
+Nodes (34): main(), SessionClient, in_, latest_snap_, mask_counter_, next_seq_, pending_reply_, seen_ (+26 more)
 
 ### Community 272 - "The Ladder"
 Cohesion: 0.33
 Nodes (6): Choosing your level, Level 0: Exact match, Level 1: Variable abstraction, Level 2: Structural abstraction, Level 3: Semantic abstraction, The Ladder
 
 ### Community 273 - "lab_map.py"
-Cohesion: 0.08
-Nodes (43): anchor(), build(), catmull(), exterior(), face_in(), foot(), free(), garden_paths() (+35 more)
+Cohesion: 0.05
+Nodes (71): f(), two_tone(), WAF(), f(), sh(), shapes(), lerp(), f() (+63 more)
 
 ### Community 274 - "argparse"
 Cohesion: 0.03
-Nodes (48): convert(), main(), parser(), analyse(), image_change(), luminance(), main(), view_baseline() (+40 more)
+Nodes (43): convert(), main(), test_load_mesh_no_pyrender_import(), parser(), test_ablation_verdicts(), _write_ablation(), analyse(), image_change() (+35 more)
 
 ### Community 275 - "ImageGridAppWidget.kt"
-Cohesion: 0.07
-Nodes (8): ImageGridAppWidget, ImageGridAppWidgetReceiver, WidgetContent(), ImageTextListAppWidget, ImageTextListAppWidgetReceiver, TextWithImageAppWidget, TextWithImageAppWidgetReceiver, map_sdl_keycode()
+Cohesion: 0.10
+Nodes (4): ImageTextListAppWidget, ImageTextListAppWidgetReceiver, TextWithImageAppWidget, TextWithImageAppWidgetReceiver
 
 ### Community 276 - "Ticket"
-Cohesion: 0.08
-Nodes (26): AND-01 — phone smoke run over adb (2026-11-29), AND-02 — adb smoke check for the phone client (2026-11-29), DEMO-INT-01 — two players, one session, a reconnect keeps both seats (2026-11-29), DEMO-INT-02 — per-client ticket nonces (2026-11-29), DEMO-INT-03 — two clients in one game (2026-11-29), ENG-32 — tracked arena allocator (2026-11-30), G2-RERUN — determinism with the client demo loop (2026-11-29), G2-RERUN follow-ups closed — per-client nonces and the WsHost disconnect hook (2026-11-30) (+18 more)
+Cohesion: 0.07
+Nodes (27): AND-01 — phone smoke run over adb (2026-11-29), AND-02 — adb smoke check for the phone client (2026-11-29), DEMO-INT-01 — two players, one session, a reconnect keeps both seats (2026-11-29), DEMO-INT-02 — per-client ticket nonces (2026-11-29), DEMO-INT-03 — two clients in one game (2026-11-29), ENG-31 — dependency-token job system (2026-11-30), ENG-31 — dependency-token job system (2026-11-30), G2-RERUN — determinism with the client demo loop (2026-11-29) (+19 more)
 
 ### Community 277 - "JoinTicket"
 Cohesion: 0.07
 Nodes (20): JoinTicket, frame_key, nonce, session_id, slot_id, tick, version, await_snapshot() (+12 more)
 
 ### Community 278 - "onsen_map.py"
-Cohesion: 0.04
-Nodes (71): two_tone(), shade_floor(), sh(), ceil_y(), sh(), sh(), sh(), sh() (+63 more)
+Cohesion: 0.08
+Nodes (37): add_owner(), bank_path(), build(), fit(), fit_bad(), foot(), free(), ground() (+29 more)
 
 ### Community 279 - "Reporting a Variant Hunt"
 Cohesion: 0.40
@@ -4074,28 +4102,28 @@ Cohesion: 0.10
 Nodes (25): B(), back_layer(), band_edge(), build(), cap(), chain(), ci(), cube_dil() (+17 more)
 
 ### Community 282 - "plus_map.py"
-Cohesion: 0.15
-Nodes (17): blk(), dress_caps(), finish(), floor(), grp(), hub(), kerb_x(), kerb_z() (+9 more)
+Cohesion: 0.24
+Nodes (14): blk(), dress_caps(), finish(), floor(), grp(), hub(), kerb_x(), kerb_z() (+6 more)
 
 ### Community 283 - "DrawIndexedAttribs"
 Cohesion: 0.33
 Nodes (5): DrawIndexedAttribs, Flags, IndexType, NumIndices, Uint32
 
-### Community 284 - "Knowledge Gaps"
+### Community 284 - "crash.cpp"
 Cohesion: 0.13
-Nodes (7): test_load_mesh_no_pyrender_import(), test_ablation_verdicts(), _write_ablation(), ribbon(), strip_surface(), ReservationMigrationTests, Knowledge Gaps
+Nodes (20): WriteErrc, io_error, none, too_large, build_report(), encode(), install(), make_real() (+12 more)
 
 ### Community 286 - "MaterialBinding"
 Cohesion: 0.12
 Nodes (10): AssignedDescriptor, name, slot, MaterialBindingDecl, kind, name, MaterialLayout, decls_ (+2 more)
 
 ### Community 288 - "DeclarationAst"
-Cohesion: 0.05
-Nodes (38): Coverage, Evidence, Limits, mut25-progress, MUT-24 — determinism and capability analysis (foundation), mut-call-slices2-6, Rules enforced, Slice 2 design notes (lowering calls) — captured before context reset (+30 more)
+Cohesion: 0.06
+Nodes (39): Coverage, Evidence, Limits, mut25-progress, MUT-24 — determinism and capability analysis (foundation), mut-call-slices2-6, Rules enforced, Slice 2 design notes (lowering calls) — captured before context reset (+31 more)
 
 ### Community 289 - "cad-skill-main/preview.py"
-Cohesion: 0.08
-Nodes (18): align_and_scale(), main(), max_section_outline(), recentered(), rotate_min_square(), _add_edges(), _build_grid(), _build_scene() (+10 more)
+Cohesion: 0.06
+Nodes (28): bed_fit(), estimate_mass(), load_mesh(), parse_bed(), align_and_scale(), main(), max_section_outline(), recentered() (+20 more)
 
 ### Community 290 - "Analyzer"
 Cohesion: 0.18
@@ -4118,8 +4146,8 @@ Cohesion: 0.06
 Nodes (30): ByoRegistration, challenge_, developer_keys_, DonorToken, game_id, token, kChallengeTtlTicks, kHeartbeatTtlTicks (+22 more)
 
 ### Community 295 - "NativeEngineHandle"
-Cohesion: 0.11
-Nodes (16): NativeEngineHandle, abi_version, auth_token, dpi_scale, egl_state, frame_count, has_surface, height (+8 more)
+Cohesion: 0.08
+Nodes (21): NativeEngineConfig, abi_version, dpi_scale, height, width, NativeEngineHandle, abi_version, auth_token (+13 more)
 
 ### Community 296 - "build_poko.py"
 Cohesion: 0.18
@@ -4134,8 +4162,8 @@ Cohesion: 0.11
 Nodes (22): Bug fixed in lowering, Delivered, mut29-progress, MUT-28 progress — proven-safe constant folding, Still open, Verified, Verifier upgrade required by this work, eval_binary() (+14 more)
 
 ### Community 299 - "ember_dragon_brick.py"
-Cohesion: 0.06
-Nodes (29): sh(), B(), b_(), build(), chain(), exposed(), h_(), lin() (+21 more)
+Cohesion: 0.10
+Nodes (16): B(), b_(), build(), chain(), exposed(), h_(), lin(), put() (+8 more)
 
 ### Community 300 - "egg_props.py"
 Cohesion: 0.05
@@ -4146,8 +4174,8 @@ Cohesion: 0.50
 Nodes (3): DrawAttribs, Flags, NumVertices
 
 ### Community 303 - "VulkanDiagnostics"
-Cohesion: 0.02
-Nodes (65): SDL_GLAttr, DiagnosticsError, already_active, backend_failure, busy, factory_unavailable, none, GraphicsMessages (+57 more)
+Cohesion: 0.03
+Nodes (53): DiagnosticsError, already_active, backend_failure, busy, factory_unavailable, none, GraphicsMessages, errors (+45 more)
 
 ### Community 304 - "c_abi.h"
 Cohesion: 0.08
@@ -4166,24 +4194,28 @@ Cohesion: 0.22
 Nodes (8): 30 — Mute v1 completion plan, Branch encoding decision, Dependencies and open decisions, Language and compiler, Optimizer safety contract, Proposed game-facing API coverage, Tooling, evidence and release, What “Mute v1 complete” would mean
 
 ### Community 308 - "CanonicalLayoutActivity.kt"
-Cohesion: 0.07
-Nodes (7): CanonicalLayoutActivity, CanonicalLayoutRow(), CanonicalLayoutRowData, Content(), Header(), requestPin(), LayoutSamplesTheme()
+Cohesion: 0.09
+Nodes (7): ActionDemonstrationActivity, CanonicalLayoutActivity, CanonicalLayoutRow(), CanonicalLayoutRowData, Content(), Header(), requestPin()
 
 ### Community 309 - "SoftBody"
 Cohesion: 0.07
-Nodes (19): ENG-65 — visual physics and soft body path (2026-11-26), Implemented and verified, Scope boundary and remaining, Verified, ClothGrid, SoftBody, kDefaultConstraintIterations, clamp01() (+11 more)
+Nodes (23): SoftBody, kDefaultConstraintIterations, SoftBodyNode, acceleration, inv_mass, position, prev_position, SpringConstraint (+15 more)
 
 ### Community 311 - "ExpressiveToolbarLayout.kt"
 Cohesion: 0.11
 Nodes (17): ExpressiveToolbarAppWidget, ExpressiveToolbarAppWidgetReceiver, AllButtonsScaledLayout(), CenterButton(), CenterButtonOnlyLayout(), checkCornerButtonsListSize(), CornerButton(), CornerButtonsGrid() (+9 more)
 
 ### Community 312 - "epa_penetration"
-Cohesion: 0.09
-Nodes (28): CsoPoint, a, b, w, epa_penetration(), EpaFace, i0, i1 (+20 more)
+Cohesion: 0.06
+Nodes (40): G2 — two-target determinism evidence (2026-11-26), Narrowphase fixes driven by probe validation, Remaining (unchanged scope boundaries), Verified, Environment, Narrowphase defects found and fixed during validation, Probe, Remaining limitations (unchanged, documented in code) (+32 more)
 
 ### Community 313 - "cvar.cpp"
 Cohesion: 0.22
 Nodes (11): close_socket(), ensure_wsa(), LocalConsoleServer::Impl, listen_sock, stop_requested, thread, LocalConsoleServer::send_command(), LocalConsoleServer::start() (+3 more)
+
+### Community 314 - "Home.md"
+Cohesion: 0.22
+Nodes (4): Engine Core, RHI & Renderer, Related, Networking, Matchmaker & Wire Protocol, Related
 
 ### Community 315 - "plus_props_v4.py"
 Cohesion: 0.16
@@ -4206,8 +4238,8 @@ Cohesion: 0.07
 Nodes (18): ServerLoop, running, thread, tick, ServerLoop, running, thread, tick (+10 more)
 
 ### Community 320 - "Android skills"
-Cohesion: 0.05
-Nodes (44): Android skills, Conditional Service Availability Feature, `deleteClusters`, `deleteContinuationCluster`, `deleteFeaturedCluster`, `deleteRecommendationsClusters`, `deleteUserManagementCluster`, Engage SDK integration (+36 more)
+Cohesion: 0.11
+Nodes (19): Android skills, Engage SDK integration, Java, Java, Kotlin, Kotlin, Kotlin, Kotlin (+11 more)
 
 ### Community 321 - "Android skills"
 Cohesion: 0.05
@@ -4223,11 +4255,11 @@ Nodes (6): ENG-01–ENG-22 hardening audit — 2026-11-22, Evidence by task, Fin
 
 ### Community 324 - "Buttons.kt"
 Cohesion: 0.06
-Nodes (27): 1. Composable preview suites (`Squircle`, `Round`, and `Rectangular`), 2. Widget picker preview PNGs (`res/drawable-nodpi/`), 3. Robolectric unit testing (`provideWidgetData` and `captureRawContent`), Generating and saving rectangular preview assets, Platform asset requirements, 1. Adaptive container sizing (`SMALL` versus `LARGE`), 2. Unmasked full-bleed background images, 3. Responsive multi-item grids and rows (+19 more)
+Nodes (32): PillShapedButton(), RectangularIconButton(), RoundedCornerShape, FULL, MEDIUM, 1. Composable preview suites (`Squircle`, `Round`, and `Rectangular`), 2. Widget picker preview PNGs (`res/drawable-nodpi/`), 3. Robolectric unit testing (`provideWidgetData` and `captureRawContent`) (+24 more)
 
 ### Community 325 - "Body"
-Cohesion: 0.09
-Nodes (21): Body, friction, half, index, inv_mass, is_static, kind, position (+13 more)
+Cohesion: 0.07
+Nodes (28): aabb(), fx(), main(), params(), tod(), todv(), v3(), wedge() (+20 more)
 
 ### Community 326 - "MUT-01–05 audit — 2026-11-22"
 Cohesion: 0.40
@@ -4235,7 +4267,7 @@ Nodes (4): Findings, Local verification and observation, MUT-01–05 audit — 2
 
 ### Community 327 - "Configure fast-follow and on-demand delivery"
 Cohesion: 0.12
-Nodes (19): Access AI packs, Check status, Configure fast-follow and on-demand delivery, Declare dependency on the Play AI Delivery Library, Get download information about AI packs, Install, Large downloads, Monitor download states (+11 more)
+Nodes (17): Access AI packs, Check Android Gradle Plugin version, Check status, Configure device targeting, Configure fast-follow and on-demand delivery, Configure install-time delivery, Declare dependency on the Play AI Delivery Library, Extract your model into an AI pack (+9 more)
 
 ### Community 328 - "mimic_chest_brick.py"
 Cohesion: 0.12
@@ -4253,20 +4285,20 @@ Nodes (12): MAP_FLAGS, MAP_FLAG_DISCARD, MAP_FLAG_NONE, MAP_TYPE, MAP_READ, MAP_
 Cohesion: 0.14
 Nodes (19): B(), box(), build(), cap(), chain(), exposed(), leg(), lin() (+11 more)
 
-### Community 332 - "Position"
-Cohesion: 0.06
-Nodes (51): NumericData, NumericValue, data, type, Depth, Expr, args, left (+43 more)
+### Community 332 - "Parser"
+Cohesion: 0.11
+Nodes (26): Expr, args, left, pos, right, text, Function, body (+18 more)
 
 ### Community 333 - "tyrant_rex_brick.py"
 Cohesion: 0.12
 Nodes (16): B(), build(), cap(), chain(), colmax(), edge(), exposed(), hide() (+8 more)
 
 ### Community 334 - "cbor.cpp"
-Cohesion: 0.18
-Nodes (16): Error, invalid_utf8, malformed, none, too_deep, too_many_items, truncated, unsupported (+8 more)
+Cohesion: 0.09
+Nodes (30): Error, invalid_utf8, malformed, none, too_deep, too_many_items, truncated, unsupported (+22 more)
 
 ### Community 335 - "ElementFX"
-Cohesion: 0.12
+Cohesion: 0.11
 Nodes (3): ElementFX, I, MaxScreenSize
 
 ### Community 336 - "ktx2_test.cpp"
@@ -4274,8 +4306,8 @@ Cohesion: 0.35
 Nodes (7): main(), make_ktx2(), put32(), put64(), set32(), set64(), write()
 
 ### Community 337 - "gen_trees_with_palms.py"
-Cohesion: 0.15
-Nodes (16): contact_sheet(), export_glb(), get_materials(), _img(), load_px(), main(), make_object(), make_tree() (+8 more)
+Cohesion: 0.11
+Nodes (19): contact_sheet(), export_glb(), get_materials(), _img(), load_px(), main(), make_object(), make_tree() (+11 more)
 
 ### Community 338 - "MUT-01–12: MUT-12 implementation and three audit passes"
 Cohesion: 0.22
@@ -4310,12 +4342,12 @@ Cohesion: 0.05
 Nodes (42): Android skills, Conditional Service Availability Feature, `deleteClusters`, `deleteContinuationCluster`, `deleteFeaturedCluster`, `deleteRecommendationsClusters`, `deleteUserManagementCluster`, Engage SDK integration (+34 more)
 
 ### Community 346 - "gen_trees.py"
-Cohesion: 0.15
-Nodes (15): contact_sheet(), export_glb(), get_materials(), _img(), load_px(), main(), make_object(), make_tree() (+7 more)
+Cohesion: 0.11
+Nodes (24): bark_birch(), bark_fir(), bark_oak(), contact_sheet(), export_glb(), fft_noise(), get_materials(), paint() (+16 more)
 
-### Community 347 - "square"
-Cohesion: 0.19
-Nodes (9): blocks(), flat(), ground(), markings(), median(), square(), static(), sub() (+1 more)
+### Community 347 - "VisualSolver"
+Cohesion: 0.07
+Nodes (16): VisualSolver, contacts_, ImpulseCache, normal, tangent1, tangent2, kDefaultIterations, step_keys_ (+8 more)
 
 ### Community 348 - "Audit findings and open work"
 Cohesion: 0.18
@@ -4337,21 +4369,21 @@ Nodes (7): MaterialBinding, entries_, MaterialBinding::descriptor_index(), Mater
 Cohesion: 0.12
 Nodes (15): B(), build(), cap(), cell(), exposed(), finger(), gear(), lin() (+7 more)
 
-### Community 353 - "paint"
-Cohesion: 0.24
-Nodes (9): bark_birch(), bark_fir(), bark_oak(), fft_noise(), paint(), _grade(), leaf_atlas(), normal_from_height() (+1 more)
+### Community 353 - "Value"
+Cohesion: 0.11
+Nodes (20): Value, boolean, items, members, number, text, Type, Array (+12 more)
 
 ### Community 354 - "FrameStats"
-Cohesion: 0.04
-Nodes (43): eng13-progress, eng16-progress, ENG-12 — ImGui F1 toggle and release strip, ENG-15 — Frame timing and stats, Implementation, Not done / future, Reproduce / open work, Verification (+35 more)
+Cohesion: 0.07
+Nodes (25): eng16-progress, ENG-15 — Frame timing and stats, Not done / future, Verification, What was built, DurationQueryState, active_, pending_ (+17 more)
 
 ### Community 355 - "FrameHeader"
 Cohesion: 0.09
 Nodes (27): constant_time_equal(), FrameHeader, ack, ack_bits, flags, magic, nonce, payload_bit_length (+19 more)
 
-### Community 356 - "ResolvedPackage"
-Cohesion: 0.11
-Nodes (17): ImportRef, alias, name, position, version, PackageDiagnostic, code, detail (+9 more)
+### Community 356 - "resolve_packages"
+Cohesion: 0.04
+Nodes (53): What was added, ImportRef, alias, name, position, version, PackageDiagnostic, code (+45 more)
 
 ### Community 357 - "04 — Mute language and VM"
 Cohesion: 0.12
@@ -4366,36 +4398,36 @@ Cohesion: 0.17
 Nodes (3): LocalConsoleServer, impl_, LocalConsoleServer::LocalConsoleServer()
 
 ### Community 360 - "README.md"
-Cohesion: 0.05
-Nodes (33): Animations (30 fps), Face, Parts, Poko — the PokoX player character, Rig and R6 mapping, Rights, Scripts, Status (+25 more)
+Cohesion: 0.14
+Nodes (10): Backend, Server, Test targets, Tools, Golden-file harness, Layout, Usage, Build version metadata (+2 more)
 
 ### Community 361 - "ProjectionGate"
 Cohesion: 0.07
 Nodes (27): ProjectionGate, Client, has_last, last_accepted, suspended, clients_, kHashMismatchWeight, kHashRing (+19 more)
 
 ### Community 362 - "Configure fast-follow and on-demand delivery"
-Cohesion: 0.11
-Nodes (18): Cancel request, Check Android Gradle Plugin version, Configure device targeting, Configure install-time delivery, Extract your model into an AI pack, Get locations of multiple AI packs, Get started with AI packs, Other Play AI Delivery API methods (+10 more)
+Cohesion: 0.10
+Nodes (19): Access AI packs, Cancel request, Check Android Gradle Plugin version, Check status, Configure device targeting, Configure fast-follow and on-demand delivery, Configure install-time delivery, Declare dependency on the Play AI Delivery Library (+11 more)
 
 ### Community 363 - "moon_map.py"
 Cohesion: 0.11
 Nodes (40): adiff(), build(), crater_at(), _crater_ok(), crater_ramp(), craters(), face(), foot() (+32 more)
 
-### Community 364 - "Two-target gate evidence — 2026-11-26 (G2)"
-Cohesion: 0.15
-Nodes (12): G2 — two-target determinism evidence (2026-11-26), Narrowphase fixes driven by probe validation, Remaining (unchanged scope boundaries), Verified, Environment, Narrowphase defects found and fixed during validation, Probe, Remaining limitations (unchanged, documented in code) (+4 more)
+### Community 364 - "OpenGLESClearBackend"
+Cohesion: 0.09
+Nodes (12): OpenGLESClearBackend, height_, renderer_, shutdown_failed_, width_, OpenGLESClearBackend::clear_and_present(), OpenGLESClearBackend::initialize(), OpenGLESClearBackend::shutdown() (+4 more)
 
-### Community 365 - "EvalErrorCode"
-Cohesion: 0.07
-Nodes (26): Errors and cost, Floating-point safeguards and limitations, Host numeric bindings, MUT-03 arithmetic evaluator — initial contract, Numeric rules for this baseline, EvalDiagnostic, code, position (+18 more)
+### Community 365 - "opengles_native_activity.cpp"
+Cohesion: 0.11
+Nodes (15): android_main(), AppState, app, done, frames_done, have_size, height, renderer_ready (+7 more)
 
 ### Community 366 - "MSVC Toolchain (this machine)"
 Cohesion: 0.33
 Nodes (5): Build dirs, Debug profile flags (cl.exe), MSVC Toolchain (this machine), Performance tuning (Ryzen 7 5700U, 16 GB), Test
 
 ### Community 367 - "gridfinity.py"
-Cohesion: 0.11
-Nodes (7): _Compartments, _corner_radii(), _CylinderPocket, _Notch, _Pocket, _PolygonPocket, _rounded_rect()
+Cohesion: 0.08
+Nodes (10): _Compartments, _compound(), _corner_radii(), _CylinderPocket, _fused(), _Notch, _Pocket, _PolygonPocket (+2 more)
 
 ### Community 368 - "cases"
 Cohesion: 0.48
@@ -4406,28 +4438,28 @@ Cohesion: 0.29
 Nodes (7): Kind, binary, boolean, call, integer, unary, variable
 
 ### Community 371 - "Component"
-Cohesion: 0.08
-Nodes (24): AssetHandle, value, Slot, generation, key, refs, bits(), BuiltWorld (+16 more)
+Cohesion: 0.28
+Nodes (9): bits(), Component, mesh, none, prefab, rule, transform, has() (+1 more)
 
 ### Community 372 - "OpenGLClearESRenderer::Impl"
 Cohesion: 0.15
 Nodes (10): OpenGLClearESRenderer::Impl, context, display, height, initialized, srgb, surface, width (+2 more)
 
-### Community 373 - "analyze_determinism"
-Cohesion: 0.12
-Nodes (18): DeterminismDiagnostic, code, detail, position, DeterminismErrorCode, capability_in_state, duplicate_capability, nondeterministic_operation (+10 more)
+### Community 373 - "parse_declarations"
+Cohesion: 0.03
+Nodes (73): Delivered, mut37-progress, MUT-36 progress — runtime capability enforcement, Still open, Verified, DeclarationResult, DeterminismDiagnostic, code (+65 more)
 
 ### Community 374 - "Map quality checklist (run on every render pass)"
 Cohesion: 0.11
-Nodes (17): Arena / castle lessons (Riverfield Siege), Budget (for Roblox import later), Composition, Crater / space lessons (Moon Sweepers), Detail pass lessons (Skyrise), Diorama / roof lessons (Yumori Springs), Export naming (found during the Skyrise stud skin), Kit sheet (prop QA) lessons (+9 more)
+Nodes (18): Arena / castle lessons (Riverfield Siege), Budget (for Roblox import later), Composition, Crater / space lessons (Moon Sweepers), Detail pass lessons (Skyrise), Diorama / roof lessons (Yumori Springs), Export naming (found during the Skyrise stud skin), Kit sheet (prop QA) lessons (+10 more)
 
 ### Community 375 - "VmCore::VmCore"
 Cohesion: 0.15
 Nodes (11): Bytecode, VmCore::result(), VmCore::step(), VmCore::VmCore(), arith(), cases(), check(), divzero() (+3 more)
 
-### Community 376 - "Asset & Blender Rules (Universal / PokoX)"
-Cohesion: 0.50
-Nodes (4): Asset & Blender Rules (Universal / PokoX), Quality & Export Rules, Related, Tooling
+### Community 376 - "Asset & Blender Rules.md"
+Cohesion: 0.13
+Nodes (12): Asset Pipeline (GLB to PMES), Related, Physics, Animation, Audio & Scene, Related, Asset & Blender Rules (Universal / PokoX), Quality & Export Rules, Related, Tooling (+4 more)
 
 ### Community 377 - "kraken_brick.py"
 Cohesion: 0.13
@@ -4435,7 +4467,7 @@ Nodes (13): B(), build(), cap(), catmull(), chain(), exposed(), ix(), lin() (+5 
 
 ### Community 378 - "lib.rs"
 Cohesion: 0.06
-Nodes (25): decode_modifiers(), POKO_EVENT_BUTTON, POKO_EVENT_FOCUS, POKO_EVENT_KEY, POKO_EVENT_MOTION, POKO_EVENT_RESIZE, POKO_EVENT_TEXT, POKO_EVENT_WHEEL (+17 more)
+Nodes (25): map_sdl_keycode(), POKO_EVENT_BUTTON, POKO_EVENT_FOCUS, POKO_EVENT_KEY, POKO_EVENT_MOTION, POKO_EVENT_RESIZE, POKO_EVENT_TEXT, POKO_EVENT_WHEEL (+17 more)
 
 ### Community 379 - "MUT-13 — Mute v1 scope and API matrix (APPROVED)"
 Cohesion: 0.22
@@ -4443,7 +4475,7 @@ Nodes (8): 1. Language feature matrix (proposed v1 decisions), 2. Device and pla
 
 ### Community 380 - "ConvexShape"
 Cohesion: 0.11
-Nodes (32): ConvexShape, append_shape_raws(), Bound, center, radius, CharacterController::capsule_at(), CharacterController::cast_fraction(), CharacterController::deepest_contact() (+24 more)
+Nodes (31): ConvexShape, append_shape_raws(), Bound, center, radius, CharacterController::cast_fraction(), CharacterController::deepest_contact(), CharacterController::resolve() (+23 more)
 
 ### Community 381 - "credential-holder/SKILL.md"
 Cohesion: 0.06
@@ -4455,7 +4487,7 @@ Nodes (36): Android skills, Create a brush, Create custom Ink brushes, Custom Br
 
 ### Community 383 - "ink-custom-brush-builder/references/examples.md"
 Cohesion: 0.06
-Nodes (30): Android skills, Create a brush, Create custom Ink brushes, Custom Brushes, Modify brush properties, 10. `TargetNode` (scalar terminal node), 11. `PolarTargetNode` (2D vector terminal node), 1. `SourceNode` (input signals) (+22 more)
+Nodes (30): Android skills, Create a brush, Create custom Ink brushes, Custom Brushes, Modify brush properties, `BrushFamily` and `BrushCoat` hierarchy, `BrushPaint` blending and `ColorFunction`, `BrushPaint.ColorFunction` (`OpacityMultiplier` and `ReplaceColor`) (+22 more)
 
 ### Community 384 - "General Questions"
 Cohesion: 0.06
@@ -4470,40 +4502,40 @@ Cohesion: 0.06
 Nodes (34): 1. `using-git-worktrees` SKILL.md Rewrite, 2. `finishing-a-development-branch` SKILL.md Rewrite, 3. Integration Updates, 4. Platform-Neutral Instruction File References, Bug Fixes (bundled), Declarative intent, prescriptive fallback, Design, Design Principles (+26 more)
 
 ### Community 387 - "test_agent_loop.py"
-Cohesion: 0.15
-Nodes (12): metrics(), inspect(), frames(), test_review_metrics_accept_a_well_formed_effect(), test_review_metrics_do_not_flag_known_false_positives(), test_review_metrics_flag_dead_tail_and_invisible_effects(), test_review_metrics_flag_off_peak_flash_flat_colour_and_wrong_direction(), test_shipped_painted_textures_are_measurable_game_textures() (+4 more)
+Cohesion: 0.14
+Nodes (13): metrics(), inspect(), frames(), test_lint_accepts_a_cel_contact_and_a_restruck_painted_shape(), test_review_metrics_accept_a_well_formed_effect(), test_review_metrics_do_not_flag_known_false_positives(), test_review_metrics_flag_dead_tail_and_invisible_effects(), test_review_metrics_flag_off_peak_flash_flat_colour_and_wrong_direction() (+5 more)
 
 ### Community 388 - "Tree"
 Cohesion: 0.20
 Nodes (3): Branch, rand_unit(), Tree
 
-### Community 389 - "vfs.cpp"
-Cohesion: 0.04
-Nodes (56): is_writable_root(), root_scheme(), Vfs, impl_, VfsErrc, invalid_path, io_failed, not_found (+48 more)
+### Community 389 - "VfsErrc"
+Cohesion: 0.11
+Nodes (18): VfsErrc, invalid_path, io_failed, not_found, ok, path_escapes_root, read_only_root, root_not_mounted (+10 more)
 
 ### Community 390 - "CVarFlag"
 Cohesion: 0.15
 Nodes (13): CVarEntry, description, flags, name, value, CVarFlag, archive, cheat (+5 more)
 
-### Community 391 - "PokoNativeBridge"
-Cohesion: 0.07
-Nodes (8): Understand how display state affects the projected activity lifecycle, Understand how user awareness affects your projected activity, Understand the lifecycle of projected activities, PokoActivity, PokoHost, PokoNativeBridge, PokoShellScreen(), Callback
+### Community 391 - "PokoActivity"
+Cohesion: 0.18
+Nodes (4): Understand how display state affects the projected activity lifecycle, Understand how user awareness affects your projected activity, Understand the lifecycle of projected activities, PokoActivity
 
 ### Community 392 - "SemanticErrorCode"
 Cohesion: 0.10
 Nodes (21): SemanticErrorCode, duplicate_binding, duplicate_declaration, immutable_assignment, invalid_assignment, invalid_generic_arity, invalid_operand, invalid_return (+13 more)
 
-### Community 393 - "mesh_io.py"
-Cohesion: 0.17
-Nodes (10): bed_fit(), estimate_mass(), load_mesh(), parse_bed(), test_bed_fit_allows_rotation_and_reports_overflow(), test_estimate_mass_hollow_less_than_solid(), test_load_mesh_empty_file(), test_load_mesh_missing_file() (+2 more)
+### Community 393 - "wd"
+Cohesion: 0.24
+Nodes (16): clusters(), put(), crystals(), dripstone(), free(), fungi(), in_hole(), lake_d() (+8 more)
 
 ### Community 394 - "JitterBuffer"
 Cohesion: 0.08
 Nodes (23): JitterBuffer, jitter_dev_sum_, jitter_samples_, kBaseHoldbackTicks, kMaxHoldbackTicks, kMaxInterpSpanTicks, kNominalDeltaTicks, max_depth_ (+15 more)
 
 ### Community 395 - "UdpSocket"
-Cohesion: 0.08
-Nodes (25): elapsed_ms_since(), main(), echo_server_loop(), echo_server_loop_on(), last_socket_error_string(), RecvResult, error, payload (+17 more)
+Cohesion: 0.09
+Nodes (21): elapsed_ms_since(), main(), echo_server_loop(), echo_server_loop_on(), last_socket_error_string(), RecvResult, error, payload (+13 more)
 
 ### Community 396 - "credential-issuer/SKILL.md"
 Cohesion: 0.06
@@ -4517,9 +4549,9 @@ Nodes (33): 1. Reading from `res/raw/` (Static Resource ID), 2. Reading from `sr
 Cohesion: 0.06
 Nodes (33): Accessibility, Accessibility support of complex IME physical keyboard typing, Activity Security, Android skills, App adoption, Background audio hardening, Connectivity, Consistent BluetoothSocket read() behavior for RFCOMM (+25 more)
 
-### Community 399 - "stress_test.cpp"
-Cohesion: 0.35
-Nodes (10): bytecode_limits(), check(), i32t(), lexer_limits(), main(), package_limits(), pipeline_limits(), program_limits() (+2 more)
+### Community 399 - "parse_arithmetic"
+Cohesion: 0.14
+Nodes (23): dump_ast(), parse_arithmetic(), quoted(), main(), check(), main(), main(), cases() (+15 more)
 
 ### Community 400 - "frost_mammoth_brick.py"
 Cohesion: 0.13
@@ -4529,9 +4561,9 @@ Nodes (8): B(), build(), chain(), chain_t(), exposed(), lin(), render_all(), vie
 Cohesion: 0.15
 Nodes (31): add_openai_agent_metadata_fixture(), assert_branch_absent(), assert_contains(), assert_current_branch(), assert_equals(), assert_file_equals(), assert_matches(), assert_not_contains() (+23 more)
 
-### Community 402 - "cad-skill-main/tests/conftest.py"
-Cohesion: 0.23
-Nodes (5): bad_script(), empty_script(), good_script(), step_script(), tmp_stl()
+### Community 402 - "VisualWorld"
+Cohesion: 0.11
+Nodes (12): VisualWorld, bodies_, colliders_, dynamics_, next_auto_index_, solver_, VisualSolver::find_body(), VisualSolver::remove_body() (+4 more)
 
 ### Community 403 - "docs/README.md"
 Cohesion: 0.08
@@ -4547,7 +4579,7 @@ Nodes (31): 1. verification-before-completion: Add Configuration Change Verifica
 
 ### Community 406 - "unityengine"
 Cohesion: 0.12
-Nodes (5): VfxSkillTextureRules, ShellPoolTests, VfxSkill.EditorTools, VfxSkill, VfxSkill.Tests
+Nodes (4): VfxSkillTextureRules, VfxSkill.EditorTools, VfxSkill, VfxSkill.Tests
 
 ### Community 407 - "Integration detail"
 Cohesion: 0.06
@@ -4562,7 +4594,7 @@ Cohesion: 0.14
 Nodes (8): B(), build(), cap(), chain(), exposed(), lin(), render_all(), view()
 
 ### Community 410 - "CreateElementSkill.Create"
-Cohesion: 0.17
+Cohesion: 0.18
 Nodes (4): CreateElementSkill, Sidecar, SkillSpec, VfxSkillSetup
 
 ### Community 411 - "ForgeSkills-main/tools/validate_skills.py"
@@ -4590,8 +4622,8 @@ Cohesion: 0.17
 Nodes (12): chunk_value(), main(), run_simulation(), Simulation, chunk, chunk_done, kChunks, kMergeFanIn (+4 more)
 
 ### Community 417 - "CommandBuffer"
-Cohesion: 0.09
-Nodes (19): CommandBuffer, Applied, applied, detail, error, rejected, world, Command (+11 more)
+Cohesion: 0.12
+Nodes (12): CommandBuffer, Command, entity, id, kind, parent, commands_, Kind (+4 more)
 
 ### Community 418 - "WorldCommand"
 Cohesion: 0.12
@@ -4618,7 +4650,7 @@ Cohesion: 0.07
 Nodes (25): Changes to Steps 2 and 3, Choose the runtime, Create the Environment, From the bundled CompiledModel runtime, From the bundled TensorFlow Lite Interpreter, From the Interpreter API in Google Play services, Gradle, Migrate to the Play services runtime (+17 more)
 
 ### Community 424 - "HitFeel"
-Cohesion: 0.14
+Cohesion: 0.15
 Nodes (7): HitFeel, Budget, I, RealDelta, Poko UI Design, Rules, Workflow
 
 ### Community 425 - "ENG-17 — Async load queue"
@@ -4626,16 +4658,16 @@ Cohesion: 0.12
 Nodes (15): ENG-01–20 audit and ENG-21 — 2026-11-22, ENG-21 implementation, Findings to address, Next work, Scope and outcome, Subsequent ENG-22 finding, Task-by-task evidence and gaps, Verification on this Linux x86-64 host (+7 more)
 
 ### Community 426 - "SearchToolBarLayout.kt"
-Cohesion: 0.10
-Nodes (15): SearchBar(), SearchIconButton(), SearchToolBarButton, SearchToolBarLayout(), SearchToolBarLayoutDimens, SearchToolBarLayoutSize, HeaderTwoRowGrid, HorizontalRow (+7 more)
+Cohesion: 0.12
+Nodes (14): SearchBar(), SearchIconButton(), SearchToolBarButton, SearchToolBarLayout(), SearchToolBarLayoutSize, HeaderTwoRowGrid, HorizontalRow, SideBarTwoRowGrid (+6 more)
 
 ### Community 427 - "DeclarationKind"
 Cohesion: 0.13
 Nodes (15): DeclarationKind, allow, attribute, enum_decl, field, fn_decl, host_decl, import (+7 more)
 
-### Community 428 - "generate_report.py"
-Cohesion: 0.05
-Nodes (18): aggregate_findings(), clean_severity(), format_code_link(), load_json(), main(), parse_boolean(), parse_disclosure_status(), render_finding_card() (+10 more)
+### Community 428 - "play_store_scraper.py"
+Cohesion: 0.09
+Nodes (7): extract_data_safety(), extract_metadata(), fetch_html(), load_taxonomy(), PlayStoreDataSafetyParser, PlayStoreMetadataParser, scrape_app_details()
 
 ### Community 429 - "implement-phone-number-verification.md"
 Cohesion: 0.07
@@ -4646,40 +4678,40 @@ Cohesion: 0.15
 Nodes (14): DirtyRange, first, last, Entry, generation, resource, Pool, capacity (+6 more)
 
 ### Community 431 - "12 — App interface (egui and Kotlin)"
-Cohesion: 0.17
-Nodes (12): 14 — Client shell, Android lifecycle, Authentication, Boot and self-update, Catalog and patcher, Limits, Offline mode, Responsibilities (+4 more)
+Cohesion: 0.12
+Nodes (13): Client, 14 — Client shell, Android lifecycle, Authentication, Boot and self-update, Catalog and patcher, Limits, Offline mode (+5 more)
 
 ### Community 432 - "Tree"
 Cohesion: 0.20
 Nodes (3): Branch, rand_unit(), Tree
 
-### Community 433 - "charge_chain"
-Cohesion: 0.06
-Nodes (31): アンカーと配置, ゲーム入力と動的方程式, コンパイラの拡張, レンダリング、HDR、Lab, 力とモーション, 検証済みのエンジン規約（Effekseer Core 1.80.7 + EffekseerForGodot4 1.80.5.1）, 継承とライフタイム, 角度と軸 (+23 more)
+### Community 433 - "mesh"
+Cohesion: 0.05
+Nodes (41): ケースの使い方, シールド：隙間が一度も見えない崩れ, 火の爆発：白いままの接触, 診断済みのケース, 飛翔体：ヘッドと一緒に消えるトレイルの煙, メッシュとフレネル, シールドと持続する状態, 使用案例 (+33 more)
 
-### Community 434 - "ENG-04 — desktop fallback clear prototype (in progress)"
-Cohesion: 0.18
-Nodes (10): Android Vulkan debugging session — 2026-11-22 (continued), Android Vulkan primary attempt — 2026-11-22 (physical device), Android windowed GLES surface — 2026-11-22 (real display, physical device), Build and run on a provisioned Windows machine, eng05-progress, ENG-04 Android acceptance evidence — 2026-11-22 (BREAKTHROUGH), ENG-04 — desktop fallback clear prototype (in progress), Implementation and boundaries (+2 more)
+### Community 434 - "ConsoleLog"
+Cohesion: 0.10
+Nodes (11): Console, input, log, output, scroll_to_end, state, ConsoleLog, max_bytes (+3 more)
 
 ### Community 435 - "host_test.cpp"
 Cohesion: 0.17
 Nodes (21): Bytes, check(), Client, key, next_seq, peer, seen, session_id (+13 more)
 
-### Community 436 - "ModuleInfo"
-Cohesion: 0.13
-Nodes (12): ModuleInfo, has_name, has_version, imports, input, name, name_pos, version (+4 more)
+### Community 436 - "ui_document.cpp"
+Cohesion: 0.31
+Nodes (16): child_path(), Context, ids, out, fail(), is_integer(), node_type_from_name(), parse_node() (+8 more)
 
 ### Community 437 - "DeclarationParser"
-Cohesion: 0.18
-Nodes (13): DeclarationResult, inner_position(), decl_fail(), DeclarationFailure, result, DeclarationParser, ast_, depth_ (+5 more)
+Cohesion: 0.21
+Nodes (9): decl_fail(), DeclarationParser, ast_, depth_, Depth, depth_limit, pos_, source_ (+1 more)
 
 ### Community 438 - "MatchQueue"
 Cohesion: 0.12
 Nodes (18): MatchQueue, Enqueue, duplicate, enqueued, full, Entry, enqueue_tick, party_size (+10 more)
 
 ### Community 439 - "LayoutComponents.kt"
-Cohesion: 0.06
-Nodes (13): ListItem(), RoundedScrollingLazyColumn(), VerticalListItem(), PillShapedButton(), RectangularIconButton(), RoundedCornerShape, FULL, MEDIUM (+5 more)
+Cohesion: 0.08
+Nodes (8): ListItem(), RoundedScrollingLazyColumn(), VerticalListItem(), HeaderTwoRowGrid(), SideBarTwoRowGrid(), SpacedColumn(), SpacedRow(), TwoRowGrid()
 
 ### Community 440 - "display-glasses-with-jetpack-compose-glimmer/SKILL.md"
 Cohesion: 0.07
@@ -4693,17 +4725,17 @@ Nodes (27): 1. Problem intake, 2. Locate, 3. Triage, 4. Report, 4a. GitHub issue
 Cohesion: 0.11
 Nodes (14): browserLauncherForPlatform(), maybeOpenBrowser(), combineGraphs(), extractDotBlocks(), extractGraphBody(), main(), renderToSvg(), assert (+6 more)
 
-### Community 443 - "VisualSolver"
-Cohesion: 0.03
-Nodes (71): VisualBody, friction, half_extents, index, inv_mass, kinematic, position, radius (+63 more)
+### Community 443 - "VisualBody"
+Cohesion: 0.08
+Nodes (31): VisualBody, friction, half_extents, index, inv_mass, kinematic, position, radius (+23 more)
 
 ### Community 444 - "scene_test.cpp"
 Cohesion: 0.25
 Nodes (19): array(), bytes_of(), entity_map(), load_value(), main(), number(), real(), replace_entities() (+11 more)
 
-### Community 445 - "独立 VFX レビュー"
-Cohesion: 0.13
-Nodes (12): 出力, 受け取るべき入力, 独立 VFX レビュー, 評価基準, 你应该收到的输入, 独立 VFX 评审, 评分表, 输出 (+4 more)
+### Community 445 - "Style"
+Cohesion: 0.10
+Nodes (19): DemoLoop::score(), scripted_z(), EdgeInsets, bottom, left, right, top, NineSlice (+11 more)
 
 ### Community 446 - "DescriptorSlot"
 Cohesion: 0.20
@@ -4715,7 +4747,7 @@ Nodes (18): encoded(), equals(), main(), make_array(), make_bool(), make_bytes()
 
 ### Community 448 - "mute-progress.md"
 Cohesion: 0.03
-Nodes (71): Bugs found and fixed while landing this, Build, Completion follow-up (2026-11-22), Current status — authoritative (2026-11-25), Delivered, Delivered, Deterministic execution budget, Evidence (+63 more)
+Nodes (76): Bugs found and fixed while landing this, Build, Completion follow-up (2026-11-22), Current status — authoritative (2026-11-25), Delivered, Delivered, Deterministic execution budget, Evidence (+68 more)
 
 ### Community 449 - "FakeSwapchain"
 Cohesion: 0.07
@@ -4726,8 +4758,8 @@ Cohesion: 0.06
 Nodes (16): SHADER_TYPE, SHADER_TYPE_PIXEL, SHADER_TYPE_VERTEX, FakeDevice, last_pipeline, FakePipeline, font_texture, frame_data (+8 more)
 
 ### Community 451 - "WorldHostContext"
-Cohesion: 0.09
-Nodes (41): MUT-43 + MUT-44 — world/entity queries and deferred commands (2026-11-28), Not in this slice, Script-facing hostcall bindings (2026-11-28), SNAP delta from the world flush (2026-11-28), Verification, What landed, HostcallResult, WorldDelta (+33 more)
+Cohesion: 0.08
+Nodes (42): DemoLoop::world(), MUT-43 + MUT-44 — world/entity queries and deferred commands (2026-11-28), Not in this slice, Script-facing hostcall bindings (2026-11-28), SNAP delta from the world flush (2026-11-28), Verification, What landed, HostcallResult (+34 more)
 
 ### Community 452 - "Step 1: Provide entity data"
 Cohesion: 0.07
@@ -4754,16 +4786,16 @@ Cohesion: 0.07
 Nodes (26): Breaking Changes, Bug Fixes, Commit History, Credits, Documentation, File Changes, For Contributors, For Users (+18 more)
 
 ### Community 458 - "Canvas"
-Cohesion: 0.11
-Nodes (8): Canvas, conifer_cards(), add(), frond_atlas(), needle_atlas(), palm_twig_atlas(), twig_atlas(), twig()
+Cohesion: 0.13
+Nodes (6): Canvas, conifer_cards(), add(), frond_atlas(), needle_atlas(), palm_twig_atlas()
 
 ### Community 459 - "abyssal_angler_brick.py"
 Cohesion: 0.11
 Nodes (16): B(), build(), cap(), cell(), chain(), exposed(), front_z(), ix() (+8 more)
 
 ### Community 460 - "Parametric 3D Printing with CadQuery"
-Cohesion: 0.07
-Nodes (26): CadQuery Patterns, Common Pitfalls, Core Workflow, Export, Gridfinity Bins, Key Rules, Measuring from photos, Multi-Part Models (+18 more)
+Cohesion: 0.08
+Nodes (25): CadQuery Patterns, Common Pitfalls, Core Workflow, Export, Key Rules, Measuring from photos, Multi-Part Models, Orientation Awareness (+17 more)
 
 ### Community 461 - "scene.cpp"
 Cohesion: 0.09
@@ -4781,9 +4813,9 @@ Nodes (39): base(), build(), centre(), channels(), courtyard(), cull_hidden(), f
 Cohesion: 0.20
 Nodes (9): InputError, invalid_event, invalid_format, non_monotonic_tick, size_limit, trailing_bytes, truncated, unsupported_version (+1 more)
 
-### Community 465 - "create_native_handle"
-Cohesion: 0.21
-Nodes (9): NativeEngineConfig, abi_version, dpi_scale, height, width, create_native_handle(), decode_config(), last_jni_error() (+1 more)
+### Community 465 - "Layout"
+Cohesion: 0.10
+Nodes (21): Layout, anchor, constraints, height, max_height, max_width, min_height, min_width (+13 more)
 
 ### Community 466 - "ios-to-android/SKILL.md"
 Cohesion: 0.08
@@ -4798,8 +4830,8 @@ Cohesion: 0.08
 Nodes (16): Bottom Sheet Recipe, How it works, Conditional Transitions Recipe, How it works, How it works, Modular Navigation Recipe (Hilt), How it works, Modular Navigation Recipe (Koin) (+8 more)
 
 ### Community 469 - "13 — UI maker"
-Cohesion: 0.20
-Nodes (10): 13 — UI maker, Contract, Difference from app interface, Editor panels, Layout solver, Limits, Node schema, Runtime compilation (+2 more)
+Cohesion: 0.15
+Nodes (11): 13 — UI maker, Contract, Difference from app interface, Editor panels, Layout solver, Limits, Node schema, Runtime compilation (+3 more)
 
 ### Community 470 - "look"
 Cohesion: 0.13
@@ -4834,8 +4866,8 @@ Cohesion: 0.13
 Nodes (14): bigparts, format, look, AtmosphereColor, AtmosphereDensity, Brightness, ClockTime, Horizon (+6 more)
 
 ### Community 478 - "eng-progress.md"
-Cohesion: 0.04
-Nodes (45): Boundaries, Defect fixed, eng03-progress, eng07-progress, eng08-progress, eng10-progress, eng11-progress, eng12-progress (+37 more)
+Cohesion: 0.05
+Nodes (38): Behavior, Defect fixed, eng03-progress, eng06-progress, eng08-progress, eng11-progress, eng12-progress, ENG-02 — target-platform window evidence (2026-11-25) (+30 more)
 
 ### Community 479 - "look"
 Cohesion: 0.13
@@ -4850,8 +4882,8 @@ Cohesion: 0.06
 Nodes (32): Audit fixes, Current gate status, Evidence, G1 replay scenario v0 (2026-11-22, Windows x64 leg only), Outstanding work, Post-MUT audit fixes and G1/G2 preflight, Windows laptop run (2026-11-22, MSYS2 UCRT64 MinGW g++ 16.2), MUT-08–10 completion audit — 2026-11-22 (+24 more)
 
 ### Community 482 - "FullBleedImageAppWidget.kt"
-Cohesion: 0.11
-Nodes (9): FakeImageGridDataRepository, ImageGridItemBackendData, ImageGridItemData, FullBleedImageAppWidget, FullBleedImageAppWidgetReceiver, FullBleedImageLayout(), FullBleedImageLayoutPreview(), GalleryItemCard() (+1 more)
+Cohesion: 0.05
+Nodes (21): FakeImageGridDataRepository, ImageGridItemBackendData, ImageGridAppWidget, ImageGridAppWidgetReceiver, WidgetContent(), Grid(), GridItem(), ImageGridItemData (+13 more)
 
 ### Community 483 - "contrast_pair"
 Cohesion: 0.11
@@ -4871,43 +4903,43 @@ Nodes (14): bigparts, format, look, AtmosphereColor, AtmosphereDensity, Brightne
 
 ### Community 488 - "server.test.js"
 Cohesion: 0.14
-Nodes (22): assert, assertStartedOnExpectedPort(), cleanup(), CONTENT_DIR, ensureSymlinkWorks(), fs, http, path (+14 more)
+Nodes (23): assert, assertStartedOnExpectedPort(), cleanup(), CONTENT_DIR, ensureSymlinkWorks(), fetch(), fs, http (+15 more)
 
 ### Community 489 - "litert-runtime/references/android/google/play/on-device-ai.md"
 Cohesion: 0.08
 Nodes (24): Available device properties, Benefits, Bundletool, Check Android Gradle Plugin version, Combine selector properties with AND and OR, Considerations, Create a device targeting configuration XML file, Device targeting (+16 more)
 
 ### Community 490 - "XorShift128Plus"
-Cohesion: 0.10
-Nodes (12): Implemented, MUT-51–55 — v1 standard API core and build tool (2026-11-25), Remaining, Verified, Mat4, m, SimClock, XorShift128Plus (+4 more)
+Cohesion: 0.20
+Nodes (4): Mat4, m, SimClock, time_hostcall_defs()
 
 ### Community 491 - "state-and-reactive-flows.md"
 Cohesion: 0.08
 Nodes (24): 1. Local State (@State -\> remember / rememberSaveable), 2. Two-Way Bindings (@Binding -\> State Hoisting), 3. Observable Objects (@StateObject / @ObservedObject -\> ViewModel \& StateFlow), 4. Environment Object (@EnvironmentObject -\> CompositionLocal), 5. Combine to Kotlin Flow Mapping, 6. Side Effects (onAppear / onChange -\> LaunchedEffect), 7. Advanced State: Architecture Mapping, 8. Advanced State: Kotlin Multiplatform (KMP) Integration (+16 more)
 
 ### Community 492 - "mute/README.md"
-Cohesion: 0.06
-Nodes (25): Evidence, Findings and action, MUT-01–MUT-03 integration audit (2026-11-22), Reproduce the exhaustive audit, Scope, Fixed or improved, MUT-01–03 follow-up fixes and audit (2026-11-22), Scope and result (+17 more)
+Cohesion: 0.04
+Nodes (38): Evidence, Findings and action, MUT-01–MUT-03 integration audit (2026-11-22), Reproduce the exhaustive audit, Scope, Fixed or improved, MUT-01–03 follow-up fixes and audit (2026-11-22), Scope and result (+30 more)
 
 ### Community 493 - "Android skills"
-Cohesion: 0.03
-Nodes (62): Android skills, Conditional Service Availability Feature, `deleteClusters`, `deleteFeaturedCluster`, `deleteRecommendationsClusters`, `deleteReorderCluster`, `deleteShoppingCartCluster`, `deleteShoppingListCluster` (+54 more)
+Cohesion: 0.08
+Nodes (25): Android skills, Engage SDK integration, Java, Java, Kotlin, Kotlin, Kotlin, Kotlin (+17 more)
 
 ### Community 494 - "look"
 Cohesion: 0.13
 Nodes (14): bigparts, format, look, AtmosphereColor, AtmosphereDensity, Brightness, ClockTime, Horizon (+6 more)
 
 ### Community 495 - "Vec3f"
-Cohesion: 0.13
-Nodes (15): cross(), dot(), length(), lengthSquared(), normalized(), operator+(), Vec3f, x (+7 more)
+Cohesion: 0.19
+Nodes (10): cross(), dot(), length(), lengthSquared(), normalized(), operator+(), Vec3f, x (+2 more)
 
 ### Community 496 - "look"
 Cohesion: 0.13
 Nodes (14): bigparts, format, look, AtmosphereColor, AtmosphereDensity, Brightness, ClockTime, Horizon (+6 more)
 
 ### Community 497 - "IrOp"
-Cohesion: 0.10
-Nodes (32): Delivered, VmResult, IrOp, binary, branch, call, call_host, compare (+24 more)
+Cohesion: 0.08
+Nodes (35): Delivered, mut34-progress, MUT-33 progress — source mappings and useful diagnostics, Still open, Verified, IrOp, binary, branch (+27 more)
 
 ### Community 498 - "Errc"
 Cohesion: 0.11
@@ -4918,16 +4950,16 @@ Cohesion: 0.17
 Nodes (24): assert, assertBrandedFallbackText(), assertBrandedWithLogo(), assertFramedLogoSupportsDarkTheme(), assertFramedScreenUsesBrandHeader(), assertHeaderAvoidsNarrowOverlap(), assertLogoKeepsTransparentBackground(), assertTelemetryImage() (+16 more)
 
 ### Community 500 - "sys"
-Cohesion: 0.02
-Nodes (55): _append_stderr(), main(), _new_files_by_ext(), _process_stls(), _sibling(), _area(), _ensure_world(), render_turnaround() (+47 more)
+Cohesion: 0.03
+Nodes (35): _append_stderr(), main(), _new_files_by_ext(), _process_stls(), _sibling(), bad_script(), empty_script(), good_script() (+27 more)
 
 ### Community 501 - "VulkanTrianglePass"
 Cohesion: 0.11
 Nodes (12): Bugs found during implementation, eng19-progress, ENG-18 — KTX2 placeholder texture on quad, Integration review, 2026-11-22, Mip-chain continuation, Not done / future, Verified, What was built (+4 more)
 
 ### Community 502 - "Renderer — frame-graph skeleton"
-Cohesion: 0.06
-Nodes (30): 11 — Engine, rendering and physics, Determinism split, Frame graph, Graphics tiers, Layer structure, Performance budgets, Physics tiers, Platform differences (+22 more)
+Cohesion: 0.09
+Nodes (18): 11 — Engine, rendering and physics, Determinism split, Frame graph, Graphics tiers, Layer structure, Performance budgets, Physics tiers, Platform differences (+10 more)
 
 ### Community 503 - "Claude Code Skills Tests"
 Cohesion: 0.08
@@ -4950,8 +4982,8 @@ Cohesion: 0.08
 Nodes (23): 1. Preview-Analyze-Iterate Workflow, 2. Visual Inspection Checklist, 3. Dimensional Verification, 4. Printability Analysis, 5. Common Issues and Fixes, Design Review & Iteration Guide, Issue: Cutout in wrong position, Issue: Feature not visible in preview (+15 more)
 
 ### Community 508 - "Canvas"
-Cohesion: 0.14
-Nodes (7): rgb(), Canvas, conifer_cards(), add(), needle_atlas(), twig_atlas(), twig()
+Cohesion: 0.12
+Nodes (7): basis_card(), Canvas, card_quads(), add_card(), conifer_cards(), add(), needle_atlas()
 
 ### Community 509 - "ReconnectFlow"
 Cohesion: 0.09
@@ -4985,9 +5017,9 @@ Nodes (11): collision, parts, size, tris, collision, parts, size, tris (+3 more)
 Cohesion: 0.08
 Nodes (23): 1. Root \& Build Layout (from iOS Project Metadata), 2. Boilerplate Package \& Architectural Structure (`app/src/main/java/<package_name>/`), Antipatterns, DO, DON'T, Framework Mapping: iOS to Android, Glossary, Info.plist to AndroidManifest Mapping (+15 more)
 
-### Community 517 - "resolve_packages"
-Cohesion: 0.19
-Nodes (11): What was added, PackageInput, name, source, version, dump_lockfile(), resolve_packages(), cases() (+3 more)
+### Community 517 - "config_allocation_test.cpp"
+Cohesion: 0.13
+Nodes (6): allocate_or_throw(), operator delete(), operator new(), info(), operator delete(), operator new()
 
 ### Community 518 - "SwapChainDesc"
 Cohesion: 0.20
@@ -5053,9 +5085,9 @@ Nodes (10): bigparts, format, look, Brightness, ClockTime, SunColor, SunDir, Sun
 Cohesion: 0.18
 Nodes (11): collision, parts, size, tris, collision, parts, size, tris (+3 more)
 
-### Community 534 - "ProgramState"
-Cohesion: 0.06
-Nodes (29): ProgramState, fields, initialized, SnapshotError, code, offset, SnapshotErrorCode, checksum_mismatch (+21 more)
+### Community 534 - "SnapshotErrorCode"
+Cohesion: 0.18
+Nodes (10): SnapshotError, code, offset, SnapshotErrorCode, checksum_mismatch, invalid_format, invalid_source, invalid_state (+2 more)
 
 ### Community 535 - "CryptoHostcall"
 Cohesion: 0.40
@@ -5065,21 +5097,21 @@ Nodes (5): CryptoHostcall, hmac_sha256, sha256, sign, verify
 Cohesion: 0.11
 Nodes (17): HOME, OPENCODE_CONFIG_DIR, setup.sh script, XDG_CONFIG_HOME, run_missing_file_check(), run_present_file_check(), test-bootstrap-caching.sh script, test-plugin-loading.sh script (+9 more)
 
-### Community 537 - "BuildResult"
-Cohesion: 0.14
-Nodes (12): BuildResult, diagnostic, error, lock_text, packages, Manifest, name, sources (+4 more)
+### Community 537 - "write_from_handler"
+Cohesion: 0.20
+Nodes (13): FrameSample, cpu_ms, gpu_ms, crashes_dir(), record_frame(), report_assertion(), signal_handler(), snapshot_frames() (+5 more)
 
 ### Community 538 - "StatementAst"
-Cohesion: 0.10
+Cohesion: 0.09
 Nodes (24): StatementAst, StatementNode, begin, children, end_byte, expression, kind, spelling (+16 more)
 
-### Community 539 - "character_blockout.py"
-Cohesion: 0.20
-Nodes (6): box(), build(), capsule(), get_collection(), report(), sphere()
+### Community 539 - "volcano_tortoise_brick.py"
+Cohesion: 0.14
+Nodes (6): B(), build(), exposed(), lin(), render_all(), view()
 
 ### Community 540 - "egg_map.py"
 Cohesion: 0.05
-Nodes (62): shot(), look(), shot(), shot(), look(), shot(), g(), anchor() (+54 more)
+Nodes (62): shot(), look(), shot(), shot(), look(), look(), shot(), g() (+54 more)
 
 ### Community 541 - "RuleParser"
 Cohesion: 0.11
@@ -5126,8 +5158,8 @@ Cohesion: 0.25
 Nodes (7): Bloomcrest - Roblox export report, Budget (ok), Collision per prop, Next steps, Over-detailed for their size (> 600 tris per stud; players do not see that detail), Warnings (9), Where the triangles go (cut here first)
 
 ### Community 554 - "healthandfitness.md"
-Cohesion: 0.09
-Nodes (22): Android skills, `ArticleEntity`, Category support and surfaces, Contact, Content Category, `EventEntity`, `EventReservationEntity`, FAQs (+14 more)
+Cohesion: 0.25
+Nodes (7): Android skills, Category support and surfaces, Contact, FAQs, Integrate Engage SDK, Integration workflow, Next steps
 
 ### Community 556 - "DEBUG_MESSAGE_SEVERITY"
 Cohesion: 0.40
@@ -5250,8 +5282,8 @@ Cohesion: 0.09
 Nodes (21): Antipatterns, Data Types Mapping, DO, DON'T, Glossary, Instructions: Complex Objects (Proto DataStore), Instructions: Migrating SharedPreferences to DataStore, Instructions: Secure Storage (Keychain to encrypted DataStore) (+13 more)
 
 ### Community 587 - "runtime.cpp"
-Cohesion: 0.05
-Nodes (38): ArchetypeRange, ids, signature, AssetTable, free_slots_, lookup_, slots_, Fixed3 (+30 more)
+Cohesion: 0.08
+Nodes (24): Fixed3, m, WorldTransform, rotation, scale, translation, AssetTable::acquire(), AssetTable::key() (+16 more)
 
 ### Community 588 - "Instructions: Mapping Concepts"
 Cohesion: 0.09
@@ -10789,17 +10821,17 @@ Nodes (5): Tuft1001_v001, collision, parts, size, tris
 Cohesion: 0.40
 Nodes (4): Archetypes (pick one, or combine two, never the last one used), Difference table (append to BRIEF.md), Map archetypes: every map must be a different game, The axes that must change (at least 5 of 7 vs every earlier map)
 
-### Community 1973 - "brush-structure.md"
-Cohesion: 0.20
-Nodes (9): `BrushFamily` and `BrushCoat` hierarchy, `BrushPaint` blending and `ColorFunction`, `BrushPaint.ColorFunction` (`OpacityMultiplier` and `ReplaceColor`), `BrushTip` geometry configuration, `BrushTip` shape examples (calligraphy nib and flat marker), Common pitfalls, Construct and copy `BrushFamily` and `BrushCoat`, `InputModel` and stroke smoothing (`SlidingWindowModel`) (+1 more)
+### Community 1973 - "jni_compat.hpp"
+Cohesion: 0.13
+Nodes (12): jboolean, jbyte, _jbyteArray, jbyteArray, jdouble, jfloat, jint, jobject (+4 more)
 
 ### Community 1974 - "crypto_aead.hpp"
 Cohesion: 0.20
 Nodes (18): aead_open(), aead_seal(), AeadKey, bytes, AeadNonce, bytes, chacha20_block(), chacha20_xor() (+10 more)
 
 ### Community 1975 - "Android skills"
-Cohesion: 0.10
-Nodes (21): Android skills, Engage SDK integration, Java, Java, Kotlin, Kotlin, Kotlin, Kotlin (+13 more)
+Cohesion: 0.04
+Nodes (50): Android skills, Conditional Service Availability Feature, `deleteClusters`, `deleteContinueSearchCluster`, `deleteFeaturedCluster`, `deleteRecommendationsClusters`, `deleteReservationCluster`, `deleteUserManagementCluster` (+42 more)
 
 ### Community 1976 - "PkbAuthority"
 Cohesion: 0.10
@@ -10850,12 +10882,12 @@ Cohesion: 0.10
 Nodes (20): Architecture, Background, Benefits, Code Reuse Strategy, Custom Tools, File Structure, High-Level Structure, Implementation Plan (+12 more)
 
 ### Community 2069 - "List"
-Cohesion: 0.15
+Cohesion: 0.17
 Nodes (4): BoltPath, MeshBuilder, Surface, TwoPi
 
-### Community 2070 - "lint"
-Cohesion: 0.05
-Nodes (43): colours(), compare_elements(), features(), hot(), lint(), look(), moves(), release_frames() (+35 more)
+### Community 2070 - "test_scale_beam.py"
+Cohesion: 0.09
+Nodes (24): beam_inputs(), apply(), _frames(), _layers(), _life(), _map(), profile(), _space() (+16 more)
 
 ### Community 2071 - "Blender headless — script everything"
 Cohesion: 0.10
@@ -10893,9 +10925,9 @@ Nodes (14): checkpoint, childEvent, empty, freshRootEvent, newPromptAfterCheckpo
 Cohesion: 0.10
 Nodes (19): Bulletproofing Elements, Creation Log: Systematic Debugging Skill, Enhancement 1: TDD Reference, Extraction Decisions, Final Outcome, Initial Version, Iterations, Key Insight (+11 more)
 
-### Community 2080 - "FrameGraphError"
-Cohesion: 0.14
-Nodes (14): FrameGraphError, busy, callback_failed, dependency_cycle, duplicate_import, duplicate_pass, duplicate_resource_use, empty_name (+6 more)
+### Community 2080 - "vfs.cpp"
+Cohesion: 0.25
+Nodes (10): canonicalize_relative(), has_path_prefix(), is_windows_reserved_device(), make_error(), split_scheme(), Vfs::exists(), Vfs::mount(), Vfs::read_async() (+2 more)
 
 ### Community 2081 - "litert-lm/SKILL.md"
 Cohesion: 0.11
@@ -10942,12 +10974,12 @@ Cohesion: 0.11
 Nodes (14): Codex App Finishing, Environment Detection, Model routing on spawns, Subagent dispatch requires multi-agent support, Waiting on children, Address "Spirit vs Letter" Arguments, Build Rationalization Table, Bulletproofing Skills Against Rationalization (+6 more)
 
 ### Community 2092 - "test_plugin.py"
-Cohesion: 0.18
-Nodes (5): _fire_pre_llm(), _load_plugin(), TestBootstrapInjection, TestPluginRegistration, TestSkillDescriptions
+Cohesion: 0.13
+Nodes (6): _fire_pre_llm(), _load_plugin(), TestBootstrapInjection, TestLayoutResolution, TestPluginRegistration, TestSkillDescriptions
 
 ### Community 2093 - "ThemeTokens"
-Cohesion: 0.10
-Nodes (12): main(), PreviewApp, ThemeKind, Classic, Flat, ThemeTokens, PokoBevelButton, PokoBevelButton<'a> (+4 more)
+Cohesion: 0.11
+Nodes (10): main(), PreviewApp, ThemeKind, Classic, Flat, ThemeTokens, PokoBevelButton, PokoGlossPanel (+2 more)
 
 ### Community 2094 - "Reader"
 Cohesion: 0.22
@@ -10998,8 +11030,8 @@ Cohesion: 0.12
 Nodes (16): additionalProperties, type, minLength, type, properties, anchor, dominant_shape, schema_version (+8 more)
 
 ### Community 2106 - "DemoSceneBuilder.Build"
-Cohesion: 0.18
-Nodes (3): DemoSceneBuilder, DemoTarget, SkillDemo
+Cohesion: 0.15
+Nodes (4): DemoSceneBuilder, DemoTarget, ElementHit, SkillDemo
 
 ### Community 2107 - "Video flipbooks"
 Cohesion: 0.12
@@ -11049,16 +11081,16 @@ Nodes (34): build(), drift(), tree(), canopy_shade(), _drift(), face(), foot(), 
 Cohesion: 0.12
 Nodes (6): afterFirst, afterSecond, firstOutput, mappingFailures, result, secondOutput
 
-### Community 2119 - "Anti-Patterns: Legacy to Modern C++"
-Cohesion: 0.22
-Nodes (8): visit(), Anti-Patterns: Legacy to Modern C++, Concurrency, Error Handling, I/O and Formatting, Memory Management, Metaprogramming, Type Safety
+### Community 2119 - "Vfs::Impl"
+Cohesion: 0.11
+Nodes (9): Vfs::Impl, mount_mu, mounts, queue, queue_cv, queue_mu, stopping, workers (+1 more)
 
 ### Community 2120 - "properties"
 Cohesion: 0.12
 Nodes (16): minLength, type, minLength, type, minimum, type, properties, minLength (+8 more)
 
 ### Community 2121 - "SkillBase"
-Cohesion: 0.19
+Cohesion: 0.21
 Nodes (4): SkillBase, HandPos, IsPlaying, TargetPos
 
 ### Community 2122 - "Knowledge Base H — Rendering & Presentation"
@@ -11102,8 +11134,8 @@ Cohesion: 0.12
 Nodes (15): Changes by File, Core Model, Design, `frame-template.html` (UI frame), Key Addition: `.events` File (Per-Screen Event Stream), Key Deletion: `wait-for-feedback.sh`, Platform Compatibility, Problem (+7 more)
 
 ### Community 2132 - "Architecture"
-Cohesion: 0.12
-Nodes (15): Application-Level WebSocket Messages, Architecture, Configuration, Error Handling, File Watching, HTTP Server, Motivation, Platform Compatibility (+7 more)
+Cohesion: 0.14
+Nodes (13): Application-Level WebSocket Messages, Architecture, Configuration, Error Handling, File Watching, HTTP Server, Motivation, Platform Compatibility (+5 more)
 
 ### Community 2133 - "Design"
 Cohesion: 0.12
@@ -11126,20 +11158,20 @@ Cohesion: 0.12
 Nodes (15): 1. Authority, 2. Commitment, 3. Scarcity, 4. Social Proof, 5. Unity, 6. Reciprocity, 7. Liking, Ethical Use (+7 more)
 
 ### Community 2138 - "Level"
-Cohesion: 0.12
-Nodes (15): Config, echo_to_console, file_path, level, Field, key, value, Level (+7 more)
+Cohesion: 0.10
+Nodes (17): Config, echo_to_console, file_path, level, Field, key, value, Level (+9 more)
 
-### Community 2139 - "readme_hero.py"
-Cohesion: 0.36
-Nodes (6): figure(), font(), frame(), card(), main(), mask()
+### Community 2139 - "ActionMap::decode"
+Cohesion: 0.27
+Nodes (10): ActionFrame::hash(), ActionMap::decode(), ActionMap::encode(), get16(), get32(), get8(), put16(), put32() (+2 more)
 
 ### Community 2140 - "plus_props_fix.py"
 Cohesion: 0.22
 Nodes (6): big_arch(), candy_cane(), pine(), planet(), trophy(), zone_gate()
 
-### Community 2141 - "r8-analyzer/SKILL.md"
-Cohesion: 0.07
-Nodes (20): 1. App modules (`com.android.application`), 2. `gradle.properties` flags, 1. Setup, 2. Generate proto, 3. Remove existing files, 4. Generate the Configuration Analyzer report, 5. Convert to JSON, 6. Analyze (+12 more)
+### Community 2141 - "FULL_BUILD_CONFIG_ANALYZER.md"
+Cohesion: 0.22
+Nodes (8): 1. Setup, 2. Generate proto, 3. Remove existing files, 4. Generate the Configuration Analyzer report, 5. Convert to JSON, 6. Analyze, 7. Report high-impact rules, 8. Revert the settings change
 
 ### Community 2142 - "CastDriver"
 Cohesion: 0.15
@@ -11161,6 +11193,10 @@ Nodes (14): Before/after: what a profile change does, Bevels, Capsule: limbs and
 Cohesion: 0.13
 Nodes (14): 3D asset (Blender → engine), Code change, Engine scene (Godot / Unity), Knowledge base, Related, Render / visual output, Rules, The false-success catalogue (+6 more)
 
+### Community 2147 - "widgets.rs"
+Cohesion: 0.17
+Nodes (4): paint_bevel_border(), paint_vertical_gradient(), PokoBevelButton<'a>, PokoGlossPanel<'a>
+
 ### Community 2148 - "restore-credentials/SKILL.md"
 Cohesion: 0.13
 Nodes (13): Backend Guidelines, Delete the restore key, DOs and DON'Ts, Fundamentals, Implementation Guide, Implementation Guidelines, Next steps, Overview (+5 more)
@@ -11178,8 +11214,8 @@ Cohesion: 0.13
 Nodes (15): `ArticleEntity`, Content Category, `EventEntity`, `EventReservationEntity`, `GenericFeaturedEntity`, Image specifications, `LodgingEntity`, `LodgingReservationEntity` (+7 more)
 
 ### Community 2152 - "Step 1: Provide entity data"
-Cohesion: 0.13
-Nodes (15): `ArticleEntity`, Content Category, `EventEntity`, `EventReservationEntity`, `GenericFeaturedEntity`, Image specifications, `LodgingEntity`, `LodgingReservationEntity` (+7 more)
+Cohesion: 0.07
+Nodes (29): Android skills, `ArticleEntity`, Category support and surfaces, Contact, Content Category, `EventEntity`, `EventReservationEntity`, FAQs (+21 more)
 
 ### Community 2153 - "patterns.md"
 Cohesion: 0.13
@@ -11214,7 +11250,7 @@ Cohesion: 0.13
 Nodes (14): 1. Native manifest: `.antigravity-plugin/plugin.json`, 2. Bootstrap: skill discovery, no extra files, 3. Logo: `assets/antigravity-logo.png`, 4. Version bumps, 5. Codex sync, 6. README, 7. Tests: `tests/antigravity/`, 8. Porting guide: separate commit (+6 more)
 
 ### Community 2161 - "superpowers.js"
-Cohesion: 0.20
+Cohesion: 0.22
 Nodes (12): _bootstrapCache, _cacheChildSession(), _childSessionCache, __dirname, extractAndStripFrontmatter(), getBootstrapContent(), isChildSession(), setup() (+4 more)
 
 ### Community 2162 - "Installing Superpowers for OpenCode"
@@ -11254,8 +11290,8 @@ Cohesion: 0.50
 Nodes (4): RuleLimits, kMaxRuleDepth, kMaxRuleNodes, kMaxRules
 
 ### Community 2171 - "gltf_import.cpp"
-Cohesion: 0.16
-Nodes (27): array_at(), as_index(), as_size(), collect_scene(), import_glb_impl(), Json, boolean, items (+19 more)
+Cohesion: 0.23
+Nodes (21): array_at(), as_index(), as_size(), collect_scene(), Json, JsonParser, Mat4, m (+13 more)
 
 ### Community 2172 - "FirebaseTokenVerifier"
 Cohesion: 0.17
@@ -11269,9 +11305,9 @@ Nodes (8): build_env(), command(), copy_sources(), main(), parse_options(), Vers
 Cohesion: 0.04
 Nodes (52): DebugRun, pc, result, stop, DebugStop, breakpoint, returned, stepped (+44 more)
 
-### Community 2175 - "persistence-and-advanced.md"
-Cohesion: 0.22
-Nodes (8): Bitmap and PNG export, Common pitfalls, Drag coexistence (`pointerInputWithSiblingFallthrough`), Low-latency motion prediction, Motion prediction and gesture coexistence, Room database entity, converter, and repository, Serialized data classes and stroke converters, Stroke serialization and Room persistence
+### Community 2175 - "floor"
+Cohesion: 0.15
+Nodes (13): crust(), floor(), cv(), sh(), vert(), remesh(), shell(), col_of() (+5 more)
 
 ### Community 2176 - "Gameplay systems — rules that hold up"
 Cohesion: 0.14
@@ -11310,8 +11346,8 @@ Cohesion: 0.14
 Nodes (13): Benefits, Bundletool, Considerations, How to use Play for On-device AI, Internal App Sharing, Introduction, Limitations of local testing with bundletool, Related content (+5 more)
 
 ### Community 2185 - "studlib.py"
-Cohesion: 0.09
-Nodes (18): Best Practices Checklist, build(), ring(), apply(), box(), cyl(), _emit(), frame() (+10 more)
+Cohesion: 0.08
+Nodes (21): Erroneous Behavior for Uninitialized Reads, Hardened Standard Library, Memory Safety Improvements, Best Practices Checklist, build(), ring(), apply(), box() (+13 more)
 
 ### Community 2186 - "screenshots-screengrab.md"
 Cohesion: 0.14
@@ -11351,7 +11387,7 @@ Nodes (13): 1. Identify Independent Domains, 2. Create Focused Agent Tasks, 3. D
 
 ### Community 2195 - "cstdio"
 Cohesion: 0.02
-Nodes (72): "dependency libraries are available", "dependency libraries are available", count_stamps(), main(), read_file(), allocate_or_throw(), operator delete(), operator new() (+64 more)
+Nodes (93): eng13-progress, ENG-12 — ImGui F1 toggle and release strip, Implementation, Reproduce / open work, Verification — Windows laptop (MSYS2 UCRT64, AMD Radeon), "dependency libraries are available", "dependency libraries are available", main() (+85 more)
 
 ### Community 2196 - "ENG-03 — Vulkan clear seed, acceptance still open"
 Cohesion: 0.22
@@ -11362,16 +11398,16 @@ Cohesion: 0.33
 Nodes (6): Console::autocomplete(), Console::set_cvar_string(), parse_bool(), parse_f64(), parse_i64(), tokenize_line()
 
 ### Community 2198 - "PokoMesh"
+Cohesion: 0.16
+Nodes (18): AST-04 — Poko GLB is a runtime mesh now (2026-11-29), GltfImportStats, mesh_count, primitive_count, skipped_primitives, triangle_count, PokoMesh, indices (+10 more)
+
+### Community 2199 - "arcane_train_brick.py"
 Cohesion: 0.15
-Nodes (17): AST-04 — Poko GLB is a runtime mesh now (2026-11-29), GltfImportStats, mesh_count, primitive_count, skipped_primitives, triangle_count, PokoMesh, indices (+9 more)
+Nodes (11): B(), build(), disc_x(), exposed(), hx(), lin(), newid(), put() (+3 more)
 
-### Community 2199 - "Type"
-Cohesion: 0.29
-Nodes (7): Type, Array, Bool, Null, Number, Object, String
-
-### Community 2200 - "复查循环、证据与交付"
-Cohesion: 0.22
-Nodes (9): Flags, `vfx review` 产出什么, 变体, 复查循环、证据与交付, 独立评审, 轮次与历史, 采集行为（macOS / Windows）, 阅读连拍图 (+1 more)
+### Community 2200 - "AssetHandle"
+Cohesion: 0.15
+Nodes (7): Concurrency design, AssetHandle, state_, AssetHandle::operator=(), AssetHandle::release(), counting_loader(), main()
 
 ### Community 2201 - "steps"
 Cohesion: 0.15
@@ -11402,8 +11438,8 @@ Cohesion: 0.15
 Nodes (12): Knowledge base, Related, Step 1 — Establish the elevation grid, Step 2 — Slope and traversability, Step 3 — Spline roads that respect terrain, Step 4 — Rivers by simulation, not by drawing, Step 5 — Footprint buffers for placement, Step 6 — Height-field LOD (+4 more)
 
 ### Community 2208 - "Test"
-Cohesion: 0.13
-Nodes (7): GameTime, BaseScale, Freezing, Paused, ElementProfileTests, EruptionTests, GameTimeTests
+Cohesion: 0.16
+Nodes (6): GameTime, BaseScale, Freezing, Paused, ElementProfileTests, GameTimeTests
 
 ### Community 2209 - "adb-interaction-testing.md"
 Cohesion: 0.15
@@ -11417,9 +11453,9 @@ Nodes (9): Understand the Goal, Workflow Discovery and Execution Planning, Under
 Cohesion: 0.15
 Nodes (12): Access the activity and resources after setting your own content, Additional Resources, Capture built-in failure artifacts, Configuration precedence, Configure captures for an entire test suite, Configure failure handling, Custom failure handling in tests, Custom semantics properties (+4 more)
 
-### Community 2212 - "projected-hardware/SKILL.md"
-Cohesion: 0.05
-Nodes (38): Access a phone's hardware from a projected activity, Capture a stream with the glasses' camera, Capture an image with the glasses' camera, Check for validity, Choose a resolution and frame rate, Clean up on disconnect, Configure the frame rate, Get a projected context for code running in a phone app component (+30 more)
+### Community 2212 - "access-hardware-projected-context.md"
+Cohesion: 0.15
+Nodes (12): Access a phone's hardware from a projected activity, Capture an image with the glasses' camera, Check for validity, Clean up on disconnect, Get a projected context for code running in a phone app component, Get a projected context if your code is running in an projected activity, Key points about the code, Re-initialize on reconnect (+4 more)
 
 ### Community 2213 - "Lift drill into superpowers as `evals/` — design"
 Cohesion: 0.15
@@ -11457,9 +11493,9 @@ Nodes (11): StepKind, await_task, finish, yield, StepResult, kind, target, cases
 Cohesion: 0.25
 Nodes (7): Android skills, Category support and surfaces, Contact, FAQs, Integrate Engage SDK, Integration workflow, Next steps
 
-### Community 2222 - "JsonParser"
-Cohesion: 0.28
-Nodes (4): JsonParser, end_, message_, p_
+### Community 2222 - "test_privacy.py"
+Cohesion: 0.22
+Nodes (11): attribution_allowed(), file_hits(), files(), jpeg_metadata(), png_metadata(), private_terms(), publisher_allowed(), test_maintainer_private_terms_when_configured() (+3 more)
 
 ### Community 2223 - "The skills"
 Cohesion: 0.17
@@ -11521,9 +11557,9 @@ Nodes (11): Additional resources, AI Prompt, Compatibility, Further reading, Gro
 Cohesion: 0.17
 Nodes (12): Always provide an immediate exit for users, Do, Do, Do, Don't, Don't, Don't, Input interaction is quick \& discreet (+4 more)
 
-### Community 2238 - "Reflection (Game-Changer)"
-Cohesion: 0.29
-Nodes (7): Before / After, Compiler Support, Core Syntax, Enum-to-String (Classic Pain Point), Reflection (Game-Changer), What It Eliminates, When to Use / Not Use
+### Community 2238 - "string_view"
+Cohesion: 0.28
+Nodes (13): clip(), is_bearer_word(), is_value_stop(), is_word_char(), jwt_end(), key_matches(), looks_like_jwt(), lower() (+5 more)
 
 ### Community 2239 - "Superpowers for Kimi Code"
 Cohesion: 0.17
@@ -11609,9 +11645,9 @@ Nodes (11): 1. Library validation — PASS, 2. Concept-sheet extraction — PASS
 Cohesion: 0.18
 Nodes (10): Art Direction and Cohesion, Knowledge base, Pitfalls, Related, Step 1 — One-page art bible, Step 2 — Unification pass, cheapest first, Step 3 — Measure, do not eyeball, Verification (+2 more)
 
-### Community 2260 - "engage/travel.md"
-Cohesion: 0.25
-Nodes (7): Android skills, Category support and surfaces, Contact, FAQs, Integrate Engage SDK, Integration workflow, Next steps
+### Community 2260 - "Vfs"
+Cohesion: 0.13
+Nodes (3): Vfs, impl_, Vfs::shutdown()
 
 ### Community 2261 - "xor_fec.hpp"
 Cohesion: 0.28
@@ -11626,16 +11662,16 @@ Cohesion: 0.18
 Nodes (10): Configure project, Count tokens, Define the output structure, Exceptions, finishReason values, Generate structured content, Handle finish reasons and errors, Limitations (+2 more)
 
 ### Community 2264 - "ActionListAppWidget.kt"
-Cohesion: 0.12
-Nodes (3): ActionListAppWidget, ActionListAppWidgetAppWidgetReceiver, FakeActionListDataRepository
+Cohesion: 0.09
+Nodes (9): ActionListAppWidget, ActionListAppWidgetAppWidgetReceiver, FakeActionListDataRepository, ActionListLayout(), Content(), GridView(), ListView(), Content() (+1 more)
 
 ### Community 2265 - "dependencies-and-concurrency.md"
 Cohesion: 0.18
 Nodes (10): Antipatterns, DO, DON'T, Glossary, Limitations, NEVER, Prerequisites, Setup \& Dependencies (+2 more)
 
 ### Community 2266 - "INSPECT-RULES.md"
-Cohesion: 0.10
-Nodes (19): Blanket coroutine library rules, Blanket library preservation, Case: Android components, Case: Global keep rules, Case: Gson, Case: Kotlin coroutines, Case: Official Android and Kotlin libraries, Case: Parcelable and enums (+11 more)
+Cohesion: 0.07
+Nodes (26): Blanket coroutine library rules, Blanket library preservation, Case: Android components, Case: Global keep rules, Case: Gson, Case: Kotlin coroutines, Case: Official Android and Kotlin libraries, Case: Parcelable and enums (+18 more)
 
 ### Community 2267 - "Google Play Billing Library 2.0 Release (2019-05-07)"
 Cohesion: 0.18
@@ -11648,10 +11684,6 @@ Nodes (9): Final Report, Phase 0: Intent Message, Phase 1: Discovery \& Situatio
 ### Community 2269 - "Data Safety and Privacy Audit"
 Cohesion: 0.18
 Nodes (10): Codebase Context & Evidence, Data Safety and Privacy Audit, Domain-Specific Heuristics, Output schema, Policies to Verify, Step 0: Facts orientation, Step 1: Verify behavioral transmission (Forward Trace), Step 2: Semantic Search for Protection (UI Disclosure) (+2 more)
-
-### Community 2270 - "PackageErrorCode"
-Cohesion: 0.17
-Nodes (12): PackageErrorCode, ambiguous_version, cyclic_import, duplicate_package, identity_mismatch, input_limit, invalid_import_spec, missing_dependency (+4 more)
 
 ### Community 2271 - "Testing features"
 Cohesion: 0.18
@@ -11683,7 +11715,11 @@ Nodes (9): assert_contains(), assert_not_contains(), configure_git_identity(), f
 
 ### Community 2278 - "authoring.py"
 Cohesion: 0.08
-Nodes (22): テクスチャとフリップブック, 纹理与序列帧, _code(), cutoff_easing(), LayerBuilder, _number(), _term(), _unknown() (+14 more)
+Nodes (22): テクスチャとフリップブック, Textures and flipbooks, _code(), cutoff_easing(), LayerBuilder, _number(), _term(), _unknown() (+14 more)
+
+### Community 2279 - "EmitError"
+Cohesion: 0.14
+Nodes (13): EmitError, block, code, function, instr, pos, EmitErrorCode, bad_phi_operand (+5 more)
 
 ### Community 2280 - "ENG-16 — Asset handle with refcount"
 Cohesion: 0.29
@@ -11797,10 +11833,6 @@ Nodes (9): Critical mandates, Finalization (Both Modes), Mode A: Orchestrator WI
 Cohesion: 0.20
 Nodes (9): 0. Download the Helper Scripts, 1. Memory Tracing, 2. Stack Sampling / Callstack Profiling (traced_perf), 3. System Tracing (CPU, Scheduling, \& ATrace), 4. Custom Configs (Mix \& Match Data Sources), A. Java Heap Dump (ART), B. Native C/C++ Heap Profiling (heapprofd), C. System-wide Memory Counters (+1 more)
 
-### Community 2311 - "Integration detail"
-Cohesion: 0.29
-Nodes (7): For Engage SDK v1.6.0 and higher (Recommended), Integration detail, `isServiceAvailable`, Pre-work, Step 2: Provide Cluster data, Summary, Terminology
-
 ### Community 2312 - "Components and Layout"
 Cohesion: 0.20
 Nodes (10): Buttons, Components and Layout, M2.5, M2.5, M3, M3, Placeholder, Scaffold (+2 more)
@@ -11809,9 +11841,9 @@ Nodes (10): Buttons, Components and Layout, M2.5, M2.5, M3, M3, Placeholder, Sca
 Cohesion: 0.20
 Nodes (10): AlertDialogs and custom surfaces, Buttons and ToggleButtons, Cards, ActionCards, ImageCards, and ButtonGroups, Horizontal pagers and animated text, Icons, Implementing Jetpack Compose Glimmer components, Lists, Stacks (+2 more)
 
-### Community 2314 - "SpringConstraint"
-Cohesion: 0.33
-Nodes (5): SpringConstraint, a, b, rest_length, stiffness
+### Community 2314 - "ClothGrid"
+Cohesion: 0.18
+Nodes (6): ENG-65 — visual physics and soft body path (2026-11-26), Implemented and verified, Scope boundary and remaining, Verified, ClothGrid, ClothGrid::pin_node()
 
 ### Community 2315 - "superpowers-main/.github/ISSUE_TEMPLATE/bug_report.md"
 Cohesion: 0.20
@@ -11861,9 +11893,13 @@ Nodes (9): Bugs found during implementation, eng22-progress, ENG-20 — Camera w
 Cohesion: 0.47
 Nodes (5): main(), make_pmes(), put32(), putf(), write()
 
-### Community 2328 - "StartStatus"
-Cohesion: 0.33
-Nodes (6): StartStatus, already_started, cleanup_failed, deferred, failed, success
+### Community 2327 - "VfsRoot"
+Cohesion: 0.17
+Nodes (10): is_writable_root(), root_scheme(), VfsRoot, app, cache, pkx, user, Vfs::is_mounted() (+2 more)
+
+### Community 2328 - "projected-hardware/SKILL.md"
+Cohesion: 0.17
+Nodes (9): Check and monitor device availability, Key points about the code, Understand lifecycle states, Understand device-aware APIs, Understand projected activities and projected contexts, Connection and lifecycle management, Glasses hardware access and capabilities, Prerequisites (+1 more)
 
 ### Community 2329 - "BytecodeErrorCode"
 Cohesion: 0.22
@@ -11881,17 +11917,17 @@ Nodes (7): Part 5 — The porting procedure, Step 1 — Study the closest refere
 Cohesion: 0.40
 Nodes (4): Architecture, Hard rules, Poko Engine Development, Verify before done
 
-### Community 2333 - "palm_meshes"
-Cohesion: 0.40
-Nodes (3): palm_meshes(), xcard(), bv()
+### Community 2333 - "request-hardware-permissions.md"
+Cohesion: 0.17
+Nodes (11): Before requesting glasses permissions, Declare the permissions in your app's manifest, Handle the permission results, Handle the permission results, Key points about the code, Key points about the code, Key points about the code, Key points about the code (+3 more)
 
 ### Community 2334 - "Ktx2Image"
 Cohesion: 0.12
 Nodes (15): sRGB continuation, Ktx2Format, bgra8_srgb, bgra8_unorm, rgba8_srgb, rgba8_unorm, Ktx2Image, format (+7 more)
 
-### Community 2335 - "World scale: giants, kaiju, warships"
-Cohesion: 0.22
-Nodes (9): Checks that scale with the recipe, Declaring a scale, How it was verified, The Lab at scale, Using scaled effects in a game, What converts, Why scale is more than size, World scale: giants, kaiju, warships (+1 more)
+### Community 2335 - "ContactState"
+Cohesion: 0.17
+Nodes (12): ContactState, a, b, c, kn, lambda_n, lambda_t1, lambda_t2 (+4 more)
 
 ### Community 2336 - "Knowledge Base B — Assets, Kits & Textures (part 1)"
 Cohesion: 0.22
@@ -11929,25 +11965,25 @@ Nodes (8): Accounts supported, Android compatibility, Android skills, Comparison
 Cohesion: 0.22
 Nodes (8): Define a grid, Define grid areas with named areas, Determine grid track size intrinsically, Manage track sizing, Place items in a grid, Set gaps between rows and columns, Set the minimum grid track size to place lazy lists, Set the minimum size for flexible grid tracks
 
-### Community 2345 - "WorldProjection"
-Cohesion: 0.12
-Nodes (7): WorldProjection, pairs_, WorldProjection::bind(), WorldProjection::clear(), WorldProjection::handle_for(), WorldProjection::pose(), WorldProjection::unbind()
+### Community 2345 - "Renderer — frame-graph skeleton"
+Cohesion: 0.17
+Nodes (12): Boundaries, Build and verify, ENG-07: build-time SPIR-V, ENG-08: Vulkan triangle through the frame graph, ENG-09: experimental depth test, ENG-10: per-frame uniform-buffer demo, ENG-11: ImGui pass in the frame graph, ENG-12: ImGui F1 toggle and release strip (+4 more)
 
-### Community 2346 - "card_quads"
-Cohesion: 0.40
-Nodes (3): basis_card(), card_quads(), add_card()
+### Community 2346 - "UiDocErrorCode"
+Cohesion: 0.17
+Nodes (12): UiDocErrorCode, duplicate_id, invalid_anchor, invalid_events, invalid_json, invalid_property_type, invalid_size, invalid_style (+4 more)
 
 ### Community 2347 - "re"
-Cohesion: 0.03
-Nodes (51): Godot Visual Polish (settings, not assets), Knowledge base, Related, Step 0 — Baseline, Step 1 — The pass, in order of impact, Step 2 — Attribute cost per setting (leave-one-out), Step 3 — Foundation test, Step 4 — Presets (+43 more)
+Cohesion: 0.02
+Nodes (67): Step 2 — Attribute cost per setting (leave-one-out), kind(), aggregate_findings(), clean_severity(), format_code_link(), load_json(), main(), parse_boolean() (+59 more)
 
 ### Community 2348 - "storm_griffin_brick.py"
-Cohesion: 0.06
-Nodes (26): B(), ball(), build(), cap(), chain(), exposed(), joint(), lin() (+18 more)
+Cohesion: 0.04
+Nodes (36): B(), ball(), build(), cap(), chain(), exposed(), joint(), lin() (+28 more)
 
-### Community 2349 - "ArithmeticOp"
-Cohesion: 0.29
-Nodes (7): ArithmeticOp, divide, minus, multiply, none, plus, remainder
+### Community 2349 - "Godot Visual Polish (settings, not assets)"
+Cohesion: 0.18
+Nodes (10): Godot Visual Polish (settings, not assets), Knowledge base, Related, Step 0 — Baseline, Step 1 — The pass, in order of impact, Step 3 — Foundation test, Step 4 — Presets, Verification (+2 more)
 
 ### Community 2350 - "Part 4 — Choose your integration shape"
 Cohesion: 0.33
@@ -11998,8 +12034,8 @@ Cohesion: 0.22
 Nodes (8): API reference and source code, Approaches, Dependencies, Design, M2.5, M3, Samples, Useful links
 
 ### Community 2363 - "TcpListener"
-Cohesion: 0.08
-Nodes (16): SessionClient::close(), close_native_socket(), native_socket, SocketRead, bytes, closed, detail, error (+8 more)
+Cohesion: 0.15
+Nodes (4): close_native_socket(), native_socket, TcpListener, fd_
 
 ### Community 2364 - "Superpowers for OpenCode"
 Cohesion: 0.22
@@ -12042,24 +12078,32 @@ Cohesion: 0.22
 Nodes (9): ScheduleError, code, step, ScheduleErrorCode, budget_exceeded, cancelled_target, invalid_await, task_limit (+1 more)
 
 ### Community 2374 - "Accessor"
-Cohesion: 0.11
-Nodes (22): Accessor, base_offset, component_count, component_size, component_type, count, element_size, type (+14 more)
+Cohesion: 0.12
+Nodes (21): Accessor, base_offset, component_count, component_size, component_type, count, element_size, type (+13 more)
 
-### Community 2376 - "FrameGraph::Compiled"
-Cohesion: 0.25
-Nodes (5): FrameGraph::Compiled, detail, error, order, FrameGraph::import_resource()
+### Community 2375 - "render_compare_views.py"
+Cohesion: 0.29
+Nodes (7): _area(), _ensure_world(), render_turnaround(), _scene_bounds(), setup_camera(), setup_lighting(), setup_render()
 
-### Community 2378 - "BuildToolError"
-Cohesion: 0.25
-Nodes (8): BuildToolError, invalid_lock, invalid_manifest, invalid_source, io, lock_mismatch, ok, resolve_failed
+### Community 2376 - "Quat"
+Cohesion: 0.18
+Nodes (11): Implemented, MUT-51–55 — v1 standard API core and build tool (2026-11-25), Remaining, Verified, Math library, Quat, w, x (+3 more)
+
+### Community 2377 - "Anchor"
+Cohesion: 0.18
+Nodes (11): Anchor, Bottom, BottomLeft, BottomRight, Center, Left, Right, Stretch (+3 more)
+
+### Community 2378 - "roblox_materials.py"
+Cohesion: 0.31
+Nodes (6): column_of(), mat_for(), preview(), resolve(), _variant(), write_map()
 
 ### Community 2379 - "CAD Skill for Claude Code"
 Cohesion: 0.29
 Nodes (7): CAD Skill for Claude Code, Dependencies, Files, Installation, License, More examples, Usage
 
-### Community 2380 - "StateDecl"
-Cohesion: 0.40
-Nodes (5): StateDecl, literal, name, negative, pos
+### Community 2380 - "brush-behaviors.md"
+Cohesion: 0.20
+Nodes (9): 10. `TargetNode` (scalar terminal node), 11. `PolarTargetNode` (2D vector terminal node), 1. `SourceNode` (input signals), 2-9. Value and operator nodes, All 11 behavior node types, Available `SourceNode.Source` constants, Common pitfalls, Overview and package imports (+1 more)
 
 ### Community 2381 - "setup.ps1"
 Cohesion: 0.43
@@ -12114,16 +12158,16 @@ Cohesion: 0.29
 Nodes (7): スタイルルールの例外, デザインブリーフ, パレットの役割, ブリーフで決めること, ブリーフの形式, 始める前に, 用途別の時間構造
 
 ### Community 2394 - "engage/shopping.md"
-Cohesion: 0.09
-Nodes (22): Android skills, Category support and surfaces, Contact, FAQs, For Engage SDK v1.6.0 and higher (Recommended), Image specifications, Integrate Engage SDK, Integration detail (+14 more)
+Cohesion: 0.25
+Nodes (7): Android skills, Category support and surfaces, Contact, FAQs, Integrate Engage SDK, Integration workflow, Next steps
 
 ### Community 2395 - "world_projection_test.cpp"
 Cohesion: 0.07
 Nodes (33): main(), test_missing_file_reports_io_error(), test_startup_loads_arena_demo_and_defers_ticks(), Fixture, assets, document, world, fx() (+25 more)
 
 ### Community 2396 - "render_views.py"
-Cohesion: 0.14
-Nodes (15): clear_pose(), frame_ortho(), frame_persp(), look_at(), pose_arms_raised(), pose_walk(), rig_render(), setup_studio() (+7 more)
+Cohesion: 0.18
+Nodes (12): clear_pose(), frame_ortho(), frame_persp(), look_at(), pose_arms_raised(), pose_walk(), rig_render(), setup_studio() (+4 more)
 
 ### Community 2397 - "High-Impact Migration Logic"
 Cohesion: 0.25
@@ -12166,8 +12210,8 @@ Cohesion: 0.57
 Nodes (6): assert_closed_stdout(), assert_command_output(), fail(), make_home(), pass(), test-session-start.sh script
 
 ### Community 2407 - "cosine"
-Cohesion: 0.10
-Nodes (18): MUT-09: deterministic math, MathResult, Initial register VM, math and bytecode, calculate(), deterministic_cos(), deterministic_sin(), supported(), main() (+10 more)
+Cohesion: 0.09
+Nodes (20): MUT-09: deterministic math, MathError, unsupported_environment, MathResult, Initial register VM, math and bytecode, calculate(), deterministic_cos(), deterministic_sin() (+12 more)
 
 ### Community 2408 - "test-find-polluter.sh"
 Cohesion: 0.43
@@ -12189,13 +12233,17 @@ Nodes (6): 0. Rules, 1. Brief (`BRIEF.md`), 4. Look + renders, 5. Review loop (m
 Cohesion: 1.00
 Nodes (4): reference(), add(), mul(), primary()
 
+### Community 2413 - "appwidgets/index.md"
+Cohesion: 0.20
+Nodes (9): Android skills, Create the widget layout, Declare the AppWidgetProviderInfo XML, Implement rounded corners, Keep RemoteViews images within system memory limits, Manage AppWidget updates and bitmap memory, Support for stateful behavior, Use the AppWidgetProvider class to handle widget broadcasts (+1 more)
+
 ### Community 2415 - "ワールドスケール：巨人、怪獣、軍艦"
 Cohesion: 0.22
 Nodes (9): スケールしたエフェクトをゲームで使う, スケールしたレシピの書き方, スケールの宣言, スケールは大きさだけではない, スケール時の Lab, レシピに合わせてスケールするチェック, ワールドスケール：巨人、怪獣、軍艦, 変換されるもの (+1 more)
 
-### Community 2416 - "ENG-05 — desktop resize prototype (in progress)"
-Cohesion: 0.40
-Nodes (5): Behavior, eng06-progress, ENG-05 — desktop resize prototype (in progress), Target-device follow-up, Verification
+### Community 2416 - "TokenKind"
+Cohesion: 0.20
+Nodes (10): TokenKind, doc_comment, end, floating, identifier, integer, keyword, op (+2 more)
 
 ### Community 2417 - "ENG-22 — lit-cube screenshot golden"
 Cohesion: 0.29
@@ -12206,8 +12254,12 @@ Cohesion: 0.33
 Nodes (5): Evidence and method, Final audit — MUT-01 through MUT-12, Outcome, Recommendation, Task-by-task audit
 
 ### Community 2419 - "Design briefs"
-Cohesion: 0.29
-Nodes (7): Before you start, Brief format, Design briefs, Exceptions to the style rules, Palette roles, Time structure by purpose, What the brief decides
+Cohesion: 0.15
+Nodes (12): 1. Why "sticker" effects fail, 3. Element differences, 4. Projectiles (category `projectile`), 6. Budgets, VFX craft rules, Before you start, Brief format, Design briefs (+4 more)
+
+### Community 2420 - "drawing-and-brushes.md"
+Cohesion: 0.22
+Nodes (8): Common pitfalls, Emoji highlighter requirements, `InProgressStrokes` parameters, Modify and switch brushes with alpha preservation, Render dry strokes and highlighter blend modes, Render highlighter strokes with `BlendMode.Multiply`, Stock brushes and brush configuration, `TextureBitmapStore` and generation invalidation
 
 ### Community 2421 - "Knowledge Base B — Assets, Kits & Textures (part 2)"
 Cohesion: 0.29
@@ -12217,9 +12269,9 @@ Nodes (6): Knowledge Base B — Assets, Kits & Textures (part 2), T-16 — Deriv
 Cohesion: 0.29
 Nodes (6): How to call a verb crowded, Row, Sample bias, Search queries, Store scan before inventing, What you are not doing
 
-### Community 2423 - "reconnect_test.cpp"
-Cohesion: 0.67
-Nodes (3): check(), main(), RF
+### Community 2423 - "axolotl.py"
+Cohesion: 0.39
+Nodes (8): build(), gill_base(), gills(), happy(), idle(), swim(), _unit(), walk()
 
 ### Community 2424 - "kdoc-refinement-optimization.md"
 Cohesion: 0.29
@@ -12278,12 +12330,12 @@ Cohesion: 0.67
 Nodes (3): Conditional Service Availability Feature, For SDK versions prior to v1.6.0 (Deprecated), Java
 
 ### Community 2438 - "ShellPiece"
-Cohesion: 0.24
-Nodes (3): ShellPiece, InUse, Visible
+Cohesion: 0.17
+Nodes (4): ShellPiece, InUse, Visible, ShellPoolTests
 
-### Community 2439 - "FramePass"
-Cohesion: 0.29
-Nodes (7): FramePass, after, execute, name, reads, writes, FrameGraph::add_pass()
+### Community 2439 - "Poko — the PokoX player character"
+Cohesion: 0.22
+Nodes (9): Animations (30 fps), Face, Parts, Poko — the PokoX player character, Rig and R6 mapping, Rights, Scripts, Status (+1 more)
 
 ### Community 2441 - "29 — R6 character asset adaptation (BoyR6 and BlockyR6)"
 Cohesion: 0.12
@@ -12315,7 +12367,7 @@ Nodes (7): Capabilities and tools, Capability 1: Migration, updates, and adding 
 
 ### Community 2449 - "SdlPlatform"
 Cohesion: 0.03
-Nodes (66): Scope and safety, Event, button, dx, dy, pressed, size, type (+58 more)
+Nodes (59): Scope and safety, Event, button, dx, dy, pressed, size, type (+51 more)
 
 ### Community 2450 - "platform_support.md"
 Cohesion: 0.29
@@ -12357,9 +12409,9 @@ Nodes (7): Common Rationalizations, Final Review, Model Selection, Setup, Subage
 Cohesion: 0.29
 Nodes (7): 1. Explicit Negation in Rules, 2. Entry in Rationalization Table, 3. Red Flag Entry, 4. Update description, Plugging Each Hole, Re-verify After Refactoring, REFACTOR Phase: Close Loopholes (Stay Green)
 
-### Community 2460 - "REPORT_FORMAT.md"
-Cohesion: 0.25
-Nodes (7): 1. Configuration, 2. Global disable rules, 3. Optimization summary, 4. Keep rules evaluation, 5. Subsumed keep rules, \[Redundant rules\], \[Rule text\]
+### Community 2460 - "Delivered"
+Cohesion: 0.22
+Nodes (9): AST-to-SSA lowering (`mute/src/semantic/lower.cpp`, `mute/include/poko/mute/lower.hpp`), Delivered, Emitter (`mute/src/semantic/emit.cpp`, `mute/include/poko/mute/emit.hpp`), Literal support, mut27-progress, MUT-26 progress — IR to bytecode emission + AST lowering, Still open, Verified (+1 more)
 
 ### Community 2461 - "test-render-graphs.sh"
 Cohesion: 0.67
@@ -12367,7 +12419,7 @@ Nodes (5): assert_contains(), assert_not_contains(), fail(), pass(), test-render
 
 ### Community 2462 - "AssetMeta"
 Cohesion: 0.17
-Nodes (12): AssetMeta, index_count, mesh_index, source_bytes, source_fnv64, source_name, triangle_count, vertex_count (+4 more)
+Nodes (11): AssetMeta, index_count, mesh_index, source_bytes, source_fnv64, source_name, triangle_count, vertex_count (+3 more)
 
 ### Community 2463 - "main"
 Cohesion: 0.43
@@ -12381,9 +12433,9 @@ Nodes (6): find_isolated(), find_strays(), landmarks(), scene_bounds(), tri_coun
 Cohesion: 0.18
 Nodes (11): TrustLevel, kBasic, kDeveloper, kDevice, kGuest, kModerator, kVerified, DeviceBindingResult (+3 more)
 
-### Community 2467 - "Graph Report - .  (2026-11-27)"
-Cohesion: 0.13
-Nodes (10): Palette, Sh, Corpus Check, God Nodes (most connected - your core abstractions), Graph Freshness, Graph Report - .  (2026-11-27), Input Scope, Suggested Questions (+2 more)
+### Community 2467 - "MB"
+Cohesion: 0.04
+Nodes (30): bx(), floors(), shade(), walls(), blk(), Block, _f(), mesh_blocks() (+22 more)
 
 ### Community 2468 - "PokoX Obsidian Vault"
 Cohesion: 0.29
@@ -12441,9 +12493,9 @@ Nodes (11): Available device properties, Check Android Gradle Plugin version, Co
 Cohesion: 0.18
 Nodes (11): Detailed steps, Step 10: XML code removal, Step 1: Identify the optimal XML candidate for migration, Step 2: Analyze the project and layout, Step 3: Create a plan, Step 4: Capture the XML View UI, Step 5: Set up Compose dependencies and compiler, Step 6: Set up Compose theming (+3 more)
 
-### Community 2484 - "VulkanClearRenderer::Impl"
-Cohesion: 0.13
-Nodes (10): VulkanClearRenderer::Impl, context, device, initialized, platform, resize_failed, swapchain, validation_enabled (+2 more)
+### Community 2484 - "VfsReadResult"
+Cohesion: 0.22
+Nodes (6): VfsReadResult, bytes, error, Job, path, promise
 
 ### Community 2486 - "Execution Mandates"
 Cohesion: 0.33
@@ -12469,9 +12521,9 @@ Nodes (5): 1. Verify Data Integrity, 2. Run High-Level System Metrics, 3. Define
 Cohesion: 0.33
 Nodes (5): Data sources at a glance, Exemplar configs, Pitfalls, Shape of a config, Top-level knobs
 
-### Community 2492 - "VersionedLoadResult"
-Cohesion: 0.14
-Nodes (11): SchemaError, code, detail, VersionedLoadResult, error, migrations_applied, root, warnings (+3 more)
+### Community 2492 - "Step 1: Provide entity data"
+Cohesion: 0.25
+Nodes (8): `ArticleEntity`, Content Category, `EventEntity`, `EventReservationEntity`, `GenericFeaturedEntity`, Image specifications, `PersonEntity`, Step 1: Provide entity data
 
 ### Community 2493 - "leanback-to-compose-tv-migration/SKILL.md"
 Cohesion: 0.33
@@ -12525,9 +12577,9 @@ Nodes (9): TicketIssuanceDecision, issued, Reason, device_not_trusted, device_re
 Cohesion: 0.33
 Nodes (6): Assumptions, Features supported through recipes, Preparation, Prerequisites, Supported features, Unsupported features
 
-### Community 2509 - "Java"
-Cohesion: 0.67
-Nodes (3): Conditional Service Availability Feature, For SDK versions prior to v1.6.0 (Deprecated), Java
+### Community 2509 - "Step 1: Provide entity data"
+Cohesion: 0.25
+Nodes (8): Image specifications, `ShoppingCart`, `ShoppingEntity`, `ShoppingEntity`, `ShoppingList`, `ShoppingOrderTrackingCluster`, `ShoppingReorderCluster`, Step 1: Provide entity data
 
 ### Community 2510 - "How it works"
 Cohesion: 0.33
@@ -12601,13 +12653,9 @@ Nodes (4): Android skills, Integrate Media3 Cast, Media3 CastPlayer, Other Cast 
 Cohesion: 0.40
 Nodes (4): Android skills, Code samples, Improvements upon Jetpack Navigation, Jetpack Navigation 3
 
-### Community 2531 - "v6.3.0 (2026-08-12)"
+### Community 2532 - "03 — Architecture and services"
 Cohesion: 0.25
-Nodes (8): Brainstorming, Codex, Documentation, Finishing a Development Branch, Fixes, Harness Support, Subagent-Driven Development, v6.3.0 (2026-08-12)
-
-### Community 2532 - "Type"
-Cohesion: 0.20
-Nodes (10): Type, array, boolean, bytes, map, nint, null, real (+2 more)
+Nodes (8): 03 — Architecture and services, Critical correction, Free-tier facts verified at planning time, Naming, Quota budget, Service assignments, Topology, Two-plane network summary
 
 ### Community 2533 - "byo_registration_test.cpp"
 Cohesion: 0.36
@@ -12637,9 +12685,9 @@ Nodes (5): Bootstrap not appearing, Plugin not loading, Skills not found, Troubl
 Cohesion: 0.40
 Nodes (5): Finding Skills, Loading a Skill, Personal Skills, Project Skills, Usage
 
-### Community 2540 - "cbor_schema_test.cpp"
-Cohesion: 0.33
-Nodes (9): main(), make_text(), make_uint(), migrate_a_to_b(), migrate_b_to_a(), migrate_v1_to_v2(), test_migration_loop_detected(), test_migration_required_and_unknown_warnings() (+1 more)
+### Community 2540 - "ui_document_test.cpp"
+Cohesion: 0.54
+Nodes (7): has_error(), main(), malformed_documents_fail_with_a_code_and_path(), node_type_names_round_trip(), parse(), unknown_keys_warn_but_parse(), valid_document_parses_to_typed_nodes()
 
 ### Community 2542 - "The Task Loop"
 Cohesion: 0.40
@@ -12673,9 +12721,9 @@ Nodes (3): fail(), make_fixture(), test-bump-version.sh script
 Cohesion: 0.20
 Nodes (9): Common examples, Glossary, Limitations, Step 1: Evaluate the design system, Step 2: Identify theme source files, Step 3: Migrate colors, Step 4: Migrate custom shapes and typography, Step 5: Migrate styles (styles.xml) (+1 more)
 
-### Community 2554 - "FrameGraphExecution"
-Cohesion: 0.33
-Nodes (4): FrameGraphExecution, completed, detail, error
+### Community 2554 - "レシピコードとプリミティブ"
+Cohesion: 0.29
+Nodes (7): `bind`：ゲームが動かす値, `effect()` のフィールド, ヘルパー, レイヤーフィールド, レシピコードとプリミティブ, レシピファイル, 単位
 
 ### Community 2556 - "Third-party notices"
 Cohesion: 0.50
@@ -12691,7 +12739,7 @@ Nodes (3): check(), main(), ready_platform()
 
 ### Community 2559 - "ja/README.md"
 Cohesion: 0.06
-Nodes (43): effekseer-vfx-skill 日本語ドキュメント, スキル本体, リファレンス, ケースの使い方, シールド：隙間が一度も見えない崩れ, 火の爆発：白いままの接触, 診断済みのケース, 飛翔体：ヘッドと一緒に消えるトレイルの煙 (+35 more)
+Nodes (44): effekseer-vfx-skill 日本語ドキュメント, スキル本体, リファレンス, `--ids` と壊れたソース, lint がチェックするもの, コマンドリファレンス, 作業領域の構成, 全量ビルドが削除しうるもの (+36 more)
 
 ### Community 2560 - "Instructions"
 Cohesion: 0.50
@@ -12729,9 +12777,9 @@ Nodes (3): FloatEnvironment, active_, saved_
 Cohesion: 0.20
 Nodes (10): Capture behaviour (macOS / Windows), Flags, Independent review, Reading the strip, Review loop, evidence and delivery, Rounds and history, Sequences, Variants (+2 more)
 
-### Community 2570 - "SchemaErrc"
-Cohesion: 0.18
-Nodes (11): SchemaErrc, decode_failed, encode_failed, invalid_schema_word, migration_failed, migration_loop, missing_required_field, missing_schema_word (+3 more)
+### Community 2570 - "设计简报"
+Cohesion: 0.29
+Nodes (7): 开始之前, 按用途安排时间结构, 简报格式, 简报要决定什么, 设计简报, 调色板职责, 风格规则的例外
 
 ### Community 2572 - "Manifest snippets"
 Cohesion: 0.50
@@ -12829,17 +12877,17 @@ Nodes (3): Add build dependencies, Groovy, Kotlin
 Cohesion: 0.67
 Nodes (3): Advanced: `RemoteCastPlayer`, Architecture baseline, Step 3: Implement the player and service
 
-### Community 2601 - "Cursor"
-Cohesion: 0.16
-Nodes (10): Cursor, data, pos, size, values, decode(), decode_item(), fail() (+2 more)
+### Community 2601 - "在 Godot 中使用效果"
+Cohesion: 0.29
+Nodes (7): API, Lab, 光束, 在 Godot 中使用效果, 放大的效果, 检查, 软粒子
 
 ### Community 2602 - "card_quads"
 Cohesion: 0.40
 Nodes (3): basis_card(), card_quads(), add_card()
 
-### Community 2603 - "VFX craft rules"
-Cohesion: 0.40
-Nodes (5): 1. Why "sticker" effects fail, 3. Element differences, 4. Projectiles (category `projectile`), 6. Budgets, VFX craft rules
+### Community 2603 - "Integration detail"
+Cohesion: 0.29
+Nodes (7): For Engage SDK v1.6.0 and higher (Recommended), Integration detail, `isServiceAvailable`, Pre-work, Step 2: Provide Cluster data, Summary, Terminology
 
 ### Community 2605 - "ENG-19 — Hand-written binary mesh load"
 Cohesion: 0.40
@@ -12853,9 +12901,9 @@ Nodes (4): Deep Link URI Arguments Recipe, Demonstrated forms of deeplink, How i
 Cohesion: 0.47
 Nodes (8): die(), need_value(), numeric(), run_remote(), run_scp(), say(), deploy.sh script, usage()
 
-### Community 2609 - "Kind"
-Cohesion: 0.29
-Nodes (7): Kind, assign, conditional, declare_let, declare_var, ret, while_loop
+### Community 2609 - "Stmt"
+Cohesion: 0.14
+Nodes (14): Stmt, expr, Kind, assign, conditional, declare_let, declare_var, ret (+6 more)
 
 ### Community 2610 - "low-light.md"
 Cohesion: 0.22
@@ -12929,17 +12977,17 @@ Nodes (30): Delivered, Delivered, mut32-progress, mut33-progress, MUT-31 progres
 Cohesion: 0.13
 Nodes (13): 1. Cache expensive computations in composable body, 1. Main thread blocking, offloading, and caching, 2. Avoid heavy object allocations in composition, 3. Offload I/O and heavy work to `Dispatchers.IO` with `produceState`, 3. Side effects API selection guide, 1. State, snapshots, and stability ([references/state-and-stability.md](references/state-and-stability.md)), 2. Layouts and measurement optimization ([references/layouts.md](references/layouts.md)), 3. Lazy layouts optimization ([references/lazy-layouts.md](references/lazy-layouts.md)) (+5 more)
 
-### Community 2637 - "MUT-21 — packages, imports and lockfile"
-Cohesion: 0.40
-Nodes (5): Evidence, Limits, mut22-progress, MUT-21 — packages, imports and lockfile, Resolution rules
+### Community 2637 - "Integration detail"
+Cohesion: 0.29
+Nodes (7): For Engage SDK v1.6.0 and higher (Recommended), Integration detail, `isServiceAvailable`, Pre-work, Step 2: Provide Cluster data, Summary, Terminology
 
 ### Community 2640 - "2. Audit Findings for Next Agent"
 Cohesion: 0.25
 Nodes (7): 1. SHL-01..SHL-07 Windows MSVC Verification, 2. Audit Findings for Next Agent, 3. Directory Scaffold Created, A. `client/windows/bridge/poko-shell/src/lib.rs` Docstring vs Implementation, B. Windows CMake & Build Issues Blocking Full-Suite Parity, C. Next Row Readiness, SHL-07 Windows Verification & Audit Note (2026-11-27)
 
-### Community 2641 - "FrameGraphPlan"
-Cohesion: 0.40
-Nodes (4): FrameGraphPlan, detail, error, order
+### Community 2641 - "ClearConfig"
+Cohesion: 0.29
+Nodes (6): Windows laptop verification — 2026-11-20 (MSYS2 UCRT64 MinGW), ClearConfig, adapter_id, defer_failed_cleanup, enable_depth, enable_validation
 
 ### Community 2642 - "2. Preventing backwards writes across frame phases"
 Cohesion: 0.33
@@ -12973,17 +13021,21 @@ Nodes (7): HostSession, clients, game, session_id, slot_id, user_clients, versio
 Cohesion: 0.22
 Nodes (7): Delivered, HostConfig, game_version, platform_slots, schema, tick_hz, ticket_secret
 
-### Community 2654 - "party_book_test.cpp"
-Cohesion: 0.67
-Nodes (3): check(), main(), PB
+### Community 2652 - "logging_file_test.cpp"
+Cohesion: 0.43
+Nodes (3): count_stamps(), main(), read_file()
 
-### Community 2657 - "v5.0.5 (2026-03-17)"
-Cohesion: 0.67
-Nodes (3): Bug Fixes, Changed, v5.0.5 (2026-03-17)
+### Community 2653 - "LoadState"
+Cohesion: 0.29
+Nodes (7): LoadState, awaiting_install, failed, loading, none, ready, AssetStore::load_state()
 
-### Community 2658 - "Codex Fixes"
-Cohesion: 0.67
-Nodes (3): Codex Fixes, v6.0.1 (2026-06-16), readSuperpowersVersion()
+### Community 2654 - "validate"
+Cohesion: 0.53
+Nodes (4): validate(), cast(), inside(), test()
+
+### Community 2657 - "Capture a stream with the glasses' camera"
+Cohesion: 0.33
+Nodes (6): Capture a stream with the glasses' camera, Choose a resolution and frame rate, Configure the frame rate, Key points about the code, Query the maximum frame rate for each resolution, Understand how the stream behaves
 
 ### Community 2659 - "Expected"
 Cohesion: 0.33
@@ -12993,9 +13045,17 @@ Nodes (4): Expected, arity, id, name
 Cohesion: 0.50
 Nodes (3): Deep Link Static URI Recipe, How the demonstrated deep link works, Recipe components
 
+### Community 2662 - "Entry"
+Cohesion: 0.33
+Nodes (5): AssetPayload, AssetHandle::payload(), Entry, payload, refs
+
 ### Community 2663 - "PokoX Knowledge Graph Summary"
 Cohesion: 0.67
 Nodes (3): How to Query, PokoX Knowledge Graph Summary, Related
+
+### Community 2665 - "StateField"
+Cohesion: 0.33
+Nodes (3): StateField, name, value
 
 ### Community 2666 - "Expected"
 Cohesion: 0.33
@@ -13005,9 +13065,9 @@ Nodes (4): Expected, arity, id, name
 Cohesion: 0.67
 Nodes (3): Graphify & Navigation Rules, Related, Rules
 
-### Community 2668 - "onsen_props.py"
-Cohesion: 0.03
-Nodes (78): airlock_gate(), beacon_post(), beacon_rail(), beam(), comms_dish(), crater(), dish(), dust_exchange() (+70 more)
+### Community 2668 - "cyl"
+Cohesion: 0.04
+Nodes (66): wall_clock(), airlock_gate(), beacon_post(), beacon_rail(), beam(), comms_dish(), crater(), dish() (+58 more)
 
 ### Community 2670 - "type-safe-destinations.md"
 Cohesion: 0.29
@@ -13020,6 +13080,14 @@ Nodes (5): Brainstorm Server, Bug Fixes, Codex App Compatibility, Inline Self-Re
 ### Community 2672 - "PokoX Working Agreements"
 Cohesion: 0.67
 Nodes (3): Core Rules, PokoX Working Agreements, Related
+
+### Community 2674 - "PhysicsHostcall"
+Cohesion: 0.33
+Nodes (6): PhysicsHostcall, body_query, body_set_position, character_move, overlap, raycast
+
+### Community 2675 - "PokoX — Project Root"
+Cohesion: 0.33
+Nodes (6): Character assets, Current scaffold status, Important caveat, Live Blender, PokoX — Project Root, Where things are
 
 ### Community 2678 - "migrate-xml-views-to-jetpack-compose/SKILL.md"
 Cohesion: 0.25
@@ -13041,6 +13109,14 @@ Nodes (5): Deploy (DEMO-02), Run, server/host — DEMO-01, the runnable server, 
 Cohesion: 0.33
 Nodes (5): TicketError, Code, bad_signature, expired, malformed
 
+### Community 2753 - "SocketRead"
+Cohesion: 0.33
+Nodes (6): SocketRead, bytes, closed, detail, error, would_block
+
+### Community 2754 - "Photographic explosions, fire and smoke"
+Cohesion: 0.40
+Nodes (5): Colour and brightness from photographs, Layer plan of a photographic explosion, Photographic explosions, fire and smoke, Smoke and fire meeting the ground, Textures
+
 ### Community 2755 - "Community Labeling"
 Cohesion: 0.40
 Nodes (4): Communities, Community Labeling, Instructions, Language
@@ -13048,6 +13124,10 @@ Nodes (4): Communities, Community Labeling, Instructions, Language
 ### Community 2757 - "conditional.md"
 Cohesion: 0.50
 Nodes (3): `AppBackStack`, Conditional Navigation Recipe, How it works
+
+### Community 2758 - "Sequences: combos, finishers and the staged workflow"
+Cohesion: 0.40
+Nodes (5): Capturing and reviewing, Paintover concept, Screen feedback, Sequences: combos, finishers and the staged workflow, The sequence brief
 
 ### Community 2760 - "Node Description Batch 1 of 209"
 Cohesion: 0.50
@@ -13901,6 +13981,26 @@ Nodes (3): How it works, `ListDetailSceneStrategy`, Material List-Detail Recipe
 Cohesion: 0.50
 Nodes (3): How it works, Material Supporting Pane Recipe, `SupportingPaneSceneStrategy`
 
+### Community 2974 - "Intensity, volume and exit rhythm"
+Cohesion: 0.40
+Nodes (5): Curves must land on real frames, Do not gamble on the last frame, Every phase has a successor, Intensity, volume and exit rhythm, Reference timings from the shipped examples
+
+### Community 2976 - "twig_atlas"
+Cohesion: 0.40
+Nodes (5): rgb(), twig_atlas(), twig(), twig_atlas(), twig()
+
+### Community 2977 - "v4.0.0 (2025-12-17)"
+Cohesion: 0.40
+Nodes (5): Breaking Changes, Major Changes, New Features, Other Improvements, v4.0.0 (2025-12-17)
+
+### Community 2979 - "ENG-06 — frame-graph skeleton"
+Cohesion: 0.40
+Nodes (5): Boundaries, eng07-progress, ENG-06 — frame-graph skeleton, Implemented, Verification
+
+### Community 2981 - "ENG-09 — experimental Vulkan depth test"
+Cohesion: 0.40
+Nodes (5): eng10-progress, ENG-09 — experimental Vulkan depth test, Implementation, Running and remaining work, Verification on Linux
+
 ### Community 2983 - "レビューループ、エビデンス、納品"
 Cohesion: 0.22
 Nodes (9): `vfx review` が出力するもの, ストリップの読み方, バリエーション, フラグ, ラウンドと履歴, レビューループ、エビデンス、納品, 撮影時の挙動（macOS / Windows）, 検証 (+1 more)
@@ -13909,13 +14009,61 @@ Nodes (9): `vfx review` が出力するもの, ストリップの読み方, バ�
 Cohesion: 0.22
 Nodes (9): 世界尺度：巨人、怪兽、战舰, 为什么尺度不只是尺寸, 哪些字段会换算, 在游戏中使用放大的效果, 声明尺度, 如何验证, 放大后的 Lab, 编写放大的配方 (+1 more)
 
-### Community 2990 - "Using the effects in Godot"
-Cohesion: 0.25
-Nodes (8): API, Beams, Checks, Scaled effects, Screen feedback, Soft particles, The Lab, Using the effects in Godot
+### Community 2986 - "ENG-13 — Structured logging with file sink"
+Cohesion: 0.40
+Nodes (5): eng14-progress, ENG-13 — Structured logging with file sink, Implementation, Reproduce / open work, Verification — Windows laptop (MSYS2 UCRT64)
+
+### Community 2987 - "EncodeErrc"
+Cohesion: 0.40
+Nodes (5): EncodeErrc, cbor_error, none, out_of_memory, too_large
+
+### Community 2988 - "projection_gate_test.cpp"
+Cohesion: 0.60
+Nodes (3): check(), main(), same_generic()
+
+### Community 2989 - "SocketError"
+Cohesion: 0.40
+Nodes (5): SocketError, closed, network_down, none, would_block
+
+### Community 2990 - "v5.0.2 (2026-03-11)"
+Cohesion: 0.50
+Nodes (4): Brainstorm Server Reliability, Subagent Context Isolation, v5.0.2 (2026-03-11), Zero-Dependency Brainstorm Server
 
 ### Community 2992 - "TimeHostcall"
 Cohesion: 0.50
 Nodes (4): TimeHostcall, dt_q16, sim_now, tick
+
+### Community 2995 - "v5.0.0 (2026-03-09)"
+Cohesion: 0.50
+Nodes (4): Breaking Changes, Improvements, New Features, v5.0.0 (2026-03-09)
+
+### Community 2997 - "v5.0.4 (2026-03-16)"
+Cohesion: 0.50
+Nodes (4): Bug Fixes, OpenCode, Review Loop Refinements, v5.0.4 (2026-03-16)
+
+### Community 2998 - "uv_layout"
+Cohesion: 0.67
+Nodes (3): uv_layout(), line(), put()
+
+### Community 3003 - "Java"
+Cohesion: 0.67
+Nodes (3): Conditional Service Availability Feature, For SDK versions prior to v1.6.0 (Deprecated), Java
+
+### Community 3004 - "Java"
+Cohesion: 0.67
+Nodes (3): Conditional Service Availability Feature, For SDK versions prior to v1.6.0 (Deprecated), Java
+
+### Community 3005 - "v4.3.1 (2026-02-21)"
+Cohesion: 0.67
+Nodes (3): Added, Fixed, v4.3.1 (2026-02-21)
+
+### Community 3007 - "v3.2.3 (2025-10-23)"
+Cohesion: 0.67
+Nodes (3): Files Changed, Improvements, v3.2.3 (2025-10-23)
+
+### Community 3008 - "PokoMeshVertex"
+Cohesion: 0.67
+Nodes (3): PokoMeshVertex, normal, position
 
 ### Community 3012 - "SceneEditor"
 Cohesion: 0.05
@@ -13930,8 +14078,8 @@ Cohesion: 0.33
 Nodes (5): 1. Structural analysis \& mapping, 2. Migration execution, 3. Theming \& design system integrity, 4. Component layering \& reusability, 5. Output requirements
 
 ### Community 3016 - "sap_broadphase_test.cpp"
-Cohesion: 0.21
-Nodes (10): box(), lo(), main(), sorted_pairs(), PhysicsHostcall, body_query, body_set_position, character_move (+2 more)
+Cohesion: 0.07
+Nodes (16): box(), lo(), main(), sorted_pairs(), RefCntAutoPtr, ptr_, RefCntAutoPtr, ptr_ (+8 more)
 
 ### Community 3021 - "identify-optimal-xml-candidate.md"
 Cohesion: 0.40
@@ -13946,23 +14094,23 @@ Cohesion: 0.50
 Nodes (4): Brainstorming, Contributing, Skills better survive compaction on Claude Code, v7.0.1 (2026-10-21)
 
 ## Knowledge Gaps
-- **3085 isolated node(s):** `running`, `tick`, `tick_hz`, `game_version`, `platform_slots` (+3080 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 20834 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **277 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **3189 isolated node(s):** `Null`, `Bool`, `Number`, `String`, `Array` (+3184 more)
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 20947 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **289 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `Scaffold progress` connect `Scaffold progress` to `resolve_packages`, `SessionTicket`, `CharacterController`, `UdpSocket`, `SapBroadphase`, `BitBuffer`, `.raw`, `Ticket`, `02 — Ordered work queue`, `HostcallDef`, `MaterialBinding`, `Analyzer`, `DeclarationAst`, `TrustLevel`, `pokomesh.cpp`, `Opcode`, `fold_constants`, `run_register_vm`, `PokoEvent`, `IrInstr`, `Lowerer`, `SoftBody`, `PkbAuthority`, `AccountRecord`, `VisualSolver`, `CubePeer`, `WsHost`, `DescriptorTable`, `DeviceBindingService`, `WorldHostContext`, `SequentialImpulseSolver`, `Accessor`, `VmErrorCode`, `TextWithImageLayout.kt`, `scene.cpp`, `xor_fec.hpp`, `run_program`, `values.cpp`, `HostServer`, `FrameHeader`, `Instruction`, `Two-target gate evidence — 2026-11-26 (G2)`, `replay_ring.hpp`, `IrOp`, `FixedStepLoop`, `analyze_determinism`, `RuleLimits`, `InputState`, `ConvexShape`, `IrModule`?**
-  _High betweenness centrality (0.016) - this node is a cross-community bridge._
+- **Why does `Scaffold progress` connect `Scaffold progress` to `SessionTicket`, `CharacterController`, `ClothGrid`, `UdpSocket`, `SapBroadphase`, `BitBuffer`, `VisualWorld`, `Position`, `.raw`, `02 — Ordered work queue`, `PokoMesh`, `Ticket`, `MaterialBinding`, `HostcallDef`, `DeclarationAst`, `TrustLevel`, `pokomesh.cpp`, `Opcode`, `fold_constants`, `run_register_vm`, `PokoEvent`, `IrInstr`, `Lowerer`, `ui_document.cpp`, `SoftBody`, `epa_penetration`, `PkbAuthority`, `AccountRecord`, `VisualBody`, `CubePeer`, `WsHost`, `DescriptorTable`, `DeviceBindingService`, `WorldHostContext`, `SequentialImpulseSolver`, `VmErrorCode`, `TextWithImageLayout.kt`, `scene.cpp`, `xor_fec.hpp`, `run_program`, `values.cpp`, `VisualSolver`, `HostServer`, `FrameHeader`, `resolve_packages`, `EmitError`, `Instruction`, `NodeType`, `replay_ring.hpp`, `IrOp`, `FixedStepLoop`, `parse_declarations`, `RuleLimits`, `InputState`, `ConvexShape`, `IrModule`?**
+  _High betweenness centrality (0.020) - this node is a cross-community bridge._
 - **Are the 610 inferred relationships involving `Prop` (e.g. with `bakery_oven()` and `biscuit_bridge()`) actually correct?**
   _`Prop` has 610 INFERRED edges - model-reasoned connections that need verification._
-- **What connects `running`, `tick`, `tick_hz` to the rest of the system?**
-  _3085 weakly-connected nodes found - possible documentation gaps or missing edges._
+- **What connects `Null`, `Bool`, `Number` to the rest of the system?**
+  _3189 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `ssa_test.cpp` be split into smaller, more focused modules?**
-  _Cohesion score 0.09686609686609686 - nodes in this community are weakly interconnected._
-- **Why does `Superpowers Release Notes` connect `Superpowers Release Notes` to `v5.0.5 (2026-03-17)`, `Codex Fixes`, `v6.3.0 (2026-08-12)`, `v5.1.0 (2026-04-30)`, `v6.4.1 (2026-09-18)`, `v7.0.1 (2026-10-21)`, `v7.0.0 (2026-10-09)`, `Superpowers v2.0.0 Release Notes`, `v6.0.0 (2026-06-16)`, `v7.0.2 (2026-11-03)`, `v5.0.6 (2026-03-24)`, `v6.2.0 (2026-07-23)`, `v3.2.0 (2025-10-18)`, `v5.0.1 (2026-03-10)`, `ForgeSkills-main/tools/validate_skills.py`?**
-  _High betweenness centrality (0.014) - this node is a cross-community bridge._
+  _Cohesion score 0.11231884057971014 - nodes in this community are weakly interconnected._
+- **Why does `Task` connect `Scheduler` to `Platform-neutral prose — Phase A design`, `ForgeSkills-main/tools/validate_skills.py`, `Porting Superpowers to a New Harness`, `litert-runtime/SKILL.md`?**
+  _High betweenness centrality (0.016) - this node is a cross-community bridge._
 - **Are the 590 inferred relationships involving `S()` (e.g. with `bakery_oven()` and `biscuit_bridge()`) actually correct?**
   _`S()` has 590 INFERRED edges - model-reasoned connections that need verification._
 - **Should `21 — Engine core` be split into smaller, more focused modules?**

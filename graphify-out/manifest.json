@@ -486,9 +486,9 @@
     "semantic_hash": ""
   },
   "CMakeLists.txt": {
-    "mtime": 1796028911.271201,
-    "seen": 1796029356.653999,
-    "ast_hash": "633c8df1c9a5221d3c210d29dbbd156c",
+    "mtime": 1796033056.4913988,
+    "seen": 1796033656.7188146,
+    "ast_hash": "9b1e35365cf27a18fe7f91104a7e78d4",
     "semantic_hash": ""
   },
   "CODE_OF_CONDUCT.md": {
@@ -702,9 +702,9 @@
     "semantic_hash": ""
   },
   "docs/plan/02-work-queue.md": {
-    "mtime": 1796031072.7583008,
-    "seen": 1796031289.0219452,
-    "ast_hash": "11ab073381a7ee4ed2444ef27141533a",
+    "mtime": 1796033406.947142,
+    "seen": 1796033656.7606761,
+    "ast_hash": "4781861b589838a9d5af2ea30cfa54a4",
     "semantic_hash": ""
   },
   "docs/plan/03-architecture.md": {
@@ -2466,9 +2466,9 @@
     "semantic_hash": ""
   },
   "docs/eng-progress.md": {
-    "mtime": 1796031042.4808173,
-    "seen": 1796031288.999633,
-    "ast_hash": "a558b964c4fb0d5aa9df97097b335802",
+    "mtime": 1796033406.945135,
+    "seen": 1796033656.7355933,
+    "ast_hash": "734c914a3d8e4766777d027f12127a23",
     "semantic_hash": ""
   },
   "docs/mute-progress.md": {
@@ -43626,9 +43626,9 @@
     "semantic_hash": ""
   },
   "engine/resource/src/gltf_import.cpp": {
-    "mtime": 1795955945.024607,
-    "seen": 1795981805.608313,
-    "ast_hash": "27c98279ca6059aa3b88643053e17c1f",
+    "mtime": 1796032118.6967573,
+    "seen": 1796033655.9442048,
+    "ast_hash": "1e5c3637067ba9816367b2bc70cd0315",
     "semantic_hash": ""
   },
   "engine/rhi/include/poko/rhi/device/vulkan_shell_ui_pass.hpp": {
@@ -46047,6 +46047,42 @@
     "mtime": 1796013769.361258,
     "seen": 1796029356.6557202,
     "ast_hash": "db5d0d2d6f127a37bdbe1e22336b7a7b",
+    "semantic_hash": ""
+  },
+  "engine/foundation/include/poko/foundation/json.hpp": {
+    "mtime": 1796031875.886621,
+    "seen": 1796033655.8685002,
+    "ast_hash": "46f637fd311df7036863996a3727c1b2",
+    "semantic_hash": ""
+  },
+  "engine/foundation/src/json.cpp": {
+    "mtime": 1796031915.2679536,
+    "seen": 1796033655.877919,
+    "ast_hash": "51478c5ff0e3d2493ea9d5aed83cf2e5",
+    "semantic_hash": ""
+  },
+  "engine/foundation/tests/unit/json_test.cpp": {
+    "mtime": 1796033246.7495255,
+    "seen": 1796033655.8936462,
+    "ast_hash": "72c73b67a7502fa61d27f76504423666",
+    "semantic_hash": ""
+  },
+  "studio/shared/ui_document/include/poko/studio/ui_document.hpp": {
+    "mtime": 1796032253.5781522,
+    "seen": 1796033656.1166675,
+    "ast_hash": "f7d5389ee3486d70234f81cf061d0484",
+    "semantic_hash": ""
+  },
+  "studio/shared/ui_document/src/ui_document.cpp": {
+    "mtime": 1796032421.629597,
+    "seen": 1796033656.1166747,
+    "ast_hash": "646934ee635a23000cd7532d6c6d3909",
+    "semantic_hash": ""
+  },
+  "studio/shared/ui_document/tests/unit/ui_document_test.cpp": {
+    "mtime": 1796033126.8391445,
+    "seen": 1796033656.1166792,
+    "ast_hash": "5fbe4dac2479428e65d0a67c9b60f92b",
     "semantic_hash": ""
   },
   ".agents/skills/superpowers-main/tests/brainstorm-server/package-lock.json": {
