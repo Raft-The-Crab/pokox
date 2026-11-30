@@ -486,9 +486,9 @@
     "semantic_hash": ""
   },
   "CMakeLists.txt": {
-    "mtime": 1796035018.0236356,
-    "seen": 1796035458.7589424,
-    "ast_hash": "dab06acd9794e24766e71fa0bd6ffbde",
+    "mtime": 1796035856.836769,
+    "seen": 1796036248.0421574,
+    "ast_hash": "751ab99ddb78ae140a4bd28da34d9b0a",
     "semantic_hash": ""
   },
   "CODE_OF_CONDUCT.md": {
@@ -702,9 +702,9 @@
     "semantic_hash": ""
   },
   "docs/plan/02-work-queue.md": {
-    "mtime": 1796035188.0220258,
-    "seen": 1796035458.8003125,
-    "ast_hash": "f7cbd81b12c3620cd4bbad3eec2ff86c",
+    "mtime": 1796036087.0697544,
+    "seen": 1796036248.0726752,
+    "ast_hash": "1fe6b5bce00f498ef4a96daa6237438c",
     "semantic_hash": ""
   },
   "docs/plan/03-architecture.md": {
@@ -2466,9 +2466,9 @@
     "semantic_hash": ""
   },
   "docs/eng-progress.md": {
-    "mtime": 1796035207.6945994,
-    "seen": 1796035458.776085,
-    "ast_hash": "87cace83bdc2ee850679d549c0f42a37",
+    "mtime": 1796036096.410273,
+    "seen": 1796036248.0551016,
+    "ast_hash": "3733d79813183fc53e0d890e13c09ac5",
     "semantic_hash": ""
   },
   "docs/mute-progress.md": {
@@ -46068,9 +46068,9 @@
     "semantic_hash": ""
   },
   "studio/shared/ui_document/include/poko/studio/ui_document.hpp": {
-    "mtime": 1796032253.5781522,
-    "seen": 1796033656.1166675,
-    "ast_hash": "f7d5389ee3486d70234f81cf061d0484",
+    "mtime": 1796035817.6581583,
+    "seen": 1796036247.6313717,
+    "ast_hash": "f4ac21a8dc26498fdbe65816c1f58c97",
     "semantic_hash": ""
   },
   "studio/shared/ui_document/src/ui_document.cpp": {
@@ -46119,6 +46119,24 @@
     "mtime": 1796035127.094026,
     "seen": 1796035458.1416895,
     "ast_hash": "b7822d2c39c7d465c2de1d4a70ae8daf",
+    "semantic_hash": ""
+  },
+  "studio/shared/ui_document/include/poko/studio/ui_editor.hpp": {
+    "mtime": 1796035918.379726,
+    "seen": 1796036247.6313791,
+    "ast_hash": "9d29bdef2b9456e0ff328f979f3821ea",
+    "semantic_hash": ""
+  },
+  "studio/shared/ui_document/src/ui_editor.cpp": {
+    "mtime": 1796035918.379726,
+    "seen": 1796036247.6325812,
+    "ast_hash": "1dbf0723ffefb57008855315eeb2d871",
+    "semantic_hash": ""
+  },
+  "studio/shared/ui_document/tests/unit/ui_editor_test.cpp": {
+    "mtime": 1796036066.8182888,
+    "seen": 1796036247.6338732,
+    "ast_hash": "9d7e24865948796013aeabc512e49e29",
     "semantic_hash": ""
   },
   ".agents/skills/superpowers-main/tests/brainstorm-server/package-lock.json": {
