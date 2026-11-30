@@ -1,0 +1,218 @@
+{
+  "main": {
+    "id": "65d14b09647521ed",
+    "type": "split",
+    "children": [
+      {
+        "id": "317717a6c02bd279",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "3beee39a84714188",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "d11adb99e3abfedb",
+    "type": "split",
+    "children": [
+      {
+        "id": "9668a82235f4a470",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "802a6699d0653c5a",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "3131c1131746bcaf",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "30428419745bc285",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "f1f8733d31019118",
+    "type": "split",
+    "children": [
+      {
+        "id": "75d4a275e881b223",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d4ab95e7cea39e16",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Welcome.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "9d1afc380b65ca61",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Welcome.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "f0aaf62798fef558",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "b6cfc0d8874b0ce8",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "d4e45bd831f9722e",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Welcome.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "3beee39a84714188",
+  "lastOpenFiles": [
+    "Graphify/PokoX Knowledge Graph Summary.md",
+    "Rules/PokoX Working Agreements.md",
+    "Skills/PokoX Skills Index.md",
+    "Skills",
+    "Workflows/Session Handoff.md",
+    "Workflows/Asset Creation (Blender to PMES).md",
+    "Workflows/Debugging & Crash Triage.md",
+    "Workflows/Feature & Engine Development.md",
+    "Workflows",
+    "Systems/Publishing, Targets & Android.md",
+    "Systems/Economy, Exchange & Identity.md",
+    "Systems/Networking, Matchmaker & Wire Protocol.md",
+    "Systems/Poko Mod & Scripting (Mute).md",
+    "Systems",
+    "Build & Tooling/vcpkg & Dependencies.md",
+    "Build & Tooling/ASan, Fuzzing & Testing.md",
+    "Build & Tooling/CMake, MSVC & NMake Builds.md",
+    "Build & Tooling",
+    "Home.md",
+    "Welcome.md",
+    "Architecture/Physics, Animation, Audio & Scene.md",
+    "Architecture/Asset Pipeline (GLB to PMES).md",
+    "Graphify",
+    "Architecture/Engine Core, RHI & Renderer.md",
+    "Rules/Graphify & Navigation Rules.md",
+    "Architecture/Studio, Client, Server & Backend.md",
+    "Architecture/Mute Language & Compiler.md",
+    "Architecture"
+  ]
+}
