@@ -486,9 +486,9 @@
     "semantic_hash": ""
   },
   "CMakeLists.txt": {
-    "mtime": 1796165169.6712103,
-    "seen": 1796165892.2278595,
-    "ast_hash": "f20f1f8909e75ebbb74f7c5de4321ee6",
+    "mtime": 1796167075.7950919,
+    "seen": 1796167716.3652966,
+    "ast_hash": "7ba583b5277d369105c8089fff9c0ee0",
     "semantic_hash": ""
   },
   "CODE_OF_CONDUCT.md": {
@@ -2466,9 +2466,9 @@
     "semantic_hash": ""
   },
   "docs/eng-progress.md": {
-    "mtime": 1796165646.204437,
-    "seen": 1796165892.2543283,
-    "ast_hash": "45c6ee5dd997d4c7c7da261e4d1fbcef",
+    "mtime": 1796167492.064589,
+    "seen": 1796167716.3864071,
+    "ast_hash": "c5afea2a69df67ae337b7eb3acbac254",
     "semantic_hash": ""
   },
   "docs/mute-progress.md": {
@@ -46770,21 +46770,21 @@
     "semantic_hash": ""
   },
   "server/publishing/include/poko/publishing/release_registry.hpp": {
-    "mtime": 1796162034.3815193,
-    "seen": 1796164440.9535882,
-    "ast_hash": "d57b9acc8fe45bbaff26818b3ec35007",
+    "mtime": 1796167023.410519,
+    "seen": 1796167715.8347392,
+    "ast_hash": "548d53225f0a88e78304341412b87340",
     "semantic_hash": ""
   },
   "server/publishing/src/release_registry.cpp": {
-    "mtime": 1796162137.5251124,
-    "seen": 1796164440.9557035,
-    "ast_hash": "4aa2cca2b4a96437888d3018d94fe66e",
+    "mtime": 1796167292.5741105,
+    "seen": 1796167715.8361344,
+    "ast_hash": "7bf4112dc386cb00d5c6ff60e3f20e9e",
     "semantic_hash": ""
   },
   "server/publishing/tests/unit/release_registry_test.cpp": {
-    "mtime": 1796162681.5464633,
-    "seen": 1796164440.9578078,
-    "ast_hash": "c5ef4c89cb2942d7cc3c472689b6c55c",
+    "mtime": 1796167446.620643,
+    "seen": 1796167715.8375146,
+    "ast_hash": "842a50ceac9c1ebdebe3cef776ca23e4",
     "semantic_hash": ""
   },
   "server/publishing/include/poko/publishing/review_routing.hpp": {
@@ -46806,21 +46806,21 @@
     "semantic_hash": ""
   },
   "server/publishing/include/poko/publishing/version_routing.hpp": {
-    "mtime": 1796159274.9709775,
-    "seen": 1796160441.2657337,
-    "ast_hash": "a063d28bcd4012832012b1ae11210aa2",
+    "mtime": 1796166928.18042,
+    "seen": 1796167715.8356872,
+    "ast_hash": "35addff637332b8bc2e3157f99b28401",
     "semantic_hash": ""
   },
   "server/publishing/src/version_routing.cpp": {
-    "mtime": 1796159283.7203617,
-    "seen": 1796160441.2730072,
-    "ast_hash": "b39f73bede2c38d314ff99f12bc45097",
+    "mtime": 1796166962.1743503,
+    "seen": 1796167715.83707,
+    "ast_hash": "58d868d25cb7a449a9802d3da141dbbd",
     "semantic_hash": ""
   },
   "server/publishing/tests/unit/version_routing_test.cpp": {
-    "mtime": 1796165418.155949,
-    "seen": 1796165891.6108713,
-    "ast_hash": "71a9844feb72af8f92e721b437a43970",
+    "mtime": 1796167414.6812918,
+    "seen": 1796167715.8383482,
+    "ast_hash": "5805f49a7eca0775386a8f3bd9fa5a7c",
     "semantic_hash": ""
   },
   "backend/jobs/mirrors/workflow/source-mirror.yml": {
@@ -46830,21 +46830,33 @@
     "semantic_hash": ""
   },
   "server/publishing/include/poko/publishing/source_mirror.hpp": {
-    "mtime": 1796164389.122129,
-    "seen": 1796165891.604738,
-    "ast_hash": "082b0a2ea9490468c6f49e7d54623aa7",
+    "mtime": 1796165919.058262,
+    "seen": 1796167715.8352308,
+    "ast_hash": "80fa6cf2cff4698879ade92de10e9655",
     "semantic_hash": ""
   },
   "server/publishing/src/source_mirror.cpp": {
-    "mtime": 1796165547.2223086,
-    "seen": 1796165891.607575,
-    "ast_hash": "d0e9a6686c4fb79f422313139bf3a140",
+    "mtime": 1796165919.0502667,
+    "seen": 1796167715.8366637,
+    "ast_hash": "4ede26573c0faea96e7d9ebe895fa11e",
     "semantic_hash": ""
   },
   "backend/jobs/mirrors/README.md": {
     "mtime": 1796165646.1964476,
     "seen": 1796165892.2523234,
     "ast_hash": "7e93fe9e1f1371837caac154c4bd6b80",
+    "semantic_hash": ""
+  },
+  "server/publishing/include/poko/publishing/takedown.hpp": {
+    "mtime": 1796166828.279318,
+    "seen": 1796167715.83568,
+    "ast_hash": "cdbd38633152ac6b3a82c7e0fc7ef428",
+    "semantic_hash": ""
+  },
+  "server/publishing/src/takedown.cpp": {
+    "mtime": 1796166861.9352639,
+    "seen": 1796167715.8370638,
+    "ast_hash": "ec3ca620896a6fb57f32e4cc17e074f7",
     "semantic_hash": ""
   },
   ".agents/skills/superpowers-main/tests/brainstorm-server/package-lock.json": {
