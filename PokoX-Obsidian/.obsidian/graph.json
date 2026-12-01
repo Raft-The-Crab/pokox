@@ -9,27 +9,45 @@
   "colorGroups": [
     {
       "query": "path:\"Rules\"",
-      "color": { "a": 1, "rgb": 15770522 }
+      "color": {
+        "a": 1,
+        "rgb": 15770522
+      }
     },
     {
       "query": "path:\"Architecture\"",
-      "color": { "a": 1, "rgb": 11922125 }
+      "color": {
+        "a": 1,
+        "rgb": 11922125
+      }
     },
     {
       "query": "path:\"Systems\"",
-      "color": { "a": 1, "rgb": 9417689 }
+      "color": {
+        "a": 1,
+        "rgb": 9417689
+      }
     },
     {
       "query": "path:\"Build & Tooling\"",
-      "color": { "a": 1, "rgb": 15124122 }
+      "color": {
+        "a": 1,
+        "rgb": 15124122
+      }
     },
     {
       "query": "path:\"Workflows\"",
-      "color": { "a": 1, "rgb": 10479300 }
+      "color": {
+        "a": 1,
+        "rgb": 10479300
+      }
     },
     {
       "query": "path:\"Graphify\" OR path:\"Skills\"",
-      "color": { "a": 1, "rgb": 12169201 }
+      "color": {
+        "a": 1,
+        "rgb": 12169201
+      }
     }
   ],
   "collapse-display": true,
@@ -42,6 +60,6 @@
   "repelStrength": 10,
   "linkStrength": 1,
   "linkDistance": 250,
-  "scale": 0.9999999999999986,
+  "scale": 0.4505081176757807,
   "close": true
 }

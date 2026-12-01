@@ -1,10 +1,17 @@
 # Networking, Matchmaker & Wire Protocol
 
-- **Wire Protocol (`06 — Network and wire protocol`):** Binary packet framing, replication, and state sync between `client/` and `server/`.
-- **Matchmaker (`07 — Matchmaker, slots and donated servers`):** Slot allocation, server discovery, and donated community server routing.
-- **Security:** Validate all wire inputs on `server/` and `backend/` (see `variant-analysis` skill).
+Index note — details in [[Architecture/Networking & Wire Protocol]] and [[Architecture/Matchmaker, Slots & Donated Servers]].
+
+- **Datagram:** ≤ 1,200 B, nonce/seq/ackBits, HMAC-SHA256 truncated to 8 B; FEC group 4, 64-packet resend, fragment reassembly 500 ms.
+- **Tick:** 20 Hz adaptive to 10 Hz under thermal stress; client jitter buffer 2–3 ticks, extrapolation ≤ 100 ms.
+- **Authority:** server-owned validated state; client predicts and reconciles; `.pkB` runs identically both sides.
+- **Slots:** one table for platform + donated/BYO; states `Cold/Waking/Ready/Full/Draining/Dead`; wake 30 s, drain 5 min; 30 s HMAC ticket.
+- **Platform cap:** 20 CCU per platform slot only; donated capacity adds on top; global CCU uncapped.
+- **Transport:** UDP+FEC primary; QUIC/uWS fallback for web/restricted networks.
+- **Ticket chain:** Firebase token → session ticket (30 min) → matchmaker nonce → slot HMAC key (5 min rotation).
 
 ## Related
-- [[Home]]
-- [[Architecture/Studio, Client, Server & Backend]]
-- [[Systems/Economy, Exchange & Identity]]
+
+- [[Architecture/Networking & Wire Protocol]]
+- [[Architecture/Matchmaker, Slots & Donated Servers]]
+- [[Architecture/Platform Services & Deployment Topology]]
