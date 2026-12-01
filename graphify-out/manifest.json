@@ -396,9 +396,9 @@
     "semantic_hash": ""
   },
   "engine/rhi/tests/unit/test_verify_desktop.py": {
-    "mtime": 1795325330.881085,
-    "seen": 1795326781.8749094,
-    "ast_hash": "3ab1f7aaadc9612c8e39df96126aed17",
+    "mtime": 1796102808.896724,
+    "seen": 1796103218.0593653,
+    "ast_hash": "1a2d2eb08dd99bca1805a1869cb272dd",
     "semantic_hash": ""
   },
   "engine/rhi/tests/unit/vulkan_clear_faults.cpp": {
@@ -420,15 +420,15 @@
     "semantic_hash": ""
   },
   "tools/testutils/harness/tests/test_golden.py": {
-    "mtime": 1795325385.1444893,
-    "seen": 1795326781.8751414,
-    "ast_hash": "1b9886e445a3c1a41e392922a0a56fd2",
+    "mtime": 1796102808.896724,
+    "seen": 1796103218.186645,
+    "ast_hash": "8a3839f407ad3f1de15c40dae24f9779",
     "semantic_hash": ""
   },
   "tools/version/tests/integration/test_version.py": {
-    "mtime": 1796018564.7626173,
-    "seen": 1796029356.0261054,
-    "ast_hash": "2971e8f1db9ab2b41c4e140f1ebfb012",
+    "mtime": 1796102808.896724,
+    "seen": 1796103218.186657,
+    "ast_hash": "8c55223802ce38201950ed32fdd695cc",
     "semantic_hash": ""
   },
   "vcpkg.json": {
@@ -486,9 +486,9 @@
     "semantic_hash": ""
   },
   "CMakeLists.txt": {
-    "mtime": 1796035856.836769,
-    "seen": 1796036248.0421574,
-    "ast_hash": "751ab99ddb78ae140a4bd28da34d9b0a",
+    "mtime": 1796092998.6059406,
+    "seen": 1796097256.1577635,
+    "ast_hash": "9a283109f4c09172216cd65502175e1d",
     "semantic_hash": ""
   },
   "CODE_OF_CONDUCT.md": {
@@ -702,9 +702,9 @@
     "semantic_hash": ""
   },
   "docs/plan/02-work-queue.md": {
-    "mtime": 1796036087.0697544,
-    "seen": 1796036248.0726752,
-    "ast_hash": "1fe6b5bce00f498ef4a96daa6237438c",
+    "mtime": 1796040151.9109635,
+    "seen": 1796090185.348929,
+    "ast_hash": "210516afcf62bf0fe6a5088703684040",
     "semantic_hash": ""
   },
   "docs/plan/03-architecture.md": {
@@ -1434,9 +1434,9 @@
     "semantic_hash": ""
   },
   "engine/render/tests/integration/test_cube_golden_unit.py": {
-    "mtime": 1795607750.671288,
-    "seen": 1795640455.894715,
-    "ast_hash": "fa1ee5e0ab0415bf8866b216a2e3b805",
+    "mtime": 1796102808.896724,
+    "seen": 1796103218.0206203,
+    "ast_hash": "8a5e78a6a0497405f5e0f1354035e2b6",
     "semantic_hash": ""
   },
   "engine/render/tests/fixtures/golden/lit_cube_llvmpipe.png": {
@@ -2466,9 +2466,9 @@
     "semantic_hash": ""
   },
   "docs/eng-progress.md": {
-    "mtime": 1796036096.410273,
-    "seen": 1796036248.0551016,
-    "ast_hash": "3733d79813183fc53e0d890e13c09ac5",
+    "mtime": 1796102980.6015377,
+    "seen": 1796103218.6266892,
+    "ast_hash": "a89ae953a42d91cbfd9e48b01512cdc3",
     "semantic_hash": ""
   },
   "docs/mute-progress.md": {
@@ -43416,9 +43416,9 @@
     "semantic_hash": ""
   },
   "client/android/app/src/main/kotlin/com/poko/client/PokoShellChrome.kt": {
-    "mtime": 1795924260.1695728,
-    "seen": 1795924641.4708617,
-    "ast_hash": "e1cec4eba84f7a1740530860079110f1",
+    "mtime": 1796096332.9185555,
+    "seen": 1796097255.119617,
+    "ast_hash": "05d6a692b1fa512f6a33cbe7ce14ac73",
     "semantic_hash": ""
   },
   "client/android/build.gradle.kts": {
@@ -45918,63 +45918,63 @@
     "semantic_hash": ""
   },
   "PokoX-Obsidian/Architecture/Asset Pipeline (GLB to PMES).md": {
-    "mtime": 1796013541.1075733,
-    "seen": 1796029356.6555567,
-    "ast_hash": "4fb53488191774e72dc2a56c4c95c065",
+    "mtime": 1796092455.7468007,
+    "seen": 1796097256.1600266,
+    "ast_hash": "0422eee4189db8cde92c77dbfe33efb9",
     "semantic_hash": ""
   },
   "PokoX-Obsidian/Architecture/Engine Core, RHI & Renderer.md": {
-    "mtime": 1796013532.841997,
-    "seen": 1796029356.6555703,
-    "ast_hash": "e7959f640d1c1dc757ce0a0ffb887bf5",
+    "mtime": 1796092390.7138417,
+    "seen": 1796097256.160059,
+    "ast_hash": "2d1ef2e5589bf70af29ac32c6020e39b",
     "semantic_hash": ""
   },
   "PokoX-Obsidian/Architecture/Mute Language & Compiler.md": {
-    "mtime": 1796013537.5247054,
-    "seen": 1796029356.655579,
-    "ast_hash": "4ec66f69c3193e5ae96f95287f172e70",
+    "mtime": 1796092455.7457962,
+    "seen": 1796097256.160095,
+    "ast_hash": "e970aad7d787f80ef448db1162c11fa5",
     "semantic_hash": ""
   },
   "PokoX-Obsidian/Architecture/Physics, Animation, Audio & Scene.md": {
-    "mtime": 1796013535.3184516,
-    "seen": 1796029356.6555893,
-    "ast_hash": "8a0410cb8e46b291c8012434e118c5dc",
+    "mtime": 1796092797.0282185,
+    "seen": 1796097256.1601105,
+    "ast_hash": "6b92d8d2d038c6d21e4fde8626d99285",
     "semantic_hash": ""
   },
   "PokoX-Obsidian/Architecture/Studio, Client, Server & Backend.md": {
-    "mtime": 1796013539.276229,
-    "seen": 1796029356.6555967,
-    "ast_hash": "5ce41a61536701a63e90a46011e740b3",
+    "mtime": 1796092455.7468007,
+    "seen": 1796097256.1601393,
+    "ast_hash": "679c942ae2ce80f162892ec119052568",
     "semantic_hash": ""
   },
   "PokoX-Obsidian/Build & Tooling/ASan, Fuzzing & Testing.md": {
-    "mtime": 1796013747.9019158,
-    "seen": 1796029356.6556027,
-    "ast_hash": "679bb760bc0bc3d90bbcba4b21786a29",
+    "mtime": 1796092695.7727706,
+    "seen": 1796097256.160152,
+    "ast_hash": "9ab7ce672f97628681cebbf39623e95b",
     "semantic_hash": ""
   },
   "PokoX-Obsidian/Build & Tooling/CMake, MSVC & NMake Builds.md": {
-    "mtime": 1796013745.9246693,
-    "seen": 1796029356.655609,
-    "ast_hash": "96550719b9db0fb5d115eaadc8d1a954",
+    "mtime": 1796092631.3532314,
+    "seen": 1796097256.1601586,
+    "ast_hash": "38688fbb2d42b848c207783cd5904931",
     "semantic_hash": ""
   },
   "PokoX-Obsidian/Build & Tooling/vcpkg & Dependencies.md": {
-    "mtime": 1796013749.5001304,
-    "seen": 1796029356.6556165,
-    "ast_hash": "04df7ec13a81624686787fe53db9c6b7",
+    "mtime": 1796092695.7737663,
+    "seen": 1796097256.1601648,
+    "ast_hash": "5045438cacdbdfdf2534d9133033b1f2",
     "semantic_hash": ""
   },
   "PokoX-Obsidian/Graphify/PokoX Knowledge Graph Summary.md": {
-    "mtime": 1796013543.1193247,
-    "seen": 1796029356.655623,
-    "ast_hash": "3c7f916e39ce45e76bf14550f1ff74e1",
+    "mtime": 1796093047.7505114,
+    "seen": 1796097256.160171,
+    "ast_hash": "53f5ef981cb51aff5311052e44953d89",
     "semantic_hash": ""
   },
   "PokoX-Obsidian/Home.md": {
-    "mtime": 1796013835.0214827,
-    "seen": 1796029356.6556294,
-    "ast_hash": "9b4481accf90de0919902dbcced6cb00",
+    "mtime": 1796094015.9213972,
+    "seen": 1796097256.160177,
+    "ast_hash": "9ebfde58252f81637cec443768cd4318",
     "semantic_hash": ""
   },
   "PokoX-Obsidian/Rules/Asset & Blender Rules.md": {
@@ -45990,39 +45990,39 @@
     "semantic_hash": ""
   },
   "PokoX-Obsidian/Rules/PokoX Working Agreements.md": {
-    "mtime": 1796013714.071758,
-    "seen": 1796029356.6556516,
-    "ast_hash": "307fd897f35068c5d3bcb1817f594463",
+    "mtime": 1796092695.7737663,
+    "seen": 1796097256.1627033,
+    "ast_hash": "d23289f6e0faf71119fcd73a0dcaac39",
     "semantic_hash": ""
   },
   "PokoX-Obsidian/Skills/PokoX Skills Index.md": {
-    "mtime": 1796013771.4128983,
-    "seen": 1796029356.6556594,
-    "ast_hash": "fb2b213c68ccecadcae2578a7ab3de1e",
+    "mtime": 1796093024.9613142,
+    "seen": 1796097256.162723,
+    "ast_hash": "b94d3a67702a7a982055f5e50c8f20db",
     "semantic_hash": ""
   },
   "PokoX-Obsidian/Systems/Economy, Exchange & Identity.md": {
-    "mtime": 1796013758.6503427,
-    "seen": 1796029356.6556706,
-    "ast_hash": "63e50e8276e5f6ea09bbb3e48cf70d45",
+    "mtime": 1796092740.1013472,
+    "seen": 1796097256.1627345,
+    "ast_hash": "3fbdae8625c047fe84fcb89862f72dc2",
     "semantic_hash": ""
   },
   "PokoX-Obsidian/Systems/Networking, Matchmaker & Wire Protocol.md": {
-    "mtime": 1796013755.3359041,
-    "seen": 1796029356.6556787,
-    "ast_hash": "6b74641f05645dfda6ed8cdc6184850a",
+    "mtime": 1796092740.10035,
+    "seen": 1796097256.1627438,
+    "ast_hash": "90b582c23daaea40017a76be63dc81e7",
     "semantic_hash": ""
   },
   "PokoX-Obsidian/Systems/Poko Mod & Scripting (Mute).md": {
-    "mtime": 1796013752.6639705,
-    "seen": 1796029356.6556866,
-    "ast_hash": "37f49c914c3334e04ea6b8541e3cd354",
+    "mtime": 1796092740.10035,
+    "seen": 1796097256.1627512,
+    "ast_hash": "9ec750e954cb4072edaa42ffff6038a4",
     "semantic_hash": ""
   },
   "PokoX-Obsidian/Systems/Publishing, Targets & Android.md": {
-    "mtime": 1796013761.3532343,
-    "seen": 1796029356.6556952,
-    "ast_hash": "740d55fc86a0600d55d3f1fc3a03a92e",
+    "mtime": 1796092740.10035,
+    "seen": 1796097256.1627598,
+    "ast_hash": "9ec18a85c01f031cad2131b134918baa",
     "semantic_hash": ""
   },
   "PokoX-Obsidian/Workflows/Asset Creation (Blender to PMES).md": {
@@ -46032,21 +46032,21 @@
     "semantic_hash": ""
   },
   "PokoX-Obsidian/Workflows/Debugging & Crash Triage.md": {
-    "mtime": 1796013765.5041597,
-    "seen": 1796029356.6557064,
-    "ast_hash": "3918acf5b55aa2deadba0372e2d3f7ea",
+    "mtime": 1796092720.6525102,
+    "seen": 1796097256.16356,
+    "ast_hash": "0f5a42e1fad57c863dac16eada0be5d6",
     "semantic_hash": ""
   },
   "PokoX-Obsidian/Workflows/Feature & Engine Development.md": {
-    "mtime": 1796013763.4666278,
-    "seen": 1796029356.655713,
-    "ast_hash": "726c86efaab240d95b4fe204fc0f725f",
+    "mtime": 1796092720.6515088,
+    "seen": 1796097256.1635704,
+    "ast_hash": "0af55367b1171cb35c4a4b873cb6d24e",
     "semantic_hash": ""
   },
   "PokoX-Obsidian/Workflows/Session Handoff.md": {
-    "mtime": 1796013769.361258,
-    "seen": 1796029356.6557202,
-    "ast_hash": "db5d0d2d6f127a37bdbe1e22336b7a7b",
+    "mtime": 1796094015.9213972,
+    "seen": 1796097256.163579,
+    "ast_hash": "9fac3ce3a068b7775244955f3672a95c",
     "semantic_hash": ""
   },
   "engine/foundation/include/poko/foundation/json.hpp": {
@@ -46080,27 +46080,27 @@
     "semantic_hash": ""
   },
   "studio/shared/ui_document/tests/unit/ui_document_test.cpp": {
-    "mtime": 1796033126.8391445,
-    "seen": 1796033656.1166792,
-    "ast_hash": "5fbe4dac2479428e65d0a67c9b60f92b",
+    "mtime": 1796101630.1003935,
+    "seen": 1796103218.1806035,
+    "ast_hash": "205a7d31b659a9d68380148142d6688e",
     "semantic_hash": ""
   },
   "studio/shared/ui_document/include/poko/studio/ui_layout.hpp": {
-    "mtime": 1796034128.8229394,
-    "seen": 1796034500.0510116,
-    "ast_hash": "da682bd2fcd780b5f7fca0269df69e4d",
+    "mtime": 1796093456.483338,
+    "seen": 1796097255.460414,
+    "ast_hash": "e86390573519499116f02456a22f7d7a",
     "semantic_hash": ""
   },
   "studio/shared/ui_document/src/ui_layout.cpp": {
-    "mtime": 1796034054.788691,
-    "seen": 1796034500.0519755,
-    "ast_hash": "f9e8e27fd718e988ed7f83d374e93bd9",
+    "mtime": 1796093456.483338,
+    "seen": 1796097255.4700024,
+    "ast_hash": "e5fce0357c7c9ed6fb835f3167e450d6",
     "semantic_hash": ""
   },
   "studio/shared/ui_document/tests/unit/ui_layout_test.cpp": {
-    "mtime": 1796034195.9445817,
-    "seen": 1796034500.052967,
-    "ast_hash": "d569dc6dce53d85bb88be84b62d065f1",
+    "mtime": 1796093518.8177707,
+    "seen": 1796097255.4764934,
+    "ast_hash": "a711943f6c49f40365c655d89a254a75",
     "semantic_hash": ""
   },
   "studio/shared/ui_document/include/poko/studio/ui_canvas.hpp": {
@@ -46134,9 +46134,435 @@
     "semantic_hash": ""
   },
   "studio/shared/ui_document/tests/unit/ui_editor_test.cpp": {
-    "mtime": 1796036066.8182888,
-    "seen": 1796036247.6338732,
-    "ast_hash": "9d7e24865948796013aeabc512e49e29",
+    "mtime": 1796099011.7376156,
+    "seen": 1796103218.1806104,
+    "ast_hash": "58b2d6e422fb7835ad1b96b3b80b60e0",
+    "semantic_hash": ""
+  },
+  "studio/shared/ui_document/include/poko/studio/ui_binding.hpp": {
+    "mtime": 1796036516.4272828,
+    "seen": 1796040095.6432245,
+    "ast_hash": "31785586be011bb1f89f49730024b55b",
+    "semantic_hash": ""
+  },
+  "studio/shared/ui_document/src/ui_binding.cpp": {
+    "mtime": 1796039956.86024,
+    "seen": 1796040095.6449409,
+    "ast_hash": "7d179007d7cfe8656daa7017c2aa96bc",
+    "semantic_hash": ""
+  },
+  "studio/shared/ui_document/tests/unit/ui_binding_test.cpp": {
+    "mtime": 1796036544.6549523,
+    "seen": 1796040095.6465933,
+    "ast_hash": "6a5049bc6438f6bbfadceeb76cfc305e",
+    "semantic_hash": ""
+  },
+  "studio/shared/ui_document/include/poko/studio/ui_a11y.hpp": {
+    "mtime": 1796078831.4951646,
+    "seen": 1796090184.4975028,
+    "ast_hash": "86157154c00c543971705988868cd64c",
+    "semantic_hash": ""
+  },
+  "studio/shared/ui_document/include/poko/studio/ui_binary.hpp": {
+    "mtime": 1796077026.5862896,
+    "seen": 1796090184.497515,
+    "ast_hash": "a13f1c468f2377f593a6a6a4909b273f",
+    "semantic_hash": ""
+  },
+  "studio/shared/ui_document/include/poko/studio/ui_events.hpp": {
+    "mtime": 1796039914.7821124,
+    "seen": 1796090184.5016844,
+    "ast_hash": "06dce8085508a4ced50652a410dd09d8",
+    "semantic_hash": ""
+  },
+  "studio/shared/ui_document/include/poko/studio/ui_hot_reload.hpp": {
+    "mtime": 1796078881.15545,
+    "seen": 1796090184.5016952,
+    "ast_hash": "02a854e74ba1bce095b40fe315edd359",
+    "semantic_hash": ""
+  },
+  "studio/shared/ui_document/include/poko/studio/ui_preview.hpp": {
+    "mtime": 1796040288.115463,
+    "seen": 1796090184.5017118,
+    "ast_hash": "70c5b8523407171ed5dad6fd4f067fcd",
+    "semantic_hash": ""
+  },
+  "studio/shared/ui_document/include/poko/studio/ui_rtl.hpp": {
+    "mtime": 1796080706.2961998,
+    "seen": 1796090184.501718,
+    "ast_hash": "b7cc9d0d42702f73c6a619428a53a900",
+    "semantic_hash": ""
+  },
+  "studio/shared/ui_document/include/poko/studio/ui_strings.hpp": {
+    "mtime": 1796076955.4016573,
+    "seen": 1796090184.501725,
+    "ast_hash": "26cb448f4a287c6e89241facd97bf628",
+    "semantic_hash": ""
+  },
+  "studio/shared/ui_document/include/poko/studio/ui_theme.hpp": {
+    "mtime": 1796078925.5897734,
+    "seen": 1796090184.5017316,
+    "ast_hash": "877a10311bfd6216f7aeb38a70412c6f",
+    "semantic_hash": ""
+  },
+  "studio/shared/ui_document/src/ui_a11y.cpp": {
+    "mtime": 1796078857.1229422,
+    "seen": 1796090184.501737,
+    "ast_hash": "b4530e23e36561dfc441005ec771bfac",
+    "semantic_hash": ""
+  },
+  "studio/shared/ui_document/src/ui_binary.cpp": {
+    "mtime": 1796098555.6493132,
+    "seen": 1796103218.1716251,
+    "ast_hash": "956c7d78205556274ca07563efe8c6f4",
+    "semantic_hash": ""
+  },
+  "studio/shared/ui_document/src/ui_events.cpp": {
+    "mtime": 1796039949.93185,
+    "seen": 1796090184.5067284,
+    "ast_hash": "19cc7168452b9bd8b1023d42ecea1a7d",
+    "semantic_hash": ""
+  },
+  "studio/shared/ui_document/src/ui_hot_reload.cpp": {
+    "mtime": 1796078885.088793,
+    "seen": 1796090184.5067449,
+    "ast_hash": "8b2982d6e55eea28919b86852e9a1d1a",
+    "semantic_hash": ""
+  },
+  "studio/shared/ui_document/src/ui_preview.cpp": {
+    "mtime": 1796040297.2447753,
+    "seen": 1796090184.5076237,
+    "ast_hash": "151e4136bc06d23e0076ff60e04d53a7",
+    "semantic_hash": ""
+  },
+  "studio/shared/ui_document/src/ui_rtl.cpp": {
+    "mtime": 1796078915.4015107,
+    "seen": 1796090184.507633,
+    "ast_hash": "9459a890d54dd5ded337f8458ed0f354",
+    "semantic_hash": ""
+  },
+  "studio/shared/ui_document/src/ui_strings.cpp": {
+    "mtime": 1796076969.7186978,
+    "seen": 1796090184.5076394,
+    "ast_hash": "bf24573af36e02b3233ca0fe706daa24",
+    "semantic_hash": ""
+  },
+  "studio/shared/ui_document/src/ui_theme.cpp": {
+    "mtime": 1796098562.9023154,
+    "seen": 1796103218.1793532,
+    "ast_hash": "10211c4851600defeeb3eb558109b1c9",
+    "semantic_hash": ""
+  },
+  "studio/shared/ui_document/tests/unit/ui_a11y_test.cpp": {
+    "mtime": 1796099981.883147,
+    "seen": 1796103218.17936,
+    "ast_hash": "4da92766d249cde225f0722c0654ca83",
+    "semantic_hash": ""
+  },
+  "studio/shared/ui_document/tests/unit/ui_binary_test.cpp": {
+    "mtime": 1796100653.7135642,
+    "seen": 1796103218.1793683,
+    "ast_hash": "ec1ef8b742442a03e0346d4427931b22",
+    "semantic_hash": ""
+  },
+  "studio/shared/ui_document/tests/unit/ui_events_test.cpp": {
+    "mtime": 1796040041.5554478,
+    "seen": 1796090184.511163,
+    "ast_hash": "880b50d9ffd8238d05822d334dae8463",
+    "semantic_hash": ""
+  },
+  "studio/shared/ui_document/tests/unit/ui_hot_reload_test.cpp": {
+    "mtime": 1796076980.353991,
+    "seen": 1796090184.5111744,
+    "ast_hash": "e5c07624619dd1d5eba0a5a9f4afd0f3",
+    "semantic_hash": ""
+  },
+  "studio/shared/ui_document/tests/unit/ui_preview_test.cpp": {
+    "mtime": 1796101611.4602234,
+    "seen": 1796103218.182193,
+    "ast_hash": "166028f98e5a541722152ee8fc87ccd0",
+    "semantic_hash": ""
+  },
+  "studio/shared/ui_document/tests/unit/ui_rtl_test.cpp": {
+    "mtime": 1796076964.1449373,
+    "seen": 1796090184.512323,
+    "ast_hash": "cebcc2fa72fc51730cf718a46f83378d",
+    "semantic_hash": ""
+  },
+  "studio/shared/ui_document/tests/unit/ui_strings_test.cpp": {
+    "mtime": 1796101611.4612224,
+    "seen": 1796103218.1825764,
+    "ast_hash": "61a12aa94ec898146d96db221336c97b",
+    "semantic_hash": ""
+  },
+  "studio/shared/ui_document/tests/unit/ui_theme_test.cpp": {
+    "mtime": 1796098616.0389738,
+    "seen": 1796103218.1825845,
+    "ast_hash": "769a28cc77d00adfb2fc2490e909e735",
+    "semantic_hash": ""
+  },
+  ".mlai/agents/8.md": {
+    "mtime": 1796075549.2260275,
+    "seen": 1796090185.2928698,
+    "ast_hash": "9d30fce9c8d32e7a96ec724f295367f7",
+    "semantic_hash": ""
+  },
+  ".mlai/agents/agent-1.md": {
+    "mtime": 1796075330.9020994,
+    "seen": 1796090185.2928789,
+    "ast_hash": "c350098c769ed9303cf11ced14efbe6a",
+    "semantic_hash": ""
+  },
+  ".mlai/agents/agent-10.md": {
+    "mtime": 1796075559.5919454,
+    "seen": 1796090185.2928839,
+    "ast_hash": "8c6a04451c98ded319aa693124461fc4",
+    "semantic_hash": ""
+  },
+  ".mlai/agents/agent-2.md": {
+    "mtime": 1796075420.772946,
+    "seen": 1796090185.29289,
+    "ast_hash": "d2b13e810d5bbeba8a3f207b7421c3ad",
+    "semantic_hash": ""
+  },
+  ".mlai/agents/agent-3.md": {
+    "mtime": 1796075515.3484704,
+    "seen": 1796090185.2928965,
+    "ast_hash": "8ee8e5f5ec31c951e04f4e1b57cb0d12",
+    "semantic_hash": ""
+  },
+  ".mlai/agents/agent-4.md": {
+    "mtime": 1796075521.1736042,
+    "seen": 1796090185.2929041,
+    "ast_hash": "cfee60f9f0168bb7a540e20036fb5d8b",
+    "semantic_hash": ""
+  },
+  ".mlai/agents/agent-5.md": {
+    "mtime": 1796075526.8410573,
+    "seen": 1796090185.2929113,
+    "ast_hash": "94b267ff90e24273f9702f3de5247221",
+    "semantic_hash": ""
+  },
+  ".mlai/agents/agent-6.md": {
+    "mtime": 1796075540.0976174,
+    "seen": 1796090185.2929158,
+    "ast_hash": "22c26390827cebbefc5f64c9bda9c78e",
+    "semantic_hash": ""
+  },
+  ".mlai/agents/agent-7.md": {
+    "mtime": 1796075545.0397656,
+    "seen": 1796090185.2929204,
+    "ast_hash": "bae3e307b60d6d3d0c705ad804f44de5",
+    "semantic_hash": ""
+  },
+  ".mlai/agents/agent-9.md": {
+    "mtime": 1796075554.5993762,
+    "seen": 1796090185.2929254,
+    "ast_hash": "e43ad6314970edab73ea91d3c814c723",
+    "semantic_hash": ""
+  },
+  "studio/shared/ui_document/include/poko/studio/ui_cues.hpp": {
+    "mtime": 1796092492.296841,
+    "seen": 1796097255.457791,
+    "ast_hash": "08a7f25affadd10284e28faf0482d737",
+    "semantic_hash": ""
+  },
+  "studio/shared/ui_document/include/poko/studio/ui_extract.hpp": {
+    "mtime": 1796091177.690953,
+    "seen": 1796097255.4595394,
+    "ast_hash": "04592e545a03f8e25d2ffc5dd1828642",
+    "semantic_hash": ""
+  },
+  "studio/shared/ui_document/include/poko/studio/ui_focus.hpp": {
+    "mtime": 1796091182.018943,
+    "seen": 1796097255.4595485,
+    "ast_hash": "e1e1f9278b13bded48aae728b107dce6",
+    "semantic_hash": ""
+  },
+  "studio/shared/ui_document/include/poko/studio/ui_font_fallback.hpp": {
+    "mtime": 1796092562.993089,
+    "seen": 1796097255.459555,
+    "ast_hash": "44f0fc380afadbe616dd4dfb9636d37a",
+    "semantic_hash": ""
+  },
+  "studio/shared/ui_document/include/poko/studio/ui_input_settings.hpp": {
+    "mtime": 1796092866.9947503,
+    "seen": 1796097255.460395,
+    "ast_hash": "c2796eff748abbadf37d36d0c171d7c1",
+    "semantic_hash": ""
+  },
+  "studio/shared/ui_document/include/poko/studio/ui_l10n.hpp": {
+    "mtime": 1796091117.4267063,
+    "seen": 1796097255.460402,
+    "ast_hash": "8c49cb48528b28cd546aad74c523703e",
+    "semantic_hash": ""
+  },
+  "studio/shared/ui_document/src/ui_cues.cpp": {
+    "mtime": 1796092271.0694253,
+    "seen": 1796097255.4671907,
+    "ast_hash": "c21dc29220fbee6881dcbb50b57bfc7e",
+    "semantic_hash": ""
+  },
+  "studio/shared/ui_document/src/ui_extract.cpp": {
+    "mtime": 1796091255.998907,
+    "seen": 1796097255.4692144,
+    "ast_hash": "2fa5f392db4fc82b17576071e7a678a6",
+    "semantic_hash": ""
+  },
+  "studio/shared/ui_document/src/ui_focus.cpp": {
+    "mtime": 1796091237.7683876,
+    "seen": 1796097255.4692237,
+    "ast_hash": "33951079cea79ab4c3161a7d770dcdb4",
+    "semantic_hash": ""
+  },
+  "studio/shared/ui_document/src/ui_font_fallback.cpp": {
+    "mtime": 1796092451.8712785,
+    "seen": 1796097255.4692304,
+    "ast_hash": "33470ab01ee6d295c7a277802ac9969b",
+    "semantic_hash": ""
+  },
+  "studio/shared/ui_document/src/ui_input_settings.cpp": {
+    "mtime": 1796092556.6828957,
+    "seen": 1796097255.4699857,
+    "ast_hash": "90414f056fc6e2490977e5a9cb06a735",
+    "semantic_hash": ""
+  },
+  "studio/shared/ui_document/src/ui_l10n.cpp": {
+    "mtime": 1796091122.8263283,
+    "seen": 1796097255.469993,
+    "ast_hash": "d9907dc7369c69b58f3e512e76d9478a",
+    "semantic_hash": ""
+  },
+  "studio/shared/ui_document/tests/unit/ui_cues_test.cpp": {
+    "mtime": 1796092415.5182824,
+    "seen": 1796097255.4741166,
+    "ast_hash": "f7b75bdca378d2818b8e4199d77fab5d",
+    "semantic_hash": ""
+  },
+  "studio/shared/ui_document/tests/unit/ui_extract_test.cpp": {
+    "mtime": 1796101665.2989304,
+    "seen": 1796103218.180986,
+    "ast_hash": "e42c425c9851365b4e43c861a3fbbbcc",
+    "semantic_hash": ""
+  },
+  "studio/shared/ui_document/tests/unit/ui_focus_test.cpp": {
+    "mtime": 1796100223.0522273,
+    "seen": 1796103218.180993,
+    "ast_hash": "d31b54070c18c378a648c09aa6ae1eec",
+    "semantic_hash": ""
+  },
+  "studio/shared/ui_document/tests/unit/ui_font_fallback_test.cpp": {
+    "mtime": 1796092504.2482922,
+    "seen": 1796097255.47592,
+    "ast_hash": "607e2c72707b8592c65743f948594fd6",
+    "semantic_hash": ""
+  },
+  "studio/shared/ui_document/tests/unit/ui_input_settings_test.cpp": {
+    "mtime": 1796100488.7697933,
+    "seen": 1796103218.181802,
+    "ast_hash": "f6979b68cdeda7bcb9a83731dfbb1e0b",
+    "semantic_hash": ""
+  },
+  "studio/shared/ui_document/tests/unit/ui_l10n_test.cpp": {
+    "mtime": 1796101665.2989304,
+    "seen": 1796103218.1818078,
+    "ast_hash": "9214546993b46136bf1af6ef364207d4",
+    "semantic_hash": ""
+  },
+  "PokoX-Obsidian/Architecture/Client Shell & Android.md": {
+    "mtime": 1796092631.3532314,
+    "seen": 1796097256.1600406,
+    "ast_hash": "0f6828da8bf6700f4be82fdec5f4b573",
+    "semantic_hash": ""
+  },
+  "PokoX-Obsidian/Architecture/Economy, Ledger & Exchange.md": {
+    "mtime": 1796092563.5776284,
+    "seen": 1796097256.1600502,
+    "ast_hash": "ea44ebfb90b9512f60ea827d6ad72e6e",
+    "semantic_hash": ""
+  },
+  "PokoX-Obsidian/Architecture/Engine Overview & Module Graph.md": {
+    "mtime": 1796092390.7118402,
+    "seen": 1796097256.160065,
+    "ast_hash": "0789a28d49d6a7103a8e59294fdfcc18",
+    "semantic_hash": ""
+  },
+  "PokoX-Obsidian/Architecture/Identity, Trust & Moderation.md": {
+    "mtime": 1796092563.576632,
+    "seen": 1796097256.160071,
+    "ast_hash": "01db63ac4c2c47237a1723b3aea1be38",
+    "semantic_hash": ""
+  },
+  "PokoX-Obsidian/Architecture/Legal, Privacy & Compliance.md": {
+    "mtime": 1796092631.3532314,
+    "seen": 1796097256.1600797,
+    "ast_hash": "fd76ac9b0ae8659de630ba111edc649b",
+    "semantic_hash": ""
+  },
+  "PokoX-Obsidian/Architecture/Matchmaker, Slots & Donated Servers.md": {
+    "mtime": 1796092490.018587,
+    "seen": 1796097256.1600878,
+    "ast_hash": "81a8985f782444cf912224857edde0d4",
+    "semantic_hash": ""
+  },
+  "PokoX-Obsidian/Architecture/Networking & Wire Protocol.md": {
+    "mtime": 1796092490.018587,
+    "seen": 1796097256.160102,
+    "ast_hash": "0536538dab1d210064a02db2645c899b",
+    "semantic_hash": ""
+  },
+  "PokoX-Obsidian/Architecture/Platform Services & Deployment Topology.md": {
+    "mtime": 1796092490.018587,
+    "seen": 1796097256.1601167,
+    "ast_hash": "3c9482539779939456f27e4e43fe9616",
+    "semantic_hash": ""
+  },
+  "PokoX-Obsidian/Architecture/Publishing & Word Versions.md": {
+    "mtime": 1796092563.576632,
+    "seen": 1796097256.1601226,
+    "ast_hash": "4a737086ac9e3772930bb4767964c518",
+    "semantic_hash": ""
+  },
+  "PokoX-Obsidian/Architecture/Spec Index (docs-plan).md": {
+    "mtime": 1796093821.856156,
+    "seen": 1796097256.160128,
+    "ast_hash": "e4c09c243d4eeb2a41f1e14d7668a601",
+    "semantic_hash": ""
+  },
+  "PokoX-Obsidian/Architecture/Studio UI Document System.md": {
+    "mtime": 1796094045.731824,
+    "seen": 1796097256.1601326,
+    "ast_hash": "3e3b897a099d04fee13663b082aeca28",
+    "semantic_hash": ""
+  },
+  "PokoX-Obsidian/Architecture/Work Queue, Gates & Status.md": {
+    "mtime": 1796092332.2475157,
+    "seen": 1796097256.160146,
+    "ast_hash": "38f4c55f864db8187b65e669faeb479a",
+    "semantic_hash": ""
+  },
+  "PokoX-Obsidian/Rules/Testing & Verification Rules.md": {
+    "mtime": 1796092695.7737663,
+    "seen": 1796097256.1627123,
+    "ast_hash": "a8971fb60ccc3bb0f1e6b634344acaad",
+    "semantic_hash": ""
+  },
+  "PokoX-Obsidian/Workflows/UI Authoring & Localization.md": {
+    "mtime": 1796092720.6556778,
+    "seen": 1796097256.1635864,
+    "ast_hash": "5da9b0e7d0fad87f821091d40a073ec2",
+    "semantic_hash": ""
+  },
+  "PokoX-Obsidian/Workflows/Vault Maintenance.md": {
+    "mtime": 1796094001.38433,
+    "seen": 1796097256.1635923,
+    "ast_hash": "ed3b32d36c097dab559373af12c8d3d0",
+    "semantic_hash": ""
+  },
+  "tools/testutils/poko_test_tempdir.py": {
+    "mtime": 1796102808.8847218,
+    "seen": 1796103218.1866512,
+    "ast_hash": "329d033294724270fd54f3e6eff9cd1b",
     "semantic_hash": ""
   },
   ".agents/skills/superpowers-main/tests/brainstorm-server/package-lock.json": {
