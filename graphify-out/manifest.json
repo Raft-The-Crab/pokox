@@ -486,9 +486,9 @@
     "semantic_hash": ""
   },
   "CMakeLists.txt": {
-    "mtime": 1796178337.669883,
-    "seen": 1796178699.4266875,
-    "ast_hash": "6dc80d5c06930dd213bb8ef6dbf30f38",
+    "mtime": 1796179042.037258,
+    "seen": 1796179358.4201007,
+    "ast_hash": "6b6a8975ce04aea35cbaffdb7361ae68",
     "semantic_hash": ""
   },
   "CODE_OF_CONDUCT.md": {
@@ -504,9 +504,9 @@
     "semantic_hash": ""
   },
   "README.md": {
-    "mtime": 1796178649.856861,
-    "seen": 1796178699.4420033,
-    "ast_hash": "981cc7a282cdd0a70dcc1af17dc7e826",
+    "mtime": 1796178779.9142773,
+    "seen": 1796179358.4360216,
+    "ast_hash": "04cedf6cc12a07c92fe6c61dca1cb40d",
     "semantic_hash": ""
   },
   "SECURITY.md": {
@@ -642,9 +642,9 @@
     "semantic_hash": ""
   },
   "docs/legal/Developer-Agreement.md": {
-    "mtime": 1796178665.667438,
-    "seen": 1796178699.4526553,
-    "ast_hash": "bc79b6de28b364378713630cb794d53b",
+    "mtime": 1796178841.4068968,
+    "seen": 1796179358.449882,
+    "ast_hash": "76991b78cb5347576b4c35b6ee14e987",
     "semantic_hash": ""
   },
   "docs/legal/EULA.md": {
@@ -666,9 +666,9 @@
     "semantic_hash": ""
   },
   "docs/legal/Privacy-Policy.md": {
-    "mtime": 1796178587.679986,
-    "seen": 1796178699.4526777,
-    "ast_hash": "5e8ec44664031fb56009dbb46538db3b",
+    "mtime": 1796178918.7888894,
+    "seen": 1796179358.4510758,
+    "ast_hash": "04354a8fc406d73abdf8b81b98316d95",
     "semantic_hash": ""
   },
   "docs/legal/ToS.md": {
@@ -678,9 +678,9 @@
     "semantic_hash": ""
   },
   "docs/legal/Vendor-DPA-Checklist.md": {
-    "mtime": 1796178669.894034,
-    "seen": 1796178699.4526894,
-    "ast_hash": "008b8165a3dfe60ebcf5e3f6b9ae97ff",
+    "mtime": 1796178927.2709303,
+    "seen": 1796179358.451471,
+    "ast_hash": "3a8e83a1439152c81c9298013a2ae48c",
     "semantic_hash": ""
   },
   "docs/legal/Virtual-Currency-and-Refund-Terms.md": {
@@ -2466,9 +2466,9 @@
     "semantic_hash": ""
   },
   "docs/eng-progress.md": {
-    "mtime": 1796178373.7293093,
-    "seen": 1796178699.444952,
-    "ast_hash": "03b1cc4290a5d9d4f74e940e2154f96f",
+    "mtime": 1796179066.4535851,
+    "seen": 1796179358.4397497,
+    "ast_hash": "c336d3318da1765f0a4cc48c4defd66a",
     "semantic_hash": ""
   },
   "docs/mute-progress.md": {
@@ -43830,9 +43830,9 @@
     "semantic_hash": ""
   },
   "server/identity/tests/unit/step_up_test.cpp": {
-    "mtime": 1796178361.4181783,
-    "seen": 1796178698.7377203,
-    "ast_hash": "cb52f8328f75d083803febd8a350a1e3",
+    "mtime": 1796179054.478309,
+    "seen": 1796179357.7911148,
+    "ast_hash": "59905123f0c1009d310968c312de5450",
     "semantic_hash": ""
   },
   "server/identity/tests/unit/velocity_test.cpp": {
@@ -46929,6 +46929,36 @@
     "mtime": 1796178412.051968,
     "seen": 1796178698.749971,
     "ast_hash": "efddfc069619166f601afe37fd9f20be",
+    "semantic_hash": ""
+  },
+  "server/mod/include/poko/mod/precision.hpp": {
+    "mtime": 1796179018.6408372,
+    "seen": 1796179357.8014538,
+    "ast_hash": "0dd3d9246b46ccce5940a5031340f7f0",
+    "semantic_hash": ""
+  },
+  "server/mod/src/precision.cpp": {
+    "mtime": 1796179032.7257948,
+    "seen": 1796179357.8041363,
+    "ast_hash": "bd34acfd371ca9e73a5f6b1ee775425a",
+    "semantic_hash": ""
+  },
+  ".well-known/security.txt": {
+    "mtime": 1796178679.926626,
+    "seen": 1796179358.4192436,
+    "ast_hash": "0cdd5e5aa48ead55b9f8375a80753148",
+    "semantic_hash": ""
+  },
+  "docs/legal/DPIA.md": {
+    "mtime": 1796178926.9685836,
+    "seen": 1796179358.4494503,
+    "ast_hash": "c9ec5306172e1d483b230d67b2d8d7bb",
+    "semantic_hash": ""
+  },
+  "docs/legal/Incident-Response-Runbook.md": {
+    "mtime": 1796178679.070523,
+    "seen": 1796179358.4502792,
+    "ast_hash": "f0a3bbde6df5371924e228d984239301",
     "semantic_hash": ""
   },
   ".agents/skills/superpowers-main/tests/brainstorm-server/package-lock.json": {
