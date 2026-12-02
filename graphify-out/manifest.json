@@ -486,9 +486,9 @@
     "semantic_hash": ""
   },
   "CMakeLists.txt": {
-    "mtime": 1796177446.4958203,
-    "seen": 1796177699.7301457,
-    "ast_hash": "b5f9aa1995fa36a6e22f6a52ef62e802",
+    "mtime": 1796178337.669883,
+    "seen": 1796178699.4266875,
+    "ast_hash": "6dc80d5c06930dd213bb8ef6dbf30f38",
     "semantic_hash": ""
   },
   "CODE_OF_CONDUCT.md": {
@@ -504,15 +504,15 @@
     "semantic_hash": ""
   },
   "README.md": {
-    "mtime": 1796160172.6353385,
-    "seen": 1796160442.367325,
-    "ast_hash": "ba50610669b813266388c20b1a839c00",
+    "mtime": 1796178649.856861,
+    "seen": 1796178699.4420033,
+    "ast_hash": "981cc7a282cdd0a70dcc1af17dc7e826",
     "semantic_hash": ""
   },
   "SECURITY.md": {
-    "mtime": 1795325294.0503592,
-    "seen": 1795326781.8752325,
-    "ast_hash": "0a0fb5a0cfb151183844bcacf8bb4be4",
+    "mtime": 1796178650.7068307,
+    "seen": 1796178699.442016,
+    "ast_hash": "bbd272e9bf6aa77d8dbfb4f55f53615c",
     "semantic_hash": ""
   },
   "backend/README.md": {
@@ -618,75 +618,75 @@
     "semantic_hash": ""
   },
   "docs/legal/Childrens-Privacy-Notice.md": {
-    "mtime": 1795325323.9347136,
-    "seen": 1795326781.8753915,
-    "ast_hash": "e5a3d167ed9cf004fdcdca3b000012f9",
+    "mtime": 1796178630.7168982,
+    "seen": 1796178699.4526334,
+    "ast_hash": "bc4e77162a660dc6fdea8de1f34e05e1",
     "semantic_hash": ""
   },
   "docs/legal/Community-Guidelines.md": {
-    "mtime": 1795325323.9561627,
-    "seen": 1795326781.8753946,
-    "ast_hash": "82d0d4c1562e7a7c2f4f4ea17262a73d",
+    "mtime": 1796178664.6496487,
+    "seen": 1796178699.4526403,
+    "ast_hash": "f57e527691273c150611edd585516530",
     "semantic_hash": ""
   },
   "docs/legal/DMCA-Policy.md": {
-    "mtime": 1795325324.018656,
-    "seen": 1795326781.8753974,
-    "ast_hash": "490aaed9924bd5873d02ba6d6b0aaa28",
+    "mtime": 1796178667.425706,
+    "seen": 1796178699.4526458,
+    "ast_hash": "b8a4ef82cd087b767f3676984e8b7950",
     "semantic_hash": ""
   },
   "docs/legal/Data-Map.md": {
-    "mtime": 1795325323.9788363,
-    "seen": 1795326781.8754005,
-    "ast_hash": "fb5e24b5f18be9c9150c7c00e45ee6b6",
+    "mtime": 1796178592.704708,
+    "seen": 1796178699.4526503,
+    "ast_hash": "9943377c7d1380fe2da3c615c0afe12f",
     "semantic_hash": ""
   },
   "docs/legal/Developer-Agreement.md": {
-    "mtime": 1796127826.3070369,
-    "seen": 1796129034.1708183,
-    "ast_hash": "4063b87394e1064f2ccce459c42247ff",
+    "mtime": 1796178665.667438,
+    "seen": 1796178699.4526553,
+    "ast_hash": "bc79b6de28b364378713630cb794d53b",
     "semantic_hash": ""
   },
   "docs/legal/EULA.md": {
-    "mtime": 1795325324.0377016,
-    "seen": 1795326781.8754063,
-    "ast_hash": "811b941a81f6a925e9fb99327f0e1c6f",
+    "mtime": 1796178669.0922854,
+    "seen": 1796178699.4526606,
+    "ast_hash": "7efa16ab23cea1ce02b1f234e3362d42",
     "semantic_hash": ""
   },
   "docs/legal/Marketplace-and-Exchange-Terms.md": {
-    "mtime": 1795325324.0550919,
-    "seen": 1795326781.8754091,
-    "ast_hash": "a4437555e3b741250cb4f3b0254ba6e5",
+    "mtime": 1796178616.0852048,
+    "seen": 1796178699.452667,
+    "ast_hash": "803832b29c1484bb73af6bb0ea830df7",
     "semantic_hash": ""
   },
   "docs/legal/Moderator-Code-of-Conduct.md": {
-    "mtime": 1795325324.0714417,
-    "seen": 1795326781.8754122,
-    "ast_hash": "1f5f3677bfce990160d315f460ba4273",
+    "mtime": 1796178619.5679371,
+    "seen": 1796178699.4526725,
+    "ast_hash": "dae752290fe3e35d6ee0b4978631052c",
     "semantic_hash": ""
   },
   "docs/legal/Privacy-Policy.md": {
-    "mtime": 1795325324.0871282,
-    "seen": 1795326781.8754153,
-    "ast_hash": "ebf30aea8f1464a3b6f2f5388f034531",
+    "mtime": 1796178587.679986,
+    "seen": 1796178699.4526777,
+    "ast_hash": "5e8ec44664031fb56009dbb46538db3b",
     "semantic_hash": ""
   },
   "docs/legal/ToS.md": {
-    "mtime": 1795325324.103757,
-    "seen": 1795326781.8754184,
-    "ast_hash": "88dfb60590d35bfee765997a52cdedc7",
+    "mtime": 1796178662.973942,
+    "seen": 1796178699.4526832,
+    "ast_hash": "ad32c3e18d1b9ece9c4d404e38d6ff97",
     "semantic_hash": ""
   },
   "docs/legal/Vendor-DPA-Checklist.md": {
-    "mtime": 1796123213.6979249,
-    "seen": 1796123298.2160208,
-    "ast_hash": "b9c14c063d1a55f1701a39bb70da9192",
+    "mtime": 1796178669.894034,
+    "seen": 1796178699.4526894,
+    "ast_hash": "008b8165a3dfe60ebcf5e3f6b9ae97ff",
     "semantic_hash": ""
   },
   "docs/legal/Virtual-Currency-and-Refund-Terms.md": {
-    "mtime": 1795325324.1381147,
-    "seen": 1795326781.8754241,
-    "ast_hash": "63833c430947f0e4fbb384225febe228",
+    "mtime": 1796178609.036046,
+    "seen": 1796178699.4526944,
+    "ast_hash": "55eaa0851e8f8c07168870fe363c5ab1",
     "semantic_hash": ""
   },
   "docs/plan/00-decision-log.md": {
@@ -2466,9 +2466,9 @@
     "semantic_hash": ""
   },
   "docs/eng-progress.md": {
-    "mtime": 1796177501.5084243,
-    "seen": 1796177699.7516205,
-    "ast_hash": "c2550f8c283cd2f64c6a517538af8fa4",
+    "mtime": 1796178373.7293093,
+    "seen": 1796178699.444952,
+    "ast_hash": "03b1cc4290a5d9d4f74e940e2154f96f",
     "semantic_hash": ""
   },
   "docs/mute-progress.md": {
@@ -43830,9 +43830,9 @@
     "semantic_hash": ""
   },
   "server/identity/tests/unit/step_up_test.cpp": {
-    "mtime": 1796177446.482721,
-    "seen": 1796177699.2209287,
-    "ast_hash": "57ad19906b6ebdd6cf42fbd5f67bd869",
+    "mtime": 1796178361.4181783,
+    "seen": 1796178698.7377203,
+    "ast_hash": "cb52f8328f75d083803febd8a350a1e3",
     "semantic_hash": ""
   },
   "server/identity/tests/unit/velocity_test.cpp": {
@@ -46917,6 +46917,18 @@
     "mtime": 1796177410.814128,
     "seen": 1796177699.233285,
     "ast_hash": "7edd5ece6969c9c38a3b5e6b39b061b4",
+    "semantic_hash": ""
+  },
+  "server/mod/include/poko/mod/appeal.hpp": {
+    "mtime": 1796178292.685199,
+    "seen": 1796178698.746561,
+    "ast_hash": "24f9c44c7c762b7836eba09e0ddb8b55",
+    "semantic_hash": ""
+  },
+  "server/mod/src/appeal.cpp": {
+    "mtime": 1796178412.051968,
+    "seen": 1796178698.749971,
+    "ast_hash": "efddfc069619166f601afe37fd9f20be",
     "semantic_hash": ""
   },
   ".agents/skills/superpowers-main/tests/brainstorm-server/package-lock.json": {
