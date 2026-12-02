@@ -486,9 +486,9 @@
     "semantic_hash": ""
   },
   "CMakeLists.txt": {
-    "mtime": 1796180171.122008,
-    "seen": 1796180559.698916,
-    "ast_hash": "36cab1f959313ac4d1abe46c7a432ca9",
+    "mtime": 1796182211.2559493,
+    "seen": 1796182257.4683053,
+    "ast_hash": "26e4e792a10417cd78999b1b7b5db122",
     "semantic_hash": ""
   },
   "CODE_OF_CONDUCT.md": {
@@ -2466,9 +2466,9 @@
     "semantic_hash": ""
   },
   "docs/eng-progress.md": {
-    "mtime": 1796180265.4085274,
-    "seen": 1796180559.726302,
-    "ast_hash": "3d93824a7b85179cbe94ce5cc11ec1bd",
+    "mtime": 1796182268.8510175,
+    "seen": 1796182570.5537302,
+    "ast_hash": "da0d9e425319932cfc7d0c10deeee9a2",
     "semantic_hash": ""
   },
   "docs/mute-progress.md": {
@@ -43830,9 +43830,9 @@
     "semantic_hash": ""
   },
   "server/identity/tests/unit/step_up_test.cpp": {
-    "mtime": 1796180186.8368666,
-    "seen": 1796180558.9218175,
-    "ast_hash": "dc66543fca38e50f9b04362ff63c5989",
+    "mtime": 1796182224.7920074,
+    "seen": 1796182256.7197971,
+    "ast_hash": "4e4f53ffd9b9b60c722ebb47199bfc91",
     "semantic_hash": ""
   },
   "server/identity/tests/unit/velocity_test.cpp": {
@@ -46920,15 +46920,15 @@
     "semantic_hash": ""
   },
   "server/mod/include/poko/mod/appeal.hpp": {
-    "mtime": 1796178292.685199,
-    "seen": 1796178698.746561,
-    "ast_hash": "24f9c44c7c762b7836eba09e0ddb8b55",
+    "mtime": 1796181152.4320993,
+    "seen": 1796181921.92022,
+    "ast_hash": "5b383e98e655aaf4161ca0138a0df857",
     "semantic_hash": ""
   },
   "server/mod/src/appeal.cpp": {
-    "mtime": 1796178412.051968,
-    "seen": 1796178698.749971,
-    "ast_hash": "efddfc069619166f601afe37fd9f20be",
+    "mtime": 1796181185.0488927,
+    "seen": 1796181921.924497,
+    "ast_hash": "e9c533d222abbcd6a760ca0122699818",
     "semantic_hash": ""
   },
   "server/mod/include/poko/mod/precision.hpp": {
@@ -46968,9 +46968,9 @@
     "semantic_hash": ""
   },
   "server/economy/include/poko/economy/ledger.hpp": {
-    "mtime": 1796179674.9883583,
-    "seen": 1796180558.91215,
-    "ast_hash": "766844364ac0586c087e7f5a86329ea1",
+    "mtime": 1796181124.9487092,
+    "seen": 1796181921.8965786,
+    "ast_hash": "1b357444248a3645967355520f78c228",
     "semantic_hash": ""
   },
   "server/economy/include/poko/economy/rate.hpp": {
@@ -46992,9 +46992,9 @@
     "semantic_hash": ""
   },
   "server/economy/src/ledger.cpp": {
-    "mtime": 1796179663.0339322,
-    "seen": 1796180558.9121773,
-    "ast_hash": "df9b2741dbf22ce1164094153e1cfcc6",
+    "mtime": 1796181113.533638,
+    "seen": 1796181921.8982086,
+    "ast_hash": "4f4d846c06f785d100fa6b4cd477c9aa",
     "semantic_hash": ""
   },
   "server/economy/src/rate.cpp": {
@@ -47007,6 +47007,78 @@
     "mtime": 1796180046.5366201,
     "seen": 1796180558.9121885,
     "ast_hash": "c7cf4c1aaa3719d3cec22819aa901f40",
+    "semantic_hash": ""
+  },
+  "server/economy/include/poko/economy/reversal.hpp": {
+    "mtime": 1796181113.5281055,
+    "seen": 1796181921.8971388,
+    "ast_hash": "f900c7b9449dbbea633349783d896db0",
+    "semantic_hash": ""
+  },
+  "server/economy/include/poko/economy/shares.hpp": {
+    "mtime": 1796181371.1643977,
+    "seen": 1796181921.897147,
+    "ast_hash": "047220bb59bcebab1ffa82bfce438762",
+    "semantic_hash": ""
+  },
+  "server/economy/src/reversal.cpp": {
+    "mtime": 1796181113.5281055,
+    "seen": 1796181921.8988397,
+    "ast_hash": "403acfb237ac169a1fb16297972dc83c",
+    "semantic_hash": ""
+  },
+  "server/economy/src/shares.cpp": {
+    "mtime": 1796181427.5070896,
+    "seen": 1796181921.8988473,
+    "ast_hash": "881e3ef0971c9645d6522c04f5f5928f",
+    "semantic_hash": ""
+  },
+  "server/identity/include/poko/identity/device_graph.hpp": {
+    "mtime": 1796181563.1281176,
+    "seen": 1796181921.9036334,
+    "ast_hash": "49e83c434838bee7cade03cf977c969c",
+    "semantic_hash": ""
+  },
+  "server/economy/include/poko/economy/curve.hpp": {
+    "mtime": 1796181684.7527187,
+    "seen": 1796182256.701355,
+    "ast_hash": "26a134e35c7d004b2b053d8de223c6e0",
+    "semantic_hash": ""
+  },
+  "server/economy/include/poko/economy/exchange.hpp": {
+    "mtime": 1796181862.6040964,
+    "seen": 1796182256.701365,
+    "ast_hash": "c17f6d90e0c085c9b38a40e59da296ff",
+    "semantic_hash": ""
+  },
+  "server/economy/src/exchange.cpp": {
+    "mtime": 1796181947.3142805,
+    "seen": 1796182256.7052422,
+    "ast_hash": "7cb45bf8b86890f9fe104fdb4de4734a",
+    "semantic_hash": ""
+  },
+  "server/economy/include/poko/economy/dividend.hpp": {
+    "mtime": 1796182194.425566,
+    "seen": 1796182569.6939726,
+    "ast_hash": "c2975a4a87c26ef10e318b9a032d7251",
+    "semantic_hash": ""
+  },
+  "server/economy/include/poko/economy/market.hpp": {
+    "mtime": 1796182017.1830986,
+    "seen": 1796182569.6963031,
+    "ast_hash": "417e583446be05ffb92b62c46f75165a",
+    "semantic_hash": ""
+  },
+  "server/economy/src/dividend.cpp": {
+    "mtime": 1796182194.425566,
+    "seen": 1796182569.6990538,
+    "ast_hash": "dd29e458b017a744c91253fca5cb16d6",
+    "semantic_hash": ""
+  },
+  "server/economy/src/market.cpp": {
+    "mtime": 1796182017.1830986,
+    "seen": 1796182569.7011209,
+    "ast_hash": "327e135969cd66b51f668ee09735f58e",
     "semantic_hash": ""
   },
   ".agents/skills/superpowers-main/tests/brainstorm-server/package-lock.json": {
