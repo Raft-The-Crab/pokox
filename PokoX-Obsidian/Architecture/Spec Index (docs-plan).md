@@ -6,7 +6,7 @@ Canonical specs. When a vault note and a spec disagree, the spec wins; when the 
 |---|---|---|
 | 00 | `00-decision-log.md` | Every settled decision and the rejected options — check before reopening a debate |
 | 01 | `01-roadmap-and-gates.md` | Nine phases and their exit gates; 2028 failure modes |
-| 02 | `02-work-queue.md` | Ordered waves, dependency-checked IDs, 17 gates, scaffold progress |
+| 02 | `02-work-queue.md` | Ordered waves, dependency-checked IDs, 18 gates, scaffold progress |
 | 03 | `03-architecture.md` | Platform topology, service assignments, free-tier limits |
 | 04 | `04-mute.md` | Mute language, stdlib, compiler, ISA, memory, determinism, traps, limits |
 | 05 | `05-pkb-validation.md` | `.pkB` validation contract, field bounds, `assert` rules |

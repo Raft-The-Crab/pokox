@@ -4,13 +4,13 @@ From `docs/plan/07-matchmaker-and-servers.md`. Vocabulary: **game** (published `
 
 ## Two server sources, one table
 
-Platform slots on HF #2 and donated/BYO slots appear in one slot table, differing by `source`. **20 CCU is the platform-slot cap only**; donated nodes add capacity on top; global CCU is uncapped.
+Platform slots on Edgegap and donated/BYO slots appear in one slot table, differing by `source`. **20 CCU is the platform-slot cap only**; donated nodes add capacity on top; global CCU is uncapped.
 
 ## Slot states
 
 `Cold → Waking → Ready → Full → Draining → Dead`.
 
-- Wake timeout **30 s**; drain **5 min**. `Waking` is the honest “wait for HF #2” state.
+- Wake timeout **90 s** (Edgegap's 60 s boot plus margin); drain **5 min**. `Waking` is the honest “wait for platform capacity” state.
 - If wake fails twice, the slot goes `Dead` and the player is offered donated/BYO capacity or a queued retry.
 
 ## Allocation
@@ -18,7 +18,7 @@ Platform slots on HF #2 and donated/BYO slots appear in one slot table, differin
 1. Authenticate; verify entitlement via Firebase token at the Worker.
 2. Rank candidates: `score = latencyWeight*rtt + loadPenalty*playerCount − affinityBonus`; party affinity applied.
 3. Filter Full, Dead, Draining and version-mismatched slots.
-4. Best `Ready` platform slot → donated/BYO if opted in → wake nearest `Cold` → queue.
+4. Best `Ready` donated/BYO slot if opted in → best `Ready` platform slot → wake nearest `Cold` → queue.
 5. Issue a **30-second HMAC ticket** (sessionId, slotId, nonce, version).
 6. Client connects directly to the slot endpoint with the chosen transport.
 

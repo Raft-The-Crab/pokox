@@ -5,13 +5,13 @@ From `docs/plan/03-architecture.md`. Rule: **one source of truth per fact**; any
 ## Topology
 
 ```
-Clients -> Cloudflare Workers -> Main server (HF #1)
+Clients -> Cloudflare Workers -> Platform backend/authority (HF Space)
                                   -> D1 / Aiven Postgres / R2 / Valkey
-Slot allocation -> HF #2 platform slots + donated community pool
+Slot allocation -> Edgegap platform slots + donated/BYO pool
 Game plane -> direct UDP / QUIC / uWS fallback to the slot
 ```
 
-Workers do token checks, rate limits, static routing and `.pkx` redirects; **they never carry per-tick traffic**. Game traffic goes directly to a slot (HF #2 or donated hardware).
+Workers do token checks, rate limits, static routing and `.pkx` redirects; **they never carry per-tick traffic**. Game traffic goes directly to a slot (Edgegap or donated hardware).
 
 ## Service assignments
 
@@ -40,7 +40,7 @@ Workers do token checks, rate limits, static routing and `.pkx` redirects; **the
 - The backend never holds engine state; the authority slot does.
 - Balances only in Postgres; redis/cache layers are reconstructible.
 - Release manifests in D1 are the pointer; bytes in R2 are immutable CID chunks.
-- If HF #2 capacity is unavailable, the player sees a queue or a donated/BYO slot — never an error (see [[Architecture/Matchmaker, Slots & Donated Servers]]).
+- If platform capacity is unavailable, the player sees a queue or a donated/BYO slot — never an error (see [[Architecture/Matchmaker, Slots & Donated Servers]]).
 
 ## Related
 

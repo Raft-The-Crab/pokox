@@ -1,6 +1,6 @@
 # Work Queue, Gates & Status
 
-`docs/plan/02-work-queue.md` is canonical: ordered waves with dependency-checked task IDs, and 17 hard gates (G1–G17). A gate that fails stops work; it is never waived. `docs/eng-progress.md` records what actually landed and how it was verified.
+`docs/plan/02-work-queue.md` is canonical: ordered waves with dependency-checked task IDs, and 18 hard gates (G1–G18). A gate that fails stops work; it is never waived. `docs/eng-progress.md` records what actually landed and how it was verified.
 
 ## Wave order
 
@@ -14,6 +14,7 @@
 | 6 | Safety and versions (PUB, MOD, VER, IDN security) | G12, G13 — stop if gates bypassed or audit altered |
 | 7 | Platforms and extras (EXC, LOC, ENG AAA, COM) | G14, G15 — stop if ledgers or fallback fail |
 | 8 | Slices and launch (game content) | G16, G17 — launch only if both pass |
+| 9 | Production readiness and adversarial hardening (PENT) | G18 — no production launch while any PENT row is open |
 
 ## Where the Studio UI work sits
 

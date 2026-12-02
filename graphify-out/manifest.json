@@ -204,9 +204,9 @@
     "semantic_hash": ""
   },
   "engine/render/tests/unit/frame_graph_test.cpp": {
-    "mtime": 1795325328.5132031,
-    "seen": 1795326781.8747416,
-    "ast_hash": "025c67d9e4aa862eb750cc7b1a1e46a1",
+    "mtime": 1796189848.6973114,
+    "seen": 1796190271.3294861,
+    "ast_hash": "324772a59fc9a9ff8c95c9313498aec2",
     "semantic_hash": ""
   },
   "engine/rhi/include/poko/rhi/debug/vulkan_diagnostics.hpp": {
@@ -696,15 +696,15 @@
     "semantic_hash": ""
   },
   "docs/plan/01-roadmap-and-gates.md": {
-    "mtime": 1796123447.4640691,
-    "seen": 1796129034.1854646,
-    "ast_hash": "941742f355b36825bd1ec8aed56d505c",
+    "mtime": 1796186734.2154613,
+    "seen": 1796188048.1381896,
+    "ast_hash": "2c86201d266eba54d73339fa9312d9a5",
     "semantic_hash": ""
   },
   "docs/plan/02-work-queue.md": {
-    "mtime": 1796122562.938415,
-    "seen": 1796123298.2207224,
-    "ast_hash": "2868a238bd04463fa7d97244a74be9cd",
+    "mtime": 1796189872.3990538,
+    "seen": 1796190271.9549427,
+    "ast_hash": "1e5f4ee839da149c90d5dafc89ba799d",
     "semantic_hash": ""
   },
   "docs/plan/03-architecture.md": {
@@ -2376,9 +2376,9 @@
     "semantic_hash": ""
   },
   "mute/src/semantic/ssa.cpp": {
-    "mtime": 1795566717.4227095,
-    "seen": 1795568435.9903677,
-    "ast_hash": "f3fbb3b325c34d5da1ef986bf410252a",
+    "mtime": 1796194066.1517787,
+    "seen": 1796198609.8044894,
+    "ast_hash": "e81da56c2b7aeee1b8e13bfc52f04b46",
     "semantic_hash": ""
   },
   "mute/tests/unit/ssa_test.cpp": {
@@ -2394,9 +2394,9 @@
     "semantic_hash": ""
   },
   "mute/src/semantic/emit.cpp": {
-    "mtime": 1795568032.9869614,
-    "seen": 1795568435.9903421,
-    "ast_hash": "bfa97bd4fd4599995887599b034fd7b9",
+    "mtime": 1796194066.1517787,
+    "seen": 1796198609.801916,
+    "ast_hash": "34d7998c1bd7b2f47ad3d45525402d19",
     "semantic_hash": ""
   },
   "mute/tests/unit/emit_test.cpp": {
@@ -2412,9 +2412,9 @@
     "semantic_hash": ""
   },
   "mute/src/semantic/lower.cpp": {
-    "mtime": 1795849915.2189412,
-    "seen": 1795850464.5837126,
-    "ast_hash": "f162fc13c80f27ed177c3e246062c2f1",
+    "mtime": 1796194049.9789667,
+    "seen": 1796198609.802852,
+    "ast_hash": "fe67d98fee0077b46d2429384fff8fcc",
     "semantic_hash": ""
   },
   "mute/tests/unit/lower_test.cpp": {
@@ -2466,9 +2466,9 @@
     "semantic_hash": ""
   },
   "docs/eng-progress.md": {
-    "mtime": 1796182268.8510175,
-    "seen": 1796182570.5537302,
-    "ast_hash": "da0d9e425319932cfc7d0c10deeee9a2",
+    "mtime": 1796189885.1759992,
+    "seen": 1796190271.936263,
+    "ast_hash": "21ab2af040d8b6c27b2d84c1e1c1deb3",
     "semantic_hash": ""
   },
   "docs/mute-progress.md": {
@@ -2568,9 +2568,9 @@
     "semantic_hash": ""
   },
   "mute/include/poko/mute/input_snapshot.hpp": {
-    "mtime": 1795574439.8922107,
-    "seen": 1795585695.1638854,
-    "ast_hash": "ebf736394bd628a4f12fdff817938ae3",
+    "mtime": 1796193702.528459,
+    "seen": 1796198609.7689397,
+    "ast_hash": "986996f769551adb75f3e85c67fb3341",
     "semantic_hash": ""
   },
   "mute/src/input/input_snapshot.cpp": {
@@ -2814,9 +2814,9 @@
     "semantic_hash": ""
   },
   "engine/physics/src/narrowphase.cpp": {
-    "mtime": 1795692295.644863,
-    "seen": 1795838133.392291,
-    "ast_hash": "33f028ff1d2b40d103d00a4f4bcc01c4",
+    "mtime": 1796193427.7629504,
+    "seen": 1796198609.641837,
+    "ast_hash": "97d4cac2d922027fd0a241080afd43ca",
     "semantic_hash": ""
   },
   "engine/physics/tests/unit/narrowphase_test.cpp": {
@@ -2832,15 +2832,15 @@
     "semantic_hash": ""
   },
   "engine/physics/src/solver.cpp": {
-    "mtime": 1795692295.6478605,
-    "seen": 1795838133.392998,
-    "ast_hash": "6290b7a27824d3435d90c2387d7376fb",
+    "mtime": 1796196212.560472,
+    "seen": 1796198609.6423697,
+    "ast_hash": "2f0e738a0f0b1ba8bcb86c97f6ef4589",
     "semantic_hash": ""
   },
   "engine/physics/tests/unit/solver_test.cpp": {
-    "mtime": 1795692295.6578732,
-    "seen": 1795838133.3940554,
-    "ast_hash": "f4070ba3862aa62075ac85bdb498c019",
+    "mtime": 1796196295.785249,
+    "seen": 1796198609.6439173,
+    "ast_hash": "934f10c9956ec1d61ab4f5523873d28c",
     "semantic_hash": ""
   },
   "engine/physics/tools/g2_replay_probe.cpp": {
@@ -4722,15 +4722,15 @@
     "semantic_hash": ""
   },
   "engine/physics/src/character_controller.cpp": {
-    "mtime": 1795692295.6406546,
-    "seen": 1795838133.3919442,
-    "ast_hash": "04d0c82a207ca71a125d1dcff752ad1a",
+    "mtime": 1796196566.094344,
+    "seen": 1796198609.6413248,
+    "ast_hash": "25dc5d1dd83df8fff1fb11a50e175d16",
     "semantic_hash": ""
   },
   "engine/physics/tests/unit/character_controller_test.cpp": {
-    "mtime": 1795666138.666142,
-    "seen": 1795668152.267664,
-    "ast_hash": "4c9d0c4bc9f82dccf02adfefc3c39b18",
+    "mtime": 1796197431.8252368,
+    "seen": 1796198609.6423821,
+    "ast_hash": "96d8304651100ace7ea7084d157c854e",
     "semantic_hash": ""
   },
   ".agents/skills/Map Pack/map-builder/SKILL.md": {
@@ -9624,33 +9624,33 @@
     "semantic_hash": ""
   },
   "engine/physics/include/poko/physics/soft_body.hpp": {
-    "mtime": 1795668433.387139,
-    "seen": 1795669017.3652105,
-    "ast_hash": "8c53e5ac7d0a6fbd72f784c3d5332bfe",
+    "mtime": 1796196005.4552815,
+    "seen": 1796198609.640268,
+    "ast_hash": "daee7610db25c7e0223c795e2bad3275",
     "semantic_hash": ""
   },
   "engine/physics/src/soft_body.cpp": {
-    "mtime": 1795668434.6609082,
-    "seen": 1795669017.3674917,
-    "ast_hash": "9bc54719714e84995b243aba7eaf6de1",
+    "mtime": 1796195979.6627378,
+    "seen": 1796198609.6423619,
+    "ast_hash": "832cfba350e9b350196d4cf78cbe7eef",
     "semantic_hash": ""
   },
   "engine/physics/src/visual_solver.cpp": {
-    "mtime": 1795692295.651021,
-    "seen": 1795838133.3930025,
-    "ast_hash": "35d8da4a86c123ba4acc43d9b6b8511c",
+    "mtime": 1796196295.785249,
+    "seen": 1796198609.6423752,
+    "ast_hash": "750af0f6d843f3398d240f4bcb50f6fe",
     "semantic_hash": ""
   },
   "engine/physics/tests/unit/soft_body_test.cpp": {
-    "mtime": 1795668487.787265,
-    "seen": 1795669017.368984,
-    "ast_hash": "66564fc43f82c7921e2f48177a548bca",
+    "mtime": 1796196089.6998851,
+    "seen": 1796198609.6439068,
+    "ast_hash": "09ea8d4a20a10c96d81c12ae7be88622",
     "semantic_hash": ""
   },
   "engine/physics/tests/unit/visual_solver_test.cpp": {
-    "mtime": 1795668487.008678,
-    "seen": 1795669017.3693807,
-    "ast_hash": "73ea68d516e5b029293b28b56ca1af4e",
+    "mtime": 1796196295.785249,
+    "seen": 1796198609.6439245,
+    "ast_hash": "53e8fd3f6064d1c5d1a06f7fc6544f57",
     "semantic_hash": ""
   },
   ".agents/skills/ForgeSkills-main/README.md": {
@@ -43680,9 +43680,9 @@
     "semantic_hash": ""
   },
   "server/authority/include/poko/authority/pkb_schema.hpp": {
-    "mtime": 1795777211.9210055,
-    "seen": 1795838133.5250816,
-    "ast_hash": "819ea9748f5b486ed7bbb84c8494d9ba",
+    "mtime": 1796184409.8850532,
+    "seen": 1796185312.805234,
+    "ast_hash": "e0f87ba9eced30db4ef5e51efa6cfa2e",
     "semantic_hash": ""
   },
   "server/authority/include/poko/authority/projection_gate.hpp": {
@@ -43692,9 +43692,9 @@
     "semantic_hash": ""
   },
   "server/authority/include/poko/authority/replay_ring.hpp": {
-    "mtime": 1795777211.9244182,
-    "seen": 1795838133.525094,
-    "ast_hash": "7a06de36abd272625bb77010727f75b4",
+    "mtime": 1796193602.4335568,
+    "seen": 1796198609.8844578,
+    "ast_hash": "30f2fc095442e8ef47e35f34e9e470f6",
     "semantic_hash": ""
   },
   "server/authority/include/poko/authority/rule_evaluator.hpp": {
@@ -43710,9 +43710,9 @@
     "semantic_hash": ""
   },
   "server/authority/tests/unit/pkb_schema_test.cpp": {
-    "mtime": 1795777211.9312828,
-    "seen": 1795838133.5251057,
-    "ast_hash": "8086ce826adbcdc62a93265c017cfdc1",
+    "mtime": 1796184462.0020325,
+    "seen": 1796185312.8088965,
+    "ast_hash": "0a218c795b0ba784023e7ddddde2fb9f",
     "semantic_hash": ""
   },
   "server/authority/tests/unit/projection_gate_test.cpp": {
@@ -43746,9 +43746,9 @@
     "semantic_hash": ""
   },
   "server/host/include/poko/host/host.hpp": {
-    "mtime": 1796030862.3463295,
-    "seen": 1796031288.254385,
-    "ast_hash": "9f715f62a2874f9adf0763490b3c0a9d",
+    "mtime": 1796194471.1648993,
+    "seen": 1796198609.9087908,
+    "ast_hash": "f87e324845cb5850ba7f6f6a4d1f2bc0",
     "semantic_hash": ""
   },
   "server/host/include/poko/host/ws_host.hpp": {
@@ -43758,9 +43758,9 @@
     "semantic_hash": ""
   },
   "server/host/main.cpp": {
-    "mtime": 1795929777.9573143,
-    "seen": 1795935069.2214725,
-    "ast_hash": "00c0702a9386e054b5c3f20b4cbe59fa",
+    "mtime": 1796194300.8649652,
+    "seen": 1796198609.9097123,
+    "ast_hash": "c164c5fc9421ad218c2b9735a51c1381",
     "semantic_hash": ""
   },
   "server/host/tests/unit/host_test.cpp": {
@@ -43794,9 +43794,9 @@
     "semantic_hash": ""
   },
   "server/identity/include/poko/identity/step_up.hpp": {
-    "mtime": 1795777211.9525664,
-    "seen": 1795838133.5251539,
-    "ast_hash": "43d937fdb35a5001b7333f979576c75f",
+    "mtime": 1796193767.7851646,
+    "seen": 1796198609.9160247,
+    "ast_hash": "031a711cd1026f73254e3624997584dc",
     "semantic_hash": ""
   },
   "server/identity/include/poko/identity/velocity.hpp": {
@@ -43830,9 +43830,9 @@
     "semantic_hash": ""
   },
   "server/identity/tests/unit/step_up_test.cpp": {
-    "mtime": 1796182224.7920074,
-    "seen": 1796182256.7197971,
-    "ast_hash": "4e4f53ffd9b9b60c722ebb47199bfc91",
+    "mtime": 1796187940.6528344,
+    "seen": 1796188047.0977962,
+    "ast_hash": "808f99ce9a9646c5b44d5e11d477994f",
     "semantic_hash": ""
   },
   "server/identity/tests/unit/velocity_test.cpp": {
@@ -43860,9 +43860,9 @@
     "semantic_hash": ""
   },
   "server/matchmaker/include/poko/matchmaker/match_queue.hpp": {
-    "mtime": 1795777211.979211,
-    "seen": 1795838133.5251899,
-    "ast_hash": "91599d771df5f5f420c6fea3162ee693",
+    "mtime": 1796194284.2531495,
+    "seen": 1796198609.921809,
+    "ast_hash": "f517c08f27af8a00719d8522af2cf7c5",
     "semantic_hash": ""
   },
   "server/matchmaker/include/poko/matchmaker/party_book.hpp": {
@@ -45348,9 +45348,9 @@
     "semantic_hash": ""
   },
   "mute/src/stdlib/stdlib_world.cpp": {
-    "mtime": 1795847397.765125,
-    "seen": 1795850464.5893028,
-    "ast_hash": "5b60e6e3388f8843f002c463be407131",
+    "mtime": 1796193702.528459,
+    "seen": 1796198609.8110158,
+    "ast_hash": "068eb3bfc42ee1c07daaf2005302b3be",
     "semantic_hash": ""
   },
   "mute/tests/unit/stdlib_world_test.cpp": {
@@ -46422,9 +46422,9 @@
     "semantic_hash": ""
   },
   "studio/shared/ui_document/src/ui_input_settings.cpp": {
-    "mtime": 1796092556.6828957,
-    "seen": 1796097255.4699857,
-    "ast_hash": "90414f056fc6e2490977e5a9cb06a735",
+    "mtime": 1796194376.6510265,
+    "seen": 1796198609.9942198,
+    "ast_hash": "a70f52a31561abca7aa9f1a3fb147752",
     "semantic_hash": ""
   },
   "studio/shared/ui_document/src/ui_l10n.cpp": {
@@ -46590,9 +46590,9 @@
     "semantic_hash": ""
   },
   "client/windows/update/manifest/src/manifest.cpp": {
-    "mtime": 1796110468.2773728,
-    "seen": 1796123297.5572817,
-    "ast_hash": "4d61fda9b323f7333dc98d4ed7e0a7fd",
+    "mtime": 1796194462.7590208,
+    "seen": 1796198609.5970223,
+    "ast_hash": "11314e4c48236014fe6ebb8713f03432",
     "semantic_hash": ""
   },
   "client/windows/update/manifest/tests/manifest_test.cpp": {
@@ -46602,15 +46602,15 @@
     "semantic_hash": ""
   },
   "mute/include/poko/mute/preflight.hpp": {
-    "mtime": 1796119351.3261247,
-    "seen": 1796123297.6707902,
-    "ast_hash": "34a10d3a8defe40827ea941506f8b854",
+    "mtime": 1796193702.5304518,
+    "seen": 1796198609.773276,
+    "ast_hash": "62ed45fb89e94a042d660474eca15021",
     "semantic_hash": ""
   },
   "mute/src/package/preflight.cpp": {
-    "mtime": 1796119351.3291178,
-    "seen": 1796123297.6841354,
-    "ast_hash": "18750eb845d903c9459b5bd0982e1db7",
+    "mtime": 1796193725.8822837,
+    "seen": 1796198609.794886,
+    "ast_hash": "b9b7467c3a14d5960e4368fddbf3e265",
     "semantic_hash": ""
   },
   "mute/tests/unit/preflight_test.cpp": {
@@ -46752,9 +46752,9 @@
     "semantic_hash": ""
   },
   "server/publishing/src/object_store.cpp": {
-    "mtime": 1796126297.1568027,
-    "seen": 1796129033.3393776,
-    "ast_hash": "98e5d5335c216db0dcac2b4d7a7179f4",
+    "mtime": 1796194376.6520276,
+    "seen": 1796198609.957994,
+    "ast_hash": "b14c0f5fa027395d19db5369b0af7064",
     "semantic_hash": ""
   },
   "server/publishing/tests/unit/object_store_test.cpp": {
@@ -47079,6 +47079,282 @@
     "mtime": 1796182017.1830986,
     "seen": 1796182569.7011209,
     "ast_hash": "327e135969cd66b51f668ee09735f58e",
+    "semantic_hash": ""
+  },
+  "server/economy/include/poko/economy/faucet.hpp": {
+    "mtime": 1796184525.6327605,
+    "seen": 1796185312.813955,
+    "ast_hash": "7b66ef583dc5a59a4d476004b3e7cca1",
+    "semantic_hash": ""
+  },
+  "server/economy/include/poko/economy/fraud.hpp": {
+    "mtime": 1796184669.4746642,
+    "seen": 1796185312.813966,
+    "ast_hash": "482db60cb6e237e1d3951d41922ab4d9",
+    "semantic_hash": ""
+  },
+  "server/economy/include/poko/economy/wash_trade.hpp": {
+    "mtime": 1796184866.3129404,
+    "seen": 1796185312.8196425,
+    "ast_hash": "2c01fc3fb147c74bd051112d2f280002",
+    "semantic_hash": ""
+  },
+  "engine/render/include/poko/render/feature_flags.hpp": {
+    "mtime": 1796186564.597116,
+    "seen": 1796188046.8350313,
+    "ast_hash": "15a6d6152dd64de875fd81676f2a997f",
+    "semantic_hash": ""
+  },
+  "server/identity/include/poko/identity/contributor.hpp": {
+    "mtime": 1796187908.3806794,
+    "seen": 1796188418.415354,
+    "ast_hash": "91d64bc67fd1f6a1a050748221aa8404",
+    "semantic_hash": ""
+  },
+  "engine/render/include/poko/render/shader_permutations.hpp": {
+    "mtime": 1796189722.4819613,
+    "seen": 1796190271.3209877,
+    "ast_hash": "7752074a57bd1bdff3b6b9d78d90932e",
+    "semantic_hash": ""
+  },
+  ".mlai/agents/agent-21.md": {
+    "mtime": 1796190467.0709412,
+    "seen": 1796198610.7952483,
+    "ast_hash": "e7daef6d41b15dabeb60633814eadebf",
+    "semantic_hash": ""
+  },
+  ".mlai/agents/agent-22.md": {
+    "mtime": 1796190471.1267457,
+    "seen": 1796198610.795256,
+    "ast_hash": "ff51e7d0e1eb32539a25ff0ad1c7c539",
+    "semantic_hash": ""
+  },
+  ".mlai/agents/agent-23.md": {
+    "mtime": 1796190475.841605,
+    "seen": 1796198610.7952616,
+    "ast_hash": "87ac34064873ff09225ea65173039f68",
+    "semantic_hash": ""
+  },
+  ".mlai/agents/agent-24.md": {
+    "mtime": 1796190480.5141747,
+    "seen": 1796198610.7952676,
+    "ast_hash": "beedbc133482a4d60fff595f14f1a480",
+    "semantic_hash": ""
+  },
+  ".mlai/agents/agent-25.md": {
+    "mtime": 1796190485.1524136,
+    "seen": 1796198610.7952738,
+    "ast_hash": "711beaedb5298c4af3ca9120a6532aff",
+    "semantic_hash": ""
+  },
+  ".mlai/agents/agent-26.md": {
+    "mtime": 1796190489.552981,
+    "seen": 1796198610.795279,
+    "ast_hash": "e5f573268d8be01e12a3ec9c06314943",
+    "semantic_hash": ""
+  },
+  ".mlai/agents/agent-27.md": {
+    "mtime": 1796190494.8276923,
+    "seen": 1796198610.7952838,
+    "ast_hash": "c61ff238c127bff840d1a39c2ddf2289",
+    "semantic_hash": ""
+  },
+  ".mlai/agents/agent-28.md": {
+    "mtime": 1796190500.176189,
+    "seen": 1796198610.7952895,
+    "ast_hash": "1710762f3e5ab26d3a353684b80ac31d",
+    "semantic_hash": ""
+  },
+  ".mlai/agents/agent-29.md": {
+    "mtime": 1796190503.9120574,
+    "seen": 1796198610.795295,
+    "ast_hash": "187c3826120d83454ba1b0065ea9fb25",
+    "semantic_hash": ""
+  },
+  ".mlai/agents/agent-30.md": {
+    "mtime": 1796190507.6013582,
+    "seen": 1796198610.7958138,
+    "ast_hash": "c59eda2aa5e6c8bc34d1131ba95eff62",
+    "semantic_hash": ""
+  },
+  ".mlai/agents/agent-31.md": {
+    "mtime": 1796190511.588793,
+    "seen": 1796198610.7958207,
+    "ast_hash": "63a28533ab750c142653d0dc2735e821",
+    "semantic_hash": ""
+  },
+  ".mlai/agents/agent-32.md": {
+    "mtime": 1796190516.2707515,
+    "seen": 1796198610.7958274,
+    "ast_hash": "51142f0d0843e33c518d6640327ed5f2",
+    "semantic_hash": ""
+  },
+  ".mlai/agents/agent-33.md": {
+    "mtime": 1796190520.9552722,
+    "seen": 1796198610.795833,
+    "ast_hash": "63fd9b35314a75829f464efe3e6edba3",
+    "semantic_hash": ""
+  },
+  ".mlai/agents/agent-34.md": {
+    "mtime": 1796190525.3406417,
+    "seen": 1796198610.7958384,
+    "ast_hash": "59a1e8edab219843bd9e8843449efa80",
+    "semantic_hash": ""
+  },
+  ".mlai/agents/agent-35.md": {
+    "mtime": 1796190531.151622,
+    "seen": 1796198610.7958438,
+    "ast_hash": "2bb9b19b598795dd00ac1ef6a34e3e1d",
+    "semantic_hash": ""
+  },
+  ".mlai/agents/agent-36.md": {
+    "mtime": 1796190547.0495918,
+    "seen": 1796198610.7958493,
+    "ast_hash": "3abad811f6463f3cbcd44733a71d2abb",
+    "semantic_hash": ""
+  },
+  ".mlai/agents/agent-37.md": {
+    "mtime": 1796190548.9956992,
+    "seen": 1796198610.7958562,
+    "ast_hash": "67d9842db3eae10cacb5d14fdaf2af5f",
+    "semantic_hash": ""
+  },
+  ".mlai/agents/agent-38.md": {
+    "mtime": 1796190551.1087787,
+    "seen": 1796198610.7958612,
+    "ast_hash": "0ab31b2f0f2c7f6683ff48f438f7e092",
+    "semantic_hash": ""
+  },
+  ".mlai/agents/agent-39.md": {
+    "mtime": 1796190552.6222327,
+    "seen": 1796198610.7958677,
+    "ast_hash": "fdc53b3c3913a134ae1a33cdac23b96e",
+    "semantic_hash": ""
+  },
+  ".mlai/agents/agent-40.md": {
+    "mtime": 1796190553.972465,
+    "seen": 1796198610.7963948,
+    "ast_hash": "45d5c4ec0b636b1ca4cbd372b6956758",
+    "semantic_hash": ""
+  },
+  ".mlai/agents/agent-41.md": {
+    "mtime": 1796190555.3854225,
+    "seen": 1796198610.7964015,
+    "ast_hash": "0a081a8d61efddf1130feb3d7efc4ee0",
+    "semantic_hash": ""
+  },
+  ".mlai/agents/agent-42.md": {
+    "mtime": 1796190557.0369058,
+    "seen": 1796198610.7964063,
+    "ast_hash": "beed02d5966fe24a342012e5601c765e",
+    "semantic_hash": ""
+  },
+  ".mlai/agents/agent-43.md": {
+    "mtime": 1796190559.559136,
+    "seen": 1796198610.7964113,
+    "ast_hash": "d77dc76b72f63e5b4a6c2789bc943349",
+    "semantic_hash": ""
+  },
+  ".mlai/agents/agent-44.md": {
+    "mtime": 1796190560.9360223,
+    "seen": 1796198610.7964182,
+    "ast_hash": "1adb2ae0475b95bd2b82d40d4746990d",
+    "semantic_hash": ""
+  },
+  ".mlai/agents/agent-45.md": {
+    "mtime": 1796190561.9507074,
+    "seen": 1796198610.7964242,
+    "ast_hash": "a8093e0cdf208e202a52511044b329e4",
+    "semantic_hash": ""
+  },
+  ".mlai/agents/agent-46.md": {
+    "mtime": 1796190564.8870027,
+    "seen": 1796198610.796429,
+    "ast_hash": "189652986e053f30182c05389ce24fbd",
+    "semantic_hash": ""
+  },
+  ".mlai/agents/agent-47.md": {
+    "mtime": 1796190566.7332547,
+    "seen": 1796198610.7964334,
+    "ast_hash": "d0ea8ee0720672a939e0df76326786e4",
+    "semantic_hash": ""
+  },
+  ".mlai/agents/agent-48.md": {
+    "mtime": 1796190568.6644747,
+    "seen": 1796198610.796441,
+    "ast_hash": "e7bf2a49f9aaa5764645d75ef3c92391",
+    "semantic_hash": ""
+  },
+  ".mlai/agents/agent-49.md": {
+    "mtime": 1796190570.8243468,
+    "seen": 1796198610.7964473,
+    "ast_hash": "285f3f572d1f003d9757e06df0514054",
+    "semantic_hash": ""
+  },
+  ".mlai/agents/agent-50.md": {
+    "mtime": 1796190571.9247246,
+    "seen": 1796198610.7969465,
+    "ast_hash": "47a3de773ef34aae7bceb5414b5defb6",
+    "semantic_hash": ""
+  },
+  ".mlai/agents/agent-51.md": {
+    "mtime": 1796190574.1593094,
+    "seen": 1796198610.7969542,
+    "ast_hash": "77f05e2d85fe8475d662b5816f5f9f04",
+    "semantic_hash": ""
+  },
+  ".mlai/agents/agent-52.md": {
+    "mtime": 1796190575.5841596,
+    "seen": 1796198610.7969592,
+    "ast_hash": "baa579d05877bf0e87260e8107e7d4fe",
+    "semantic_hash": ""
+  },
+  ".mlai/agents/agent-53.md": {
+    "mtime": 1796190577.1996381,
+    "seen": 1796198610.7969642,
+    "ast_hash": "5d1c123f3da44f8ed56230ee544e0fbf",
+    "semantic_hash": ""
+  },
+  ".mlai/agents/agent-54.md": {
+    "mtime": 1796190578.4137385,
+    "seen": 1796198610.7969697,
+    "ast_hash": "0e4898077225ac49233d321990e31a3d",
+    "semantic_hash": ""
+  },
+  ".mlai/agents/agent-55.md": {
+    "mtime": 1796190579.3269753,
+    "seen": 1796198610.7969756,
+    "ast_hash": "4d6a7e96b0688484b0e0e08179a2320e",
+    "semantic_hash": ""
+  },
+  ".mlai/agents/agent-56.md": {
+    "mtime": 1796190580.4598508,
+    "seen": 1796198610.7969825,
+    "ast_hash": "e133262fa4a381595e71d9a46e4e891a",
+    "semantic_hash": ""
+  },
+  ".mlai/agents/agent-57.md": {
+    "mtime": 1796190581.3343823,
+    "seen": 1796198610.7969873,
+    "ast_hash": "96f331aeafdbcd90e87614e68a423fb1",
+    "semantic_hash": ""
+  },
+  ".mlai/agents/agent-58.md": {
+    "mtime": 1796190582.1910808,
+    "seen": 1796198610.7969925,
+    "ast_hash": "a06c524e21b48403b494bfcdfd476c3e",
+    "semantic_hash": ""
+  },
+  ".mlai/agents/agent-59.md": {
+    "mtime": 1796190586.0625148,
+    "seen": 1796198610.796999,
+    "ast_hash": "c3f7695dd7222daa292403b37b413f6a",
+    "semantic_hash": ""
+  },
+  ".mlai/agents/agent-60.md": {
+    "mtime": 1796190588.2102578,
+    "seen": 1796198610.7974868,
+    "ast_hash": "4603c206f285ad2e35bd7a0267f49e0d",
     "semantic_hash": ""
   },
   ".agents/skills/superpowers-main/tests/brainstorm-server/package-lock.json": {
