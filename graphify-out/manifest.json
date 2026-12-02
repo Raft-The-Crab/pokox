@@ -2466,9 +2466,9 @@
     "semantic_hash": ""
   },
   "docs/eng-progress.md": {
-    "mtime": 1796175537.6520283,
-    "seen": 1796175809.141419,
-    "ast_hash": "cf5f752b96b944c8e7e4bb680c63da15",
+    "mtime": 1796176099.6327236,
+    "seen": 1796176338.3047926,
+    "ast_hash": "83434ac5f1750aa6c245496fdef39c5c",
     "semantic_hash": ""
   },
   "docs/mute-progress.md": {
@@ -43830,9 +43830,9 @@
     "semantic_hash": ""
   },
   "server/identity/tests/unit/step_up_test.cpp": {
-    "mtime": 1796175482.8908513,
-    "seen": 1796175808.1499002,
-    "ast_hash": "0f2f186bc2869b894ced1834ae7e4fb5",
+    "mtime": 1796176060.0329084,
+    "seen": 1796176337.2262518,
+    "ast_hash": "b8585be301c8dcf8d0fd128cff069b54",
     "semantic_hash": ""
   },
   "server/identity/tests/unit/velocity_test.cpp": {
@@ -46884,15 +46884,15 @@
     "semantic_hash": ""
   },
   "server/mod/include/poko/mod/case_book.hpp": {
-    "mtime": 1796175507.5183835,
-    "seen": 1796175808.1623013,
-    "ast_hash": "90db3788012306df13e8fc3f8a349482",
+    "mtime": 1796176040.541258,
+    "seen": 1796176337.2401917,
+    "ast_hash": "8de869474be0fb04444995e4d8e8b312",
     "semantic_hash": ""
   },
   "server/mod/src/case_book.cpp": {
-    "mtime": 1796175507.5183835,
-    "seen": 1796175808.1640112,
-    "ast_hash": "8f178b1d4db535e0a296302d3ff86047",
+    "mtime": 1796176052.4051757,
+    "seen": 1796176337.2418356,
+    "ast_hash": "61a737b112be9c85062802f94fc5dc44",
     "semantic_hash": ""
   },
   ".agents/skills/superpowers-main/tests/brainstorm-server/package-lock.json": {
