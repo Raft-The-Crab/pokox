@@ -486,9 +486,9 @@
     "semantic_hash": ""
   },
   "CMakeLists.txt": {
-    "mtime": 1796167075.7950919,
-    "seen": 1796167716.3652966,
-    "ast_hash": "7ba583b5277d369105c8089fff9c0ee0",
+    "mtime": 1796168467.7474906,
+    "seen": 1796168843.6861086,
+    "ast_hash": "c38c7abe0f1fb1750f887f2548628015",
     "semantic_hash": ""
   },
   "CODE_OF_CONDUCT.md": {
@@ -2466,9 +2466,9 @@
     "semantic_hash": ""
   },
   "docs/eng-progress.md": {
-    "mtime": 1796167492.064589,
-    "seen": 1796167716.3864071,
-    "ast_hash": "c5afea2a69df67ae337b7eb3acbac254",
+    "mtime": 1796168581.7621305,
+    "seen": 1796168843.7220285,
+    "ast_hash": "9888dafda406ad1f94f7e8c7350e98a3",
     "semantic_hash": ""
   },
   "docs/mute-progress.md": {
@@ -43830,9 +43830,9 @@
     "semantic_hash": ""
   },
   "server/identity/tests/unit/step_up_test.cpp": {
-    "mtime": 1795777211.9656672,
-    "seen": 1795838133.5251732,
-    "ast_hash": "45de2ea1e35fdbfb2073c8845156b3f1",
+    "mtime": 1796168507.2663956,
+    "seen": 1796168842.861477,
+    "ast_hash": "36a7da874de379795648cfe53f488f34",
     "semantic_hash": ""
   },
   "server/identity/tests/unit/velocity_test.cpp": {
@@ -46857,6 +46857,18 @@
     "mtime": 1796166861.9352639,
     "seen": 1796167715.8370638,
     "ast_hash": "ec3ca620896a6fb57f32e4cc17e074f7",
+    "semantic_hash": ""
+  },
+  "server/mod/include/poko/mod/hash_key.hpp": {
+    "mtime": 1796168435.4696915,
+    "seen": 1796168842.8700328,
+    "ast_hash": "aebf8b60068621137e63e5334ecc567e",
+    "semantic_hash": ""
+  },
+  "server/mod/src/hash_key.cpp": {
+    "mtime": 1796168446.4980514,
+    "seen": 1796168842.8700428,
+    "ast_hash": "0e640e7be0eaf1035d82b3aaf79e71cf",
     "semantic_hash": ""
   },
   ".agents/skills/superpowers-main/tests/brainstorm-server/package-lock.json": {
