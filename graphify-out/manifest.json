@@ -18,9 +18,9 @@
     "semantic_hash": ""
   },
   ".github/workflows/ci.yml": {
-    "mtime": 1795429932.5304446,
-    "seen": 1795433082.8993518,
-    "ast_hash": "b7922a696c3bdd42d12b761ce2ee5112",
+    "mtime": 1796301037.70799,
+    "seen": 1796301742.2598672,
+    "ast_hash": "8bf7c0ae2f51bc6e552de1c3f5d158af",
     "semantic_hash": ""
   },
   "backend/storage/d1/tests/integration/test_word_reservations.py": {
@@ -702,9 +702,9 @@
     "semantic_hash": ""
   },
   "docs/plan/02-work-queue.md": {
-    "mtime": 1796189872.3990538,
-    "seen": 1796190271.9549427,
-    "ast_hash": "1e5f4ee839da149c90d5dafc89ba799d",
+    "mtime": 1796330252.504013,
+    "seen": 1796330646.2860188,
+    "ast_hash": "f3a538a1ecb8d5897880e4eec80b00dc",
     "semantic_hash": ""
   },
   "docs/plan/03-architecture.md": {
@@ -2466,9 +2466,9 @@
     "semantic_hash": ""
   },
   "docs/eng-progress.md": {
-    "mtime": 1796189885.1759992,
-    "seen": 1796190271.936263,
-    "ast_hash": "21ab2af040d8b6c27b2d84c1e1c1deb3",
+    "mtime": 1796330252.506104,
+    "seen": 1796330646.2496195,
+    "ast_hash": "40a9a974e30027a83cc0f361454d63bd",
     "semantic_hash": ""
   },
   "docs/mute-progress.md": {
@@ -43830,9 +43830,9 @@
     "semantic_hash": ""
   },
   "server/identity/tests/unit/step_up_test.cpp": {
-    "mtime": 1796187940.6528344,
-    "seen": 1796188047.0977962,
-    "ast_hash": "808f99ce9a9646c5b44d5e11d477994f",
+    "mtime": 1796330137.3941727,
+    "seen": 1796330645.3195992,
+    "ast_hash": "7f98064c7991b6191c9487ca1f41ba5d",
     "semantic_hash": ""
   },
   "server/identity/tests/unit/velocity_test.cpp": {
@@ -45390,9 +45390,9 @@
     "semantic_hash": ""
   },
   "engine/platform/src/vfs.cpp": {
-    "mtime": 1796293876.3050444,
-    "seen": 1796294450.749255,
-    "ast_hash": "29bd4d0e114509c94a6e591c1b245bcc",
+    "mtime": 1796301012.3335092,
+    "seen": 1796301742.3579752,
+    "ast_hash": "4cfdf99ef32ba4f0462f27ff7cad77cb",
     "semantic_hash": ""
   },
   "engine/platform/tests/unit/vfs_test.cpp": {
@@ -47106,9 +47106,9 @@
     "semantic_hash": ""
   },
   "server/identity/include/poko/identity/contributor.hpp": {
-    "mtime": 1796187908.3806794,
-    "seen": 1796188418.415354,
-    "ast_hash": "91d64bc67fd1f6a1a050748221aa8404",
+    "mtime": 1796302307.740075,
+    "seen": 1796330645.3117464,
+    "ast_hash": "79d5052c3887e018ba79c8f5165196a5",
     "semantic_hash": ""
   },
   "engine/render/include/poko/render/shader_permutations.hpp": {
@@ -47447,12 +47447,6 @@
     "ast_hash": "3a22423dabeb0e833226828f6aa49907",
     "semantic_hash": ""
   },
-  "tools/discord/provision.py": {
-    "mtime": 1796295098.549651,
-    "seen": 1796297564.8389733,
-    "ast_hash": "e73f4d16b341d7d8df6798a13d4ea343",
-    "semantic_hash": ""
-  },
   "docs/legal/Contributor-CLA.md": {
     "mtime": 1796293913.5905232,
     "seen": 1796294451.505417,
@@ -47481,6 +47475,24 @@
     "mtime": 1796297199.4172003,
     "seen": 1796297564.8389912,
     "ast_hash": "408777e6b4982f8dcfedd958651d25cf",
+    "semantic_hash": ""
+  },
+  "server/identity/include/poko/identity/cla_dco.hpp": {
+    "mtime": 1796300720.2527742,
+    "seen": 1796301742.562973,
+    "ast_hash": "bc1377b17309ff1c788ca32f5fd3c082",
+    "semantic_hash": ""
+  },
+  "tools/graphify/fix_report.py": {
+    "mtime": 1796297395.867164,
+    "seen": 1796301742.6478853,
+    "ast_hash": "64661d721b1a16794425556ddb623099",
+    "semantic_hash": ""
+  },
+  "server/identity/include/poko/identity/onboarding.hpp": {
+    "mtime": 1796330137.3921788,
+    "seen": 1796330645.3132026,
+    "ast_hash": "bb389f9fbffed8fb9adbd92c1e401616",
     "semantic_hash": ""
   },
   ".agents/skills/superpowers-main/tests/brainstorm-server/package-lock.json": {
