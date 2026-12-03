@@ -486,8 +486,8 @@
     "semantic_hash": ""
   },
   "CMakeLists.txt": {
-    "mtime": 1796182211.2559493,
-    "seen": 1796182257.4683053,
+    "mtime": 1796331393.8256176,
+    "seen": 1796331863.5445573,
     "ast_hash": "26e4e792a10417cd78999b1b7b5db122",
     "semantic_hash": ""
   },
@@ -702,9 +702,9 @@
     "semantic_hash": ""
   },
   "docs/plan/02-work-queue.md": {
-    "mtime": 1796330252.504013,
-    "seen": 1796330646.2860188,
-    "ast_hash": "f3a538a1ecb8d5897880e4eec80b00dc",
+    "mtime": 1796331655.388039,
+    "seen": 1796331863.583363,
+    "ast_hash": "5a961996ad7627ab1517747427aa4287",
     "semantic_hash": ""
   },
   "docs/plan/03-architecture.md": {
@@ -2466,9 +2466,9 @@
     "semantic_hash": ""
   },
   "docs/eng-progress.md": {
-    "mtime": 1796330252.506104,
-    "seen": 1796330646.2496195,
-    "ast_hash": "40a9a974e30027a83cc0f361454d63bd",
+    "mtime": 1796331664.45125,
+    "seen": 1796331863.5629442,
+    "ast_hash": "c797ded3b53776904ef73cc9bdb8183f",
     "semantic_hash": ""
   },
   "docs/mute-progress.md": {
@@ -43854,9 +43854,9 @@
     "semantic_hash": ""
   },
   "server/matchmaker/include/poko/matchmaker/byo_registration.hpp": {
-    "mtime": 1795777211.9773915,
-    "seen": 1795838133.5251858,
-    "ast_hash": "f00c8edc22673910775a375ee4811889",
+    "mtime": 1796331585.8216908,
+    "seen": 1796331863.1009421,
+    "ast_hash": "60fbd6f67851da3da86401a60674ad0b",
     "semantic_hash": ""
   },
   "server/matchmaker/include/poko/matchmaker/match_queue.hpp": {
@@ -43896,9 +43896,9 @@
     "semantic_hash": ""
   },
   "server/matchmaker/tests/unit/byo_registration_test.cpp": {
-    "mtime": 1795777211.9912066,
-    "seen": 1795838133.5252082,
-    "ast_hash": "2f61bb79b1aec7c9663769f519c9a1ab",
+    "mtime": 1796331585.8236907,
+    "seen": 1796331863.10324,
+    "ast_hash": "a891a8a239817628ec72516b392f7c53",
     "semantic_hash": ""
   },
   "server/matchmaker/tests/unit/match_queue_test.cpp": {
@@ -47493,6 +47493,12 @@
     "mtime": 1796330137.3921788,
     "seen": 1796330645.3132026,
     "ast_hash": "bb389f9fbffed8fb9adbd92c1e401616",
+    "semantic_hash": ""
+  },
+  "server/matchmaker/include/poko/matchmaker/donor_staging.hpp": {
+    "mtime": 1796331485.6078362,
+    "seen": 1796331863.10095,
+    "ast_hash": "ce9f07eff5611447e1f9675aea26c951",
     "semantic_hash": ""
   },
   ".agents/skills/superpowers-main/tests/brainstorm-server/package-lock.json": {
