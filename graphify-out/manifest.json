@@ -630,9 +630,9 @@
     "semantic_hash": ""
   },
   "docs/legal/DMCA-Policy.md": {
-    "mtime": 1796383053.5359235,
-    "seen": 1796383382.6523502,
-    "ast_hash": "ecff4b6b114eb5c88d939d0c6cda9aba",
+    "mtime": 1796384845.3378117,
+    "seen": 1796385329.6066225,
+    "ast_hash": "7e26af5276c5445fd3dbdfe4065ab2b2",
     "semantic_hash": ""
   },
   "docs/legal/Data-Map.md": {
@@ -702,9 +702,9 @@
     "semantic_hash": ""
   },
   "docs/plan/02-work-queue.md": {
-    "mtime": 1796383067.4052417,
-    "seen": 1796383382.6598334,
-    "ast_hash": "3c6829785c51a15607256e2311e50ed4",
+    "mtime": 1796384921.1047218,
+    "seen": 1796385329.614731,
+    "ast_hash": "257a3665967f7af04d38ac70741fc32f",
     "semantic_hash": ""
   },
   "docs/plan/03-architecture.md": {
@@ -2466,9 +2466,9 @@
     "semantic_hash": ""
   },
   "docs/eng-progress.md": {
-    "mtime": 1796383077.7399976,
-    "seen": 1796383382.6465967,
-    "ast_hash": "7394da56aac83f645452f12bd9a4411c",
+    "mtime": 1796384962.4103374,
+    "seen": 1796385329.5983136,
+    "ast_hash": "a59db1df5b8998f358fd1a54bd518875",
     "semantic_hash": ""
   },
   "docs/mute-progress.md": {
@@ -47430,9 +47430,9 @@
     "semantic_hash": ""
   },
   "backend/workers/publishing/tests/test_takedown_gate.py": {
-    "mtime": 1796382968.5173564,
-    "seen": 1796383382.2345836,
-    "ast_hash": "9e59267b5d8b798bb203a66076adf569",
+    "mtime": 1796384896.0378778,
+    "seen": 1796385328.943867,
+    "ast_hash": "d6178083144913e4f4f75b331363a652",
     "semantic_hash": ""
   },
   "backend/workers/telemetry/src/telemetry_gate.py": {
@@ -47460,9 +47460,9 @@
     "semantic_hash": ""
   },
   "docs/legal/README.md": {
-    "mtime": 1796383053.5369434,
-    "seen": 1796383382.654527,
-    "ast_hash": "49886a50b05688ffc1549c5a081cfee1",
+    "mtime": 1796384921.1016648,
+    "seen": 1796385329.6091352,
+    "ast_hash": "b4b681b5e263037104da9bf98960378f",
     "semantic_hash": ""
   },
   "docs/legal/Transparency-Report-Template.md": {
@@ -47520,27 +47520,27 @@
     "semantic_hash": ""
   },
   "design/pokox-client-figma/code.js": {
-    "mtime": 1796376318.6402452,
-    "seen": 1796382784.4059217,
+    "mtime": 1796383705.275099,
+    "seen": 1796385328.9671175,
     "ast_hash": "9e06bb418cc4ea6e7bf7e93796e5b543",
     "semantic_hash": ""
   },
   "design/pokox-client-figma/manifest.json": {
-    "mtime": 1796375702.795505,
-    "seen": 1796382784.4059253,
+    "mtime": 1796383705.2806323,
+    "seen": 1796385328.9671247,
     "ast_hash": "d71cd695a43702aa5bbe3038fccbaf29",
     "semantic_hash": ""
   },
   "backend/workers/publishing/src/dmca_agent.py": {
-    "mtime": 1796382923.935321,
-    "seen": 1796383382.2339137,
-    "ast_hash": "3675769081c8f35f9686f9c80b3c1d19",
+    "mtime": 1796384879.2253745,
+    "seen": 1796385328.9428515,
+    "ast_hash": "49525f4ac007a4abd3798168d91b758a",
     "semantic_hash": ""
   },
   "docs/legal/dmca-agent-registration.json": {
-    "mtime": 1796382901.9147718,
-    "seen": 1796383382.2484248,
-    "ast_hash": "90cf811e3c6e4404a1b77bb1f86354f4",
+    "mtime": 1796384845.3367052,
+    "seen": 1796385328.9671319,
+    "ast_hash": "6463e871d302dda7bda9ade4448d51c0",
     "semantic_hash": ""
   },
   ".agents/skills/superpowers-main/tests/brainstorm-server/package-lock.json": {
