@@ -630,9 +630,9 @@
     "semantic_hash": ""
   },
   "docs/legal/DMCA-Policy.md": {
-    "mtime": 1796293790.7605033,
-    "seen": 1796294451.5054245,
-    "ast_hash": "4f980ae5433f9ef5b2c17e5643d87ec6",
+    "mtime": 1796383053.5359235,
+    "seen": 1796383382.6523502,
+    "ast_hash": "ecff4b6b114eb5c88d939d0c6cda9aba",
     "semantic_hash": ""
   },
   "docs/legal/Data-Map.md": {
@@ -702,9 +702,9 @@
     "semantic_hash": ""
   },
   "docs/plan/02-work-queue.md": {
-    "mtime": 1796366339.3330176,
-    "seen": 1796366725.2912188,
-    "ast_hash": "d7fa19cac126d115eab1faf89314b8c4",
+    "mtime": 1796383067.4052417,
+    "seen": 1796383382.6598334,
+    "ast_hash": "3c6829785c51a15607256e2311e50ed4",
     "semantic_hash": ""
   },
   "docs/plan/03-architecture.md": {
@@ -2466,9 +2466,9 @@
     "semantic_hash": ""
   },
   "docs/eng-progress.md": {
-    "mtime": 1796368164.018339,
-    "seen": 1796382784.8612044,
-    "ast_hash": "8413627830fbe39ad3f8d78aaa18178b",
+    "mtime": 1796383077.7399976,
+    "seen": 1796383382.6465967,
+    "ast_hash": "7394da56aac83f645452f12bd9a4411c",
     "semantic_hash": ""
   },
   "docs/mute-progress.md": {
@@ -47430,9 +47430,9 @@
     "semantic_hash": ""
   },
   "backend/workers/publishing/tests/test_takedown_gate.py": {
-    "mtime": 1796294081.176928,
-    "seen": 1796294450.6907895,
-    "ast_hash": "4b5b457647dcd259f297b9bcefd4a0ad",
+    "mtime": 1796382968.5173564,
+    "seen": 1796383382.2345836,
+    "ast_hash": "9e59267b5d8b798bb203a66076adf569",
     "semantic_hash": ""
   },
   "backend/workers/telemetry/src/telemetry_gate.py": {
@@ -47460,9 +47460,9 @@
     "semantic_hash": ""
   },
   "docs/legal/README.md": {
-    "mtime": 1796293835.9537978,
-    "seen": 1796294451.5055044,
-    "ast_hash": "e11ef821a265350d7fb8b3b25e2280ff",
+    "mtime": 1796383053.5369434,
+    "seen": 1796383382.654527,
+    "ast_hash": "49886a50b05688ffc1549c5a081cfee1",
     "semantic_hash": ""
   },
   "docs/legal/Transparency-Report-Template.md": {
@@ -47529,6 +47529,18 @@
     "mtime": 1796375702.795505,
     "seen": 1796382784.4059253,
     "ast_hash": "d71cd695a43702aa5bbe3038fccbaf29",
+    "semantic_hash": ""
+  },
+  "backend/workers/publishing/src/dmca_agent.py": {
+    "mtime": 1796382923.935321,
+    "seen": 1796383382.2339137,
+    "ast_hash": "3675769081c8f35f9686f9c80b3c1d19",
+    "semantic_hash": ""
+  },
+  "docs/legal/dmca-agent-registration.json": {
+    "mtime": 1796382901.9147718,
+    "seen": 1796383382.2484248,
+    "ast_hash": "90cf811e3c6e4404a1b77bb1f86354f4",
     "semantic_hash": ""
   },
   ".agents/skills/superpowers-main/tests/brainstorm-server/package-lock.json": {
