@@ -18,9 +18,9 @@
     "semantic_hash": ""
   },
   ".github/workflows/ci.yml": {
-    "mtime": 1796301037.70799,
-    "seen": 1796301742.2598672,
-    "ast_hash": "8bf7c0ae2f51bc6e552de1c3f5d158af",
+    "mtime": 1796358843.5142586,
+    "seen": 1796359598.660599,
+    "ast_hash": "ec2607a2de92b50b106dca5fc88dfa2a",
     "semantic_hash": ""
   },
   "backend/storage/d1/tests/integration/test_word_reservations.py": {
@@ -486,9 +486,9 @@
     "semantic_hash": ""
   },
   "CMakeLists.txt": {
-    "mtime": 1796331393.8256176,
-    "seen": 1796331863.5445573,
-    "ast_hash": "26e4e792a10417cd78999b1b7b5db122",
+    "mtime": 1796366261.593959,
+    "seen": 1796366725.2066095,
+    "ast_hash": "e985d471054fcca5b50284ca0dc0d539",
     "semantic_hash": ""
   },
   "CODE_OF_CONDUCT.md": {
@@ -702,9 +702,9 @@
     "semantic_hash": ""
   },
   "docs/plan/02-work-queue.md": {
-    "mtime": 1796331655.388039,
-    "seen": 1796331863.583363,
-    "ast_hash": "5a961996ad7627ab1517747427aa4287",
+    "mtime": 1796366339.3330176,
+    "seen": 1796366725.2912188,
+    "ast_hash": "d7fa19cac126d115eab1faf89314b8c4",
     "semantic_hash": ""
   },
   "docs/plan/03-architecture.md": {
@@ -2466,9 +2466,9 @@
     "semantic_hash": ""
   },
   "docs/eng-progress.md": {
-    "mtime": 1796331664.45125,
-    "seen": 1796331863.5629442,
-    "ast_hash": "c797ded3b53776904ef73cc9bdb8183f",
+    "mtime": 1796368164.018339,
+    "seen": 1796382784.8612044,
+    "ast_hash": "8413627830fbe39ad3f8d78aaa18178b",
     "semantic_hash": ""
   },
   "docs/mute-progress.md": {
@@ -43500,9 +43500,9 @@
     "semantic_hash": ""
   },
   "client/windows/bridge/poko-shell/src/lib.rs": {
-    "mtime": 1795913366.5287251,
-    "seen": 1795915203.352833,
-    "ast_hash": "881a2e8531a64630d73f2735993f3441",
+    "mtime": 1796366637.084817,
+    "seen": 1796366723.5186186,
+    "ast_hash": "e31d00ec39b86bc1e98d376198105ef9",
     "semantic_hash": ""
   },
   "client/windows/bridge/poko-shell/src/theme.rs": {
@@ -43830,9 +43830,9 @@
     "semantic_hash": ""
   },
   "server/identity/tests/unit/step_up_test.cpp": {
-    "mtime": 1796330137.3941727,
-    "seen": 1796330645.3195992,
-    "ast_hash": "7f98064c7991b6191c9487ca1f41ba5d",
+    "mtime": 1796363761.505373,
+    "seen": 1796364198.5605884,
+    "ast_hash": "92b116578521d7a1f10534529b02c0d1",
     "semantic_hash": ""
   },
   "server/identity/tests/unit/velocity_test.cpp": {
@@ -43896,9 +43896,9 @@
     "semantic_hash": ""
   },
   "server/matchmaker/tests/unit/byo_registration_test.cpp": {
-    "mtime": 1796331585.8236907,
-    "seen": 1796331863.10324,
-    "ast_hash": "a891a8a239817628ec72516b392f7c53",
+    "mtime": 1796358581.498758,
+    "seen": 1796359598.9332285,
+    "ast_hash": "b71317e394004c14232e9a36b762095f",
     "semantic_hash": ""
   },
   "server/matchmaker/tests/unit/match_queue_test.cpp": {
@@ -47106,9 +47106,9 @@
     "semantic_hash": ""
   },
   "server/identity/include/poko/identity/contributor.hpp": {
-    "mtime": 1796302307.740075,
-    "seen": 1796330645.3117464,
-    "ast_hash": "79d5052c3887e018ba79c8f5165196a5",
+    "mtime": 1796358719.249631,
+    "seen": 1796359598.9229388,
+    "ast_hash": "c122e1761a000ad215e9b8ff507630d4",
     "semantic_hash": ""
   },
   "engine/render/include/poko/render/shader_permutations.hpp": {
@@ -47478,27 +47478,57 @@
     "semantic_hash": ""
   },
   "server/identity/include/poko/identity/cla_dco.hpp": {
-    "mtime": 1796300720.2527742,
-    "seen": 1796301742.562973,
-    "ast_hash": "bc1377b17309ff1c788ca32f5fd3c082",
+    "mtime": 1796358719.249631,
+    "seen": 1796359598.9229279,
+    "ast_hash": "f2047ced4b255bc08d9a1ec51a5f4e7e",
     "semantic_hash": ""
   },
   "tools/graphify/fix_report.py": {
-    "mtime": 1796297395.867164,
-    "seen": 1796301742.6478853,
-    "ast_hash": "64661d721b1a16794425556ddb623099",
+    "mtime": 1796364482.4966803,
+    "seen": 1796366724.0642936,
+    "ast_hash": "b51a9b700cce6c5684dd3a607a0705fb",
     "semantic_hash": ""
   },
   "server/identity/include/poko/identity/onboarding.hpp": {
-    "mtime": 1796330137.3921788,
-    "seen": 1796330645.3132026,
-    "ast_hash": "bb389f9fbffed8fb9adbd92c1e401616",
+    "mtime": 1796358719.1851032,
+    "seen": 1796359598.923922,
+    "ast_hash": "73da45d349d428d8d4952218b3be3a3f",
     "semantic_hash": ""
   },
   "server/matchmaker/include/poko/matchmaker/donor_staging.hpp": {
-    "mtime": 1796331485.6078362,
-    "seen": 1796331863.10095,
-    "ast_hash": "ce9f07eff5611447e1f9675aea26c951",
+    "mtime": 1796358730.3521152,
+    "seen": 1796359598.9301786,
+    "ast_hash": "924c0a802c392d89ad3b41eae94d2079",
+    "semantic_hash": ""
+  },
+  "server/identity/include/poko/identity/council.hpp": {
+    "mtime": 1796363666.4742515,
+    "seen": 1796364198.5536404,
+    "ast_hash": "ba9212a06a5da1a3479321bb3317ba5e",
+    "semantic_hash": ""
+  },
+  "client/windows/bridge/poko-shell/src/credits.rs": {
+    "mtime": 1796366042.6911037,
+    "seen": 1796366723.5186007,
+    "ast_hash": "b8df89d04b5aa42b5d4c0f92997d79bb",
+    "semantic_hash": ""
+  },
+  ".mlai/mcp.json": {
+    "mtime": 1796374574.9616027,
+    "seen": 1796382784.3849444,
+    "ast_hash": "179ff73fb4a12d815b3e76e312318b8d",
+    "semantic_hash": ""
+  },
+  "design/pokox-client-figma/code.js": {
+    "mtime": 1796376318.6402452,
+    "seen": 1796382784.4059217,
+    "ast_hash": "9e06bb418cc4ea6e7bf7e93796e5b543",
+    "semantic_hash": ""
+  },
+  "design/pokox-client-figma/manifest.json": {
+    "mtime": 1796375702.795505,
+    "seen": 1796382784.4059253,
+    "ast_hash": "d71cd695a43702aa5bbe3038fccbaf29",
     "semantic_hash": ""
   },
   ".agents/skills/superpowers-main/tests/brainstorm-server/package-lock.json": {
